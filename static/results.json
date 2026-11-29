@@ -44,96 +44,6 @@
       "located": true
     },
     {
-      "id": "265738",
-      "name": "Apache - Ballynahinch",
-      "uniqueName": "apache-ballynahinch-ballynahinch",
-      "address": "55 High Street, Ballynahinch, BT24 8AB",
-      "postalCode": "BT24 8AB",
-      "lat": 54.40181,
-      "lng": -5.897675,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-ballynahinch-ballynahinch/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT24"
-      ],
-      "located": true
-    },
-    {
-      "id": "228866",
-      "name": "Apache Pizza (Andersontown Road)",
-      "uniqueName": "apache-pizza-andersonstown-road-andersonstown",
-      "address": "125 Andersonstown Road, Belfast, BT11 9BT",
-      "postalCode": "BT11 9BT",
-      "lat": 54.574064,
-      "lng": -5.987141,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-andersonstown-road-andersonstown/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT6",
-        "BT7",
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT17"
-      ],
-      "located": true
-    },
-    {
-      "id": "202291",
-      "name": "Apache Pizza (Armagh)",
-      "uniqueName": "apache-pizza-armagh-salters-grange-bt61",
-      "address": "13 Lower English Street, Armagh, BT61 7LJ",
-      "postalCode": "BT61 7LJ",
-      "lat": 54.351257,
-      "lng": -6.6555,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-armagh-salters-grange-bt61/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT61"
-      ],
-      "located": true
-    },
-    {
-      "id": "269554",
-      "name": "Apache Pizza (Ballymoney)",
-      "uniqueName": "apache-pizza-ballymoney-kilraghts",
-      "address": "3 Charles St, Ballymoney, Ballymoney, BT53 6DX",
-      "postalCode": "BT53 6DX",
-      "lat": 55.073498,
-      "lng": -6.519026,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-ballymoney-kilraghts/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT53"
-      ],
-      "located": true
-    },
-    {
       "id": "77216",
       "name": "Apache Pizza (Banbridge)",
       "uniqueName": "apache-pizza-banbridge-annahilt",
@@ -149,7 +59,6 @@
         }
       ],
       "foundIn": [
-        "BT32",
         "BT63"
       ],
       "located": true
@@ -171,26 +80,6 @@
       ],
       "foundIn": [
         "BT48"
-      ],
-      "located": true
-    },
-    {
-      "id": "185300",
-      "name": "Apache Pizza (Coleraine)",
-      "uniqueName": "apache-pizza-coleraine-ballylintagh",
-      "address": "9 Railway Road, Coleraine, BT52 1PD",
-      "postalCode": "BT52 1PD",
-      "lat": 55.131996,
-      "lng": -6.665762,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-coleraine-ballylintagh/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT52"
       ],
       "located": true
     },
@@ -257,46 +146,6 @@
       "located": true
     },
     {
-      "id": "270323",
-      "name": "Apache pizza (Larne)",
-      "uniqueName": "apache-pizza-larne-inver-bt40",
-      "address": "1 Main Street, Larne, BT40 1JQ",
-      "postalCode": "BT40 1JQ",
-      "lat": 54.851326,
-      "lng": -5.821406,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-larne-inver-bt40/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT40"
-      ],
-      "located": true
-    },
-    {
-      "id": "281548",
-      "name": "Apache Pizza (Limavady)",
-      "uniqueName": "apache-pizza-artikelly",
-      "address": "21 Catherine Street, Limavady, BT49 9DA",
-      "postalCode": "BT49 9DA",
-      "lat": 55.050095,
-      "lng": -6.952273,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-artikelly/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT49"
-      ],
-      "located": true
-    },
-    {
       "id": "160887",
       "name": "Apache Pizza (Lurgan)",
       "uniqueName": "apache-pizza-lurgan-silverwood-bt66",
@@ -338,90 +187,6 @@
         "BT62",
         "BT63",
         "BT64"
-      ],
-      "located": true
-    },
-    {
-      "id": "241219",
-      "name": "Apache Pizza (Portrush)",
-      "uniqueName": "apache-pizza-portrush-aghadowey",
-      "address": "13a Main Street, Portrush, BT56 8BL",
-      "postalCode": "BT56 8BL",
-      "lat": 55.206303,
-      "lng": -6.652773,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portrush-aghadowey/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT55",
-        "BT56"
-      ],
-      "located": true
-    },
-    {
-      "id": "441841",
-      "name": "Apache Pizza - Bangor",
-      "uniqueName": "apache-pizza---bangor-ballymagee",
-      "address": "53-53A High Street, bangor, BT20 5BE",
-      "postalCode": "BT20 5BE",
-      "lat": 54.663628,
-      "lng": -5.664996,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza---bangor-ballymagee/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT19",
-        "BT20",
-        "BT21"
-      ],
-      "located": true
-    },
-    {
-      "id": "295695",
-      "name": "Apache Pizza Carrickfergus",
-      "uniqueName": "apache-pizza-carrickfergus-carrickfergus",
-      "address": "43a Victoria Road, Carrickfergus, BT38 7JE",
-      "postalCode": "BT38 7JE",
-      "lat": 54.722275,
-      "lng": -5.790633,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-carrickfergus-carrickfergus/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT38"
-      ],
-      "located": true
-    },
-    {
-      "id": "440590",
-      "name": "Apache Pizza Dromore",
-      "uniqueName": "apache-pizza-dromore-waringsford",
-      "address": "7 Princes Street, Dromore, BT25 1AY",
-      "postalCode": "BT25 1AY",
-      "lat": 54.41504,
-      "lng": -6.148318,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-dromore-waringsford/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT25",
-        "BT26"
       ],
       "located": true
     },
@@ -1503,26 +1268,6 @@
       "located": true
     },
     {
-      "id": "300278",
-      "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - East Point",
-      "uniqueName": "chick-n-dip-from-dominos---belfast---east-point-dundonald",
-      "address": "Dominos, Ut 1a East Point, Entertainment Village, Belfast, BT16 1YG",
-      "postalCode": "BT16 1YG",
-      "lat": 54.58934,
-      "lng": -5.822377,
-      "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---east-point-dundonald/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT16"
-      ],
-      "located": true
-    },
-    {
       "id": "300232",
       "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - North",
       "uniqueName": "chick-n-dip-from-dominos---belfast---north-low-wood",
@@ -1776,26 +1521,6 @@
       ],
       "foundIn": [
         "BT36"
-      ],
-      "located": true
-    },
-    {
-      "id": "300158",
-      "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Holywood",
-      "uniqueName": "chick-n-dip-from-dominos---holywood-ballycultra",
-      "address": "Dominos, 45 Bangor Road, Holywood, BT18 0NE",
-      "postalCode": "BT18 0NE",
-      "lat": 54.645336,
-      "lng": -5.816622,
-      "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---holywood-ballycultra/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT18"
       ],
       "located": true
     },
@@ -2383,26 +2108,6 @@
       "located": true
     },
     {
-      "id": "177467",
-      "name": "Domino's - Belfast - East Point Entertainment",
-      "uniqueName": "dominosbelfasteastpointentertainment-dundonald",
-      "address": "Ut 1a East Point, Entertainment Village, Dundonald, Belfast, BT16 1YG",
-      "postalCode": "BT16 1YG",
-      "lat": 54.589404,
-      "lng": -5.821286,
-      "url": "https://www.just-eat.co.uk/restaurants-dominosbelfasteastpointentertainment-dundonald/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT16"
-      ],
-      "located": true
-    },
-    {
       "id": "192655",
       "name": "Domino's - Belfast - North",
       "uniqueName": "dominos---belfast---north-low-wood",
@@ -2667,26 +2372,6 @@
       ],
       "foundIn": [
         "BT36"
-      ],
-      "located": true
-    },
-    {
-      "id": "236860",
-      "name": "Domino's - Holywood",
-      "uniqueName": "dominos---holywood-ballycultra",
-      "address": "45 Bangor Road, Holywood, BT18 0NE",
-      "postalCode": "BT18 0NE",
-      "lat": 54.64508,
-      "lng": -5.816236,
-      "url": "https://www.just-eat.co.uk/restaurants-dominos---holywood-ballycultra/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT18"
       ],
       "located": true
     },
@@ -2995,7 +2680,6 @@
       ],
       "foundIn": [
         "BT4",
-        "BT5",
         "BT6",
         "BT16",
         "BT18"
@@ -3037,7 +2721,7 @@
       "items": [
         {
           "name": "Christmas Chips",
-          "pricePence": 1000
+          "pricePence": 1100
         }
       ],
       "foundIn": [
@@ -3436,35 +3120,6 @@
       "located": true
     },
     {
-      "id": "446519",
-      "name": "Ivor's Restaurant",
-      "uniqueName": "ivors-restaurant-andersonstown",
-      "address": "124 Andersonstown Road, Belfast, BT11 9BX",
-      "postalCode": "BT11 9BX",
-      "lat": 54.573803,
-      "lng": -5.986246,
-      "url": "https://www.just-eat.co.uk/restaurants-ivors-restaurant-andersonstown/menu",
-      "items": [
-        {
-          "name": "Christmas Chip",
-          "pricePence": 1200
-        },
-        {
-          "name": "Festive Chip",
-          "pricePence": 1200
-        }
-      ],
-      "foundIn": [
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT17"
-      ],
-      "located": true
-    },
-    {
       "id": "197652",
       "name": "J's Plaice",
       "uniqueName": "js-plaice-comber",
@@ -3591,6 +3246,26 @@
       "located": false
     },
     {
+      "id": "125704",
+      "name": "Just Eat store 125704",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 1345
+        }
+      ],
+      "foundIn": [
+        "BT53"
+      ],
+      "located": false
+    },
+    {
       "id": "135191",
       "name": "Just Eat store 135191",
       "uniqueName": "",
@@ -3655,26 +3330,6 @@
       "located": false
     },
     {
-      "id": "159389",
-      "name": "Just Eat store 159389",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT80"
-      ],
-      "located": false
-    },
-    {
       "id": "165036",
       "name": "Just Eat store 165036",
       "uniqueName": "",
@@ -3686,12 +3341,32 @@
       "items": [
         {
           "name": "Christmas Chip",
-          "pricePence": 1345
+          "pricePence": 1495
         }
       ],
       "foundIn": [
         "BT27",
         "BT28"
+      ],
+      "located": false
+    },
+    {
+      "id": "170988",
+      "name": "Just Eat store 170988",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 1345
+        }
+      ],
+      "foundIn": [
+        "BT80"
       ],
       "located": false
     },
@@ -3838,26 +3513,6 @@
       "located": false
     },
     {
-      "id": "183335",
-      "name": "Just Eat store 183335",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT71"
-      ],
-      "located": false
-    },
-    {
       "id": "209662",
       "name": "Just Eat store 209662",
       "uniqueName": "",
@@ -3932,26 +3587,6 @@
         {
           "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
           "pricePence": 155
-        }
-      ],
-      "foundIn": [
-        "BT52"
-      ],
-      "located": false
-    },
-    {
-      "id": "236435",
-      "name": "Just Eat store 236435",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 499
         }
       ],
       "foundIn": [
@@ -4056,8 +3691,8 @@
       "located": false
     },
     {
-      "id": "272527",
-      "name": "Just Eat store 272527",
+      "id": "281947",
+      "name": "Just Eat store 281947",
       "uniqueName": "",
       "address": "",
       "postalCode": "",
@@ -4066,12 +3701,12 @@
       "url": "",
       "items": [
         {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
+          "name": "Festive Loaded Fries",
+          "pricePence": 1345
         }
       ],
       "foundIn": [
-        "BT35"
+        "BT82"
       ],
       "located": false
     },
@@ -4201,26 +3836,6 @@
       "located": false
     },
     {
-      "id": "320796",
-      "name": "Just Eat store 320796",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT92"
-      ],
-      "located": false
-    },
-    {
       "id": "432437",
       "name": "Just Eat store 432437",
       "uniqueName": "",
@@ -4237,26 +3852,6 @@
       ],
       "foundIn": [
         "BT34"
-      ],
-      "located": false
-    },
-    {
-      "id": "434212",
-      "name": "Just Eat store 434212",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT41"
       ],
       "located": false
     },
@@ -4800,6 +4395,26 @@
       ],
       "foundIn": [
         "BT48"
+      ],
+      "located": true
+    },
+    {
+      "id": "170595",
+      "name": "KFC Newtownards",
+      "uniqueName": "kfc-newtownards-comber",
+      "address": "1 Belfast Road\r\nCorporation South\r\nNewtownards, Down, BT23 4BJ",
+      "postalCode": "BT23 4BJ",
+      "lat": 54.591413,
+      "lng": -5.711116,
+      "url": "https://www.just-eat.co.uk/restaurants-kfc-newtownards-comber/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 499
+        }
+      ],
+      "foundIn": [
+        "BT16"
       ],
       "located": true
     },
@@ -5444,27 +5059,6 @@
       "located": true
     },
     {
-      "id": "6537",
-      "name": "Pizzarella",
-      "uniqueName": "pizzarella",
-      "address": "376A Antrim Road, Glengornley, BT36 5EB",
-      "postalCode": "BT36 5EB",
-      "lat": 54.673084,
-      "lng": -5.960944,
-      "url": "https://www.just-eat.co.uk/restaurants-pizzarella/menu",
-      "items": [
-        {
-          "name": "Christmas Chips",
-          "pricePence": 1095
-        }
-      ],
-      "foundIn": [
-        "BT36",
-        "BT37"
-      ],
-      "located": true
-    },
-    {
       "id": "73243",
       "name": "Raffo's Fish & Chips",
       "uniqueName": "raffos-fish-and-chips-ballymagarry",
@@ -5700,8 +5294,6 @@
         "BT7",
         "BT8",
         "BT9",
-        "BT10",
-        "BT11",
         "BT12",
         "BT13",
         "BT14",
@@ -6330,7 +5922,7 @@
       "items": [
         {
           "name": "New!! Christmas Chips \ud83c\udf84\ud83c\udf84\ud83c\udf81\ud83c\udf81",
-          "pricePence": 1455
+          "pricePence": 1480
         }
       ],
       "foundIn": [
@@ -6365,27 +5957,6 @@
         "BT52",
         "BT55",
         "BT56"
-      ],
-      "located": true
-    },
-    {
-      "id": "198265",
-      "name": "The Railway Fryer - Burger Bar & Kebabs",
-      "uniqueName": "the-railway-fryer-newtownabbey",
-      "address": "1 Crescent Corner, Newtownabbey, BT36 5PB",
-      "postalCode": "BT36 5PB",
-      "lat": 54.696042,
-      "lng": -5.950338,
-      "url": "https://www.just-eat.co.uk/restaurants-the-railway-fryer-newtownabbey/menu",
-      "items": [
-        {
-          "name": "Christmas Chip",
-          "pricePence": 1290
-        }
-      ],
-      "foundIn": [
-        "BT36",
-        "BT37"
       ],
       "located": true
     },
@@ -6528,28 +6099,6 @@
         "BT13",
         "BT14",
         "BT15"
-      ],
-      "located": true
-    },
-    {
-      "id": "236394",
-      "name": "Toki express",
-      "uniqueName": "toki-express-ballynadolly",
-      "address": "30 Longstone Street, Lisburn, BT28 1TP",
-      "postalCode": "BT28 1TP",
-      "lat": 54.510175,
-      "lng": -6.053466,
-      "url": "https://www.just-eat.co.uk/restaurants-toki-express-ballynadolly/menu",
-      "items": [
-        {
-          "name": "Festive Fries",
-          "pricePence": 1450
-        }
-      ],
-      "foundIn": [
-        "BT17",
-        "BT27",
-        "BT28"
       ],
       "located": true
     },

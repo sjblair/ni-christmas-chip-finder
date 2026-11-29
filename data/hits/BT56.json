@@ -158,25 +158,5 @@
       "BT56"
     ],
     "located": true
-  },
-  {
-    "id": "241219",
-    "name": "Apache Pizza (Portrush)",
-    "uniqueName": "apache-pizza-portrush-aghadowey",
-    "address": "13a Main Street, Portrush, BT56 8BL",
-    "postalCode": "BT56 8BL",
-    "lat": 55.206303,
-    "lng": -6.652773,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portrush-aghadowey/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
-      }
-    ],
-    "foundIn": [
-      "BT56"
-    ],
-    "located": true
   }
 ]

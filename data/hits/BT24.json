@@ -38,25 +38,5 @@
       "BT24"
     ],
     "located": true
-  },
-  {
-    "id": "265738",
-    "name": "Apache - Ballynahinch",
-    "uniqueName": "apache-ballynahinch-ballynahinch",
-    "address": "55 High Street, Ballynahinch, BT24 8AB",
-    "postalCode": "BT24 8AB",
-    "lat": 54.40181,
-    "lng": -5.897675,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-ballynahinch-ballynahinch/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
-      }
-    ],
-    "foundIn": [
-      "BT24"
-    ],
-    "located": true
   }
 ]

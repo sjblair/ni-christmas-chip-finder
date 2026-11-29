@@ -64,26 +64,6 @@
     "located": true
   },
   {
-    "id": "188213",
-    "name": "Red Barrel Street Food",
-    "uniqueName": "red-barrel-street-food-edenballymore",
-    "address": "Unit M15A Northside Village, London Derry, BT48 8NN",
-    "postalCode": "BT48 8NN",
-    "lat": 55.028233,
-    "lng": -7.316237,
-    "url": "https://www.just-eat.co.uk/restaurants-red-barrel-street-food-edenballymore/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
     "id": "439791",
     "name": "Urban Fuel",
     "uniqueName": "urban-fuel-edenballymore",
@@ -96,6 +76,26 @@
       {
         "name": "Festive Fries",
         "pricePence": 750
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "99289",
+    "name": "KFC Londonderry - Lesley Retail Park",
+    "uniqueName": "kfclesleyretailpark-edenballymore",
+    "address": "Strand Road, Londonderry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.008954,
+    "lng": -7.316989,
+    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [
@@ -128,18 +128,18 @@
     "located": true
   },
   {
-    "id": "99289",
-    "name": "KFC Londonderry - Lesley Retail Park",
-    "uniqueName": "kfclesleyretailpark-edenballymore",
-    "address": "Strand Road, Londonderry, BT48 7PB",
-    "postalCode": "BT48 7PB",
-    "lat": 55.008954,
-    "lng": -7.316989,
-    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "id": "188213",
+    "name": "Red Barrel Street Food",
+    "uniqueName": "red-barrel-street-food-edenballymore",
+    "address": "Unit M15A Northside Village, London Derry, BT48 8NN",
+    "postalCode": "BT48 8NN",
+    "lat": 55.028233,
+    "lng": -7.316237,
+    "url": "https://www.just-eat.co.uk/restaurants-red-barrel-street-food-edenballymore/menu",
     "items": [
       {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
+        "name": "Festive Fries",
+        "pricePence": 1200
       }
     ],
     "foundIn": [

@@ -76,46 +76,6 @@
     "located": true
   },
   {
-    "id": "23695",
-    "name": "Mannys",
-    "uniqueName": "Mannys-BT36",
-    "address": "290 Antrim Road, Glenformley, BT36 7QT",
-    "postalCode": "BT36 7QT",
-    "lat": 54.669195,
-    "lng": -5.956117,
-    "url": "https://www.just-eat.co.uk/restaurants-Mannys-BT36/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1195
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "198265",
-    "name": "The Railway Fryer - Burger Bar & Kebabs",
-    "uniqueName": "the-railway-fryer-newtownabbey",
-    "address": "1 Crescent Corner, Newtownabbey, BT36 5PB",
-    "postalCode": "BT36 5PB",
-    "lat": 54.696042,
-    "lng": -5.950338,
-    "url": "https://www.just-eat.co.uk/restaurants-the-railway-fryer-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1290
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
     "id": "135659",
     "name": "The CHIP YARD Whiteabbey",
     "uniqueName": "the-chip-yard-whiteabbey",
@@ -128,6 +88,106 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1450
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "194693",
+    "name": "Knags Hot Food Deli",
+    "uniqueName": "knags-hot-food-deli-newtownabbey",
+    "address": "373 -375 Antrim Road\nGlengormley, Newtownabbey, BT36 5EB",
+    "postalCode": "BT36 5EB",
+    "lat": 54.6736,
+    "lng": -5.961867,
+    "url": "https://www.just-eat.co.uk/restaurants-knags-hot-food-deli-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1350
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "141398",
+    "name": "Speedy Bites",
+    "uniqueName": "speedy-bites-newtownabbey",
+    "address": "611 Shore Road, Newtownabbey, BT37 0ST",
+    "postalCode": "BT37 0ST",
+    "lat": 54.67692,
+    "lng": -5.89193,
+    "url": "https://www.just-eat.co.uk/restaurants-speedy-bites-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1300
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "151028",
+    "name": "ChippyHut",
+    "uniqueName": "chippyhut-croghfern",
+    "address": "607 Shore Road, Unit 2, Newtownabbey, BT37 0ST",
+    "postalCode": "BT37 0ST",
+    "lat": 54.676653,
+    "lng": -5.892461,
+    "url": "https://www.just-eat.co.uk/restaurants-chippyhut-croghfern/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1050
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "266593",
+    "name": "Murphy Browns",
+    "uniqueName": "murphy-browns-low-wood",
+    "address": "186 Cavehill Road, Belfast, BT15 5EX",
+    "postalCode": "BT15 5EX",
+    "lat": 54.6327,
+    "lng": -5.94791,
+    "url": "https://www.just-eat.co.uk/restaurants-murphy-browns-low-wood/menu",
+    "items": [
+      {
+        "name": "Christmas Chips \ud83c\udf84",
+        "pricePence": 1600
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "23695",
+    "name": "Mannys",
+    "uniqueName": "Mannys-BT36",
+    "address": "290 Antrim Road, Glenformley, BT36 7QT",
+    "postalCode": "BT36 7QT",
+    "lat": 54.669195,
+    "lng": -5.956117,
+    "url": "https://www.just-eat.co.uk/restaurants-Mannys-BT36/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1195
       }
     ],
     "foundIn": [
@@ -198,106 +258,6 @@
       "BT36"
     ],
     "located": false
-  },
-  {
-    "id": "194693",
-    "name": "Knags Hot Food Deli",
-    "uniqueName": "knags-hot-food-deli-newtownabbey",
-    "address": "373 -375 Antrim Road\nGlengormley, Newtownabbey, BT36 5EB",
-    "postalCode": "BT36 5EB",
-    "lat": 54.6736,
-    "lng": -5.961867,
-    "url": "https://www.just-eat.co.uk/restaurants-knags-hot-food-deli-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1350
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "6537",
-    "name": "Pizzarella",
-    "uniqueName": "pizzarella",
-    "address": "376A Antrim Road, Glengornley, BT36 5EB",
-    "postalCode": "BT36 5EB",
-    "lat": 54.673084,
-    "lng": -5.960944,
-    "url": "https://www.just-eat.co.uk/restaurants-pizzarella/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "141398",
-    "name": "Speedy Bites",
-    "uniqueName": "speedy-bites-newtownabbey",
-    "address": "611 Shore Road, Newtownabbey, BT37 0ST",
-    "postalCode": "BT37 0ST",
-    "lat": 54.67692,
-    "lng": -5.89193,
-    "url": "https://www.just-eat.co.uk/restaurants-speedy-bites-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1300
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "151028",
-    "name": "ChippyHut",
-    "uniqueName": "chippyhut-croghfern",
-    "address": "607 Shore Road, Unit 2, Newtownabbey, BT37 0ST",
-    "postalCode": "BT37 0ST",
-    "lat": 54.676653,
-    "lng": -5.892461,
-    "url": "https://www.just-eat.co.uk/restaurants-chippyhut-croghfern/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1050
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "266593",
-    "name": "Murphy Browns",
-    "uniqueName": "murphy-browns-low-wood",
-    "address": "186 Cavehill Road, Belfast, BT15 5EX",
-    "postalCode": "BT15 5EX",
-    "lat": 54.6327,
-    "lng": -5.94791,
-    "url": "https://www.just-eat.co.uk/restaurants-murphy-browns-low-wood/menu",
-    "items": [
-      {
-        "name": "Christmas Chips \ud83c\udf84",
-        "pricePence": 1600
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
   },
   {
     "id": "246993",
@@ -400,26 +360,6 @@
     "located": true
   },
   {
-    "id": "248579",
-    "name": "Shellys Deli (Vivo Mossley)",
-    "uniqueName": "shellys-deli-newtownabbey",
-    "address": "1-3 Crescent Corner, Newtownabbey, BT36 5PB",
-    "postalCode": "BT36 5PB",
-    "lat": 54.69654,
-    "lng": -5.952201,
-    "url": "https://www.just-eat.co.uk/restaurants-shellys-deli-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 985
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
     "id": "99983",
     "name": "KFC - Newtonabbey",
     "uniqueName": "kfc-newtonabbey",
@@ -452,6 +392,26 @@
       {
         "name": "Festive Loaded Fries",
         "pricePence": 499
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "248579",
+    "name": "Shellys Deli (Vivo Mossley)",
+    "uniqueName": "shellys-deli-newtownabbey",
+    "address": "1-3 Crescent Corner, Newtownabbey, BT36 5PB",
+    "postalCode": "BT36 5PB",
+    "lat": 54.69654,
+    "lng": -5.952201,
+    "url": "https://www.just-eat.co.uk/restaurants-shellys-deli-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 985
       }
     ],
     "foundIn": [

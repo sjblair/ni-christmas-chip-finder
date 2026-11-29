@@ -28,26 +28,6 @@
     "located": true
   },
   {
-    "id": "182493",
-    "name": "The Highway Inn Bar",
-    "uniqueName": "the-highway-inn-bar-duneight",
-    "address": "8 Hillhall Road, Lisburn, BT27 5BU",
-    "postalCode": "BT27 5BU",
-    "lat": 54.50959,
-    "lng": -6.031042,
-    "url": "https://www.just-eat.co.uk/restaurants-the-highway-inn-bar-duneight/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": true
-  },
-  {
     "id": "288982",
     "name": "Simply Fish & Chips",
     "uniqueName": "simply-fish-and-chips-ballynadolly-bt28",
@@ -79,7 +59,7 @@
     "items": [
       {
         "name": "Christmas Chip",
-        "pricePence": 1345
+        "pricePence": 1495
       }
     ],
     "foundIn": [
@@ -148,26 +128,6 @@
     "located": false
   },
   {
-    "id": "220168",
-    "name": "Just Eat store 220168",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1000
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": false
-  },
-  {
     "id": "125702",
     "name": "Bob and Berts - Lisburn",
     "uniqueName": "bobandberts-lisburn",
@@ -180,6 +140,26 @@
       {
         "name": "Festive Loaded Fries",
         "pricePence": 1395
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": true
+  },
+  {
+    "id": "182493",
+    "name": "The Highway Inn Bar",
+    "uniqueName": "the-highway-inn-bar-duneight",
+    "address": "8 Hillhall Road, Lisburn, BT27 5BU",
+    "postalCode": "BT27 5BU",
+    "lat": 54.50959,
+    "lng": -6.031042,
+    "url": "https://www.just-eat.co.uk/restaurants-the-highway-inn-bar-duneight/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1095
       }
     ],
     "foundIn": [
@@ -208,6 +188,26 @@
     "located": true
   },
   {
+    "id": "114072",
+    "name": "Gilly G's",
+    "uniqueName": "gilly-gs-ballynadolly",
+    "address": "3 Haslems Lane, Lisburn, BT28 1TW",
+    "postalCode": "BT28 1TW",
+    "lat": 54.510844,
+    "lng": -6.046715,
+    "url": "https://www.just-eat.co.uk/restaurants-gilly-gs-ballynadolly/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 999
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": true
+  },
+  {
     "id": "210923",
     "name": "Just Eat store 210923",
     "uniqueName": "",
@@ -220,6 +220,26 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1200
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": false
+  },
+  {
+    "id": "220168",
+    "name": "Just Eat store 220168",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1100
       }
     ],
     "foundIn": [
@@ -248,26 +268,6 @@
     "located": false
   },
   {
-    "id": "114072",
-    "name": "Gilly G's",
-    "uniqueName": "gilly-gs-ballynadolly",
-    "address": "3 Haslems Lane, Lisburn, BT28 1TW",
-    "postalCode": "BT28 1TW",
-    "lat": 54.510844,
-    "lng": -6.046715,
-    "url": "https://www.just-eat.co.uk/restaurants-gilly-gs-ballynadolly/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 999
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": true
-  },
-  {
     "id": "166665",
     "name": "Beatties",
     "uniqueName": "beatties-ballymagarry",
@@ -288,26 +288,6 @@
     "located": true
   },
   {
-    "id": "303077",
-    "name": "The Coffee House Bistro - Belfast",
-    "uniqueName": "the-coffee-house-andersonstown",
-    "address": "126 Stewartstown Road, Belfast, BT11 9JQ",
-    "postalCode": "BT11 9JQ",
-    "lat": 54.567932,
-    "lng": -6.009565,
-    "url": "https://www.just-eat.co.uk/restaurants-the-coffee-house-andersonstown/menu",
-    "items": [
-      {
-        "name": "Xmas Chips",
-        "pricePence": 1195
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": true
-  },
-  {
     "id": "163618",
     "name": "CREMA TO GO",
     "uniqueName": "cremato-go-lisburn",
@@ -320,6 +300,26 @@
       {
         "name": "Xmas Loaded Fries",
         "pricePence": 1500
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": true
+  },
+  {
+    "id": "303077",
+    "name": "The Coffee House Bistro - Belfast",
+    "uniqueName": "the-coffee-house-andersonstown",
+    "address": "126 Stewartstown Road, Belfast, BT11 9JQ",
+    "postalCode": "BT11 9JQ",
+    "lat": 54.567932,
+    "lng": -6.009565,
+    "url": "https://www.just-eat.co.uk/restaurants-the-coffee-house-andersonstown/menu",
+    "items": [
+      {
+        "name": "Xmas Chips",
+        "pricePence": 1195
       }
     ],
     "foundIn": [
@@ -486,26 +486,6 @@
       "BT27"
     ],
     "located": false
-  },
-  {
-    "id": "236394",
-    "name": "Toki express",
-    "uniqueName": "toki-express-ballynadolly",
-    "address": "30 Longstone Street, Lisburn, BT28 1TP",
-    "postalCode": "BT28 1TP",
-    "lat": 54.510175,
-    "lng": -6.053466,
-    "url": "https://www.just-eat.co.uk/restaurants-toki-express-ballynadolly/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1450
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": true
   },
   {
     "id": "139986",

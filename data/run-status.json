@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-11-27T16:05:35.410623+00:00",
-  "finishedAt": "2026-11-27T17:30:28.794521+00:00",
-  "durationSeconds": 5093.4,
-  "duration": "1h 24m 53s",
+  "startedAt": "2026-11-29T14:59:54.199021+00:00",
+  "finishedAt": "2026-11-29T16:23:38.855043+00:00",
+  "durationSeconds": 5024.7,
+  "duration": "1h 23m 44s",
   "completed": true,
   "stoppedReason": null,
   "postcodeCount": 80,
   "searched": 80,
   "succeeded": 80,
   "failed": 0,
-  "stores": 293,
-  "locatedStores": 258,
-  "matchesFound": 1003,
+  "stores": 272,
+  "locatedStores": 240,
+  "matchesFound": 955,
   "queries": [
     "christmas chip",
     "christmas fries",
@@ -44,20 +44,20 @@
       "code": "BT1",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 51,
-      "seconds": 70.7,
+      "matches": 50,
+      "seconds": 66.8,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:06:46.077840+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:01:00.947580+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT2",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 51,
-      "seconds": 64.1,
+      "matches": 50,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:07:50.176346+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:02:04.133365+00:00",
       "previousStoresKept": false
     },
     {
@@ -65,19 +65,19 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 13,
-      "seconds": 63.6,
+      "seconds": 62.9,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:08:53.819193+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:03:07.016234+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT5",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 25,
-      "seconds": 64.1,
+      "matches": 24,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:09:57.900623+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:04:10.065859+00:00",
       "previousStoresKept": false
     },
     {
@@ -85,29 +85,29 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 27,
-      "seconds": 64.3,
+      "seconds": 63.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:11:02.166783+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:05:13.713297+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT6",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 33,
-      "seconds": 62.7,
+      "matches": 32,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:12:04.830908+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:06:16.901329+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT7",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 45,
-      "seconds": 64.2,
+      "matches": 44,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:13:09.050087+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:07:20.369899+00:00",
       "previousStoresKept": false
     },
     {
@@ -115,69 +115,69 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 15,
-      "seconds": 63.7,
+      "seconds": 63.0,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:14:12.768973+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:08:23.365910+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT9",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 37,
-      "seconds": 64.6,
+      "matches": 35,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:15:17.372626+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:09:26.920656+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT10",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 43,
-      "seconds": 63.7,
+      "matches": 40,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:16:21.080278+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:10:30.375831+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT11",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 36,
-      "seconds": 64.0,
+      "matches": 33,
+      "seconds": 63.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:17:25.079037+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:11:33.805868+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT12",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 62,
-      "seconds": 64.4,
+      "matches": 60,
+      "seconds": 63.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:18:29.459623+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:12:37.417800+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT13",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 48,
-      "seconds": 64.4,
+      "matches": 46,
+      "seconds": 63.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:19:33.865562+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:13:40.817637+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT14",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 41,
-      "seconds": 63.9,
+      "matches": 40,
+      "seconds": 62.9,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:20:37.770869+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:14:43.685603+00:00",
       "previousStoresKept": false
     },
     {
@@ -185,69 +185,69 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 43,
-      "seconds": 68.2,
+      "seconds": 63.9,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:21:46.009930+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:15:47.540929+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT16",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 15,
-      "seconds": 64.3,
+      "matches": 14,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:22:50.355510+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:16:50.666187+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT17",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 36,
-      "seconds": 64.0,
+      "matches": 33,
+      "seconds": 63.0,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:23:54.363647+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:17:53.631037+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT18",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 15,
-      "seconds": 64.0,
+      "matches": 13,
+      "seconds": 63.7,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:24:58.391092+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:18:57.323312+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT19",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 16,
-      "seconds": 64.0,
+      "matches": 15,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:26:02.431748+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:20:00.627100+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT20",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 16,
-      "seconds": 64.2,
+      "matches": 15,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:27:06.648828+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:21:03.803010+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT21",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 10,
-      "seconds": 63.9,
+      "matches": 9,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:28:10.583170+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:22:07.134311+00:00",
       "previousStoresKept": false
     },
     {
@@ -255,9 +255,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 60.9,
+      "seconds": 60.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:29:11.489674+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:23:07.604392+00:00",
       "previousStoresKept": false
     },
     {
@@ -265,59 +265,59 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 10,
-      "seconds": 64.7,
+      "seconds": 63.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:30:16.196494+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:24:11.219281+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT24",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 3,
-      "seconds": 64.0,
+      "matches": 2,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:31:20.238109+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:25:14.542814+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT25",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 2,
-      "seconds": 63.7,
+      "matches": 1,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:32:23.982497+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:26:17.890313+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT26",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 7,
-      "seconds": 64.3,
+      "matches": 6,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:33:28.296862+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:27:20.967688+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT27",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 26,
-      "seconds": 64.4,
+      "matches": 25,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:34:32.666727+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:28:24.298565+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT28",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 20,
-      "seconds": 63.7,
+      "matches": 19,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:35:36.377422+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:29:27.599809+00:00",
       "previousStoresKept": false
     },
     {
@@ -325,9 +325,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.4,
+      "seconds": 60.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:36:37.748953+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:30:28.029632+00:00",
       "previousStoresKept": false
     },
     {
@@ -335,9 +335,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 3,
-      "seconds": 64.5,
+      "seconds": 63.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:37:42.287781+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:31:31.627394+00:00",
       "previousStoresKept": false
     },
     {
@@ -345,19 +345,19 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.3,
+      "seconds": 60.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:38:43.544736+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:32:31.998811+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT32",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 5,
-      "seconds": 64.6,
+      "matches": 4,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:39:48.175352+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:33:35.322971+00:00",
       "previousStoresKept": false
     },
     {
@@ -365,9 +365,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 3,
-      "seconds": 63.9,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:40:52.120431+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:34:38.562344+00:00",
       "previousStoresKept": false
     },
     {
@@ -375,49 +375,49 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 1,
-      "seconds": 63.9,
+      "seconds": 62.9,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:41:56.041130+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:35:41.418452+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT35",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 2,
-      "seconds": 64.3,
+      "matches": 1,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:43:00.372416+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:36:44.871865+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT36",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 25,
-      "seconds": 64.4,
+      "matches": 23,
+      "seconds": 63.7,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:44:04.803292+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:37:48.564102+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT37",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 33,
-      "seconds": 64.2,
+      "matches": 31,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:45:08.969383+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:38:51.874205+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT38",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 6,
-      "seconds": 63.7,
+      "matches": 5,
+      "seconds": 62.8,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:46:12.647750+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:39:54.712812+00:00",
       "previousStoresKept": false
     },
     {
@@ -425,29 +425,29 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 5,
-      "seconds": 64.2,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:47:16.802087+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:40:57.930303+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT40",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 3,
-      "seconds": 63.9,
+      "matches": 2,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:48:20.699779+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:42:01.041936+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT41",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 4,
-      "seconds": 64.1,
+      "matches": 3,
+      "seconds": 62.9,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:49:24.784426+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:43:03.931821+00:00",
       "previousStoresKept": false
     },
     {
@@ -455,9 +455,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 7,
-      "seconds": 64.3,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:50:29.055541+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:44:07.141628+00:00",
       "previousStoresKept": false
     },
     {
@@ -465,9 +465,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 7,
-      "seconds": 63.9,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:51:32.969965+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:45:10.406770+00:00",
       "previousStoresKept": false
     },
     {
@@ -475,9 +475,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.4,
+      "seconds": 60.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:52:34.326218+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:46:10.934391+00:00",
       "previousStoresKept": false
     },
     {
@@ -485,9 +485,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 3,
-      "seconds": 62.7,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:53:36.991694+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:47:14.199188+00:00",
       "previousStoresKept": false
     },
     {
@@ -495,9 +495,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 1,
-      "seconds": 63.7,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:54:40.679255+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:48:17.436318+00:00",
       "previousStoresKept": false
     },
     {
@@ -505,9 +505,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 1,
-      "seconds": 63.8,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:55:44.476468+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:49:20.507934+00:00",
       "previousStoresKept": false
     },
     {
@@ -515,19 +515,19 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 11,
-      "seconds": 64.2,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:56:48.627462+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:50:23.826495+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT49",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 4,
-      "seconds": 64.0,
+      "matches": 3,
+      "seconds": 62.8,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:57:52.619968+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:51:26.635382+00:00",
       "previousStoresKept": false
     },
     {
@@ -535,19 +535,19 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 5,
-      "seconds": 63.9,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T16:58:56.551458+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:52:29.719264+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT52",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 12,
-      "seconds": 64.2,
+      "matches": 10,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:00:00.794080+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:53:33.202901+00:00",
       "previousStoresKept": false
     },
     {
@@ -555,9 +555,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 4,
-      "seconds": 63.8,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:01:04.631353+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:54:36.331984+00:00",
       "previousStoresKept": false
     },
     {
@@ -565,29 +565,29 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.3,
+      "seconds": 60.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:02:05.944647+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:55:36.742636+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT55",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 10,
-      "seconds": 63.1,
+      "matches": 9,
+      "seconds": 63.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:03:09.071081+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:56:40.366007+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT56",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 9,
-      "seconds": 63.9,
+      "matches": 8,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:04:12.998419+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:57:43.510205+00:00",
       "previousStoresKept": false
     },
     {
@@ -595,9 +595,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.2,
+      "seconds": 60.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:05:14.152943+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:58:43.906760+00:00",
       "previousStoresKept": false
     },
     {
@@ -605,19 +605,19 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 2,
-      "seconds": 64.4,
+      "seconds": 63.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:06:18.584685+00:00",
+      "lastSuccessfulRun": "2026-11-29T15:59:47.332143+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT61",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 4,
-      "seconds": 63.8,
+      "matches": 3,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:07:22.349584+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:00:50.394775+00:00",
       "previousStoresKept": false
     },
     {
@@ -625,9 +625,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 12,
-      "seconds": 63.5,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:08:25.818008+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:01:53.721293+00:00",
       "previousStoresKept": false
     },
     {
@@ -635,9 +635,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 13,
-      "seconds": 64.5,
+      "seconds": 63.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:09:30.314949+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:02:57.133033+00:00",
       "previousStoresKept": false
     },
     {
@@ -645,9 +645,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 15,
-      "seconds": 63.7,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:10:34.017383+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:04:00.460568+00:00",
       "previousStoresKept": false
     },
     {
@@ -655,9 +655,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 14,
-      "seconds": 64.0,
+      "seconds": 63.1,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:11:38.035131+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:05:03.588398+00:00",
       "previousStoresKept": false
     },
     {
@@ -665,9 +665,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 10,
-      "seconds": 63.8,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:12:41.794833+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:06:06.889661+00:00",
       "previousStoresKept": false
     },
     {
@@ -675,9 +675,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 7,
-      "seconds": 64.2,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:13:45.961447+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:07:10.124867+00:00",
       "previousStoresKept": false
     },
     {
@@ -685,9 +685,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.0,
+      "seconds": 60.4,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:14:46.944841+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:08:10.487522+00:00",
       "previousStoresKept": false
     },
     {
@@ -695,9 +695,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.9,
+      "seconds": 60.7,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:15:48.894849+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:09:11.184111+00:00",
       "previousStoresKept": false
     },
     {
@@ -705,19 +705,19 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 60.0,
+      "seconds": 60.9,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:16:48.905836+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:10:12.085608+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT71",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 2,
-      "seconds": 64.2,
+      "matches": 1,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:17:53.148903+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:11:15.401363+00:00",
       "previousStoresKept": false
     },
     {
@@ -725,9 +725,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 3,
-      "seconds": 64.1,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:18:57.237154+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:12:18.652483+00:00",
       "previousStoresKept": false
     },
     {
@@ -735,9 +735,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 60.8,
+      "seconds": 60.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:19:57.994670+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:13:19.141785+00:00",
       "previousStoresKept": false
     },
     {
@@ -745,9 +745,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.4,
+      "seconds": 60.7,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:20:59.402067+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:14:19.806081+00:00",
       "previousStoresKept": false
     },
     {
@@ -755,9 +755,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.5,
+      "seconds": 60.7,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:22:00.871899+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:15:20.508402+00:00",
       "previousStoresKept": false
     },
     {
@@ -765,9 +765,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 1,
-      "seconds": 64.4,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:23:05.292004+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:16:24.043021+00:00",
       "previousStoresKept": false
     },
     {
@@ -775,9 +775,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 3,
-      "seconds": 64.0,
+      "seconds": 63.2,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:24:09.285570+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:17:27.219429+00:00",
       "previousStoresKept": false
     },
     {
@@ -785,9 +785,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 2,
-      "seconds": 64.3,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:25:13.601787+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:18:30.482519+00:00",
       "previousStoresKept": false
     },
     {
@@ -795,29 +795,29 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.2,
+      "seconds": 60.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:26:14.801307+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:19:30.773849+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT82",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 3,
-      "seconds": 64.2,
+      "matches": 4,
+      "seconds": 63.3,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:27:19.047879+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:20:34.063935+00:00",
       "previousStoresKept": false
     },
     {
       "code": "BT92",
       "status": "ok",
       "previousStatus": "ok",
-      "matches": 1,
-      "seconds": 64.0,
+      "matches": 0,
+      "seconds": 60.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:28:23.091839+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:21:34.698658+00:00",
       "previousStoresKept": false
     },
     {
@@ -825,9 +825,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 0,
-      "seconds": 61.5,
+      "seconds": 60.6,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:29:24.609397+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:22:35.322182+00:00",
       "previousStoresKept": false
     },
     {
@@ -835,9 +835,9 @@
       "status": "ok",
       "previousStatus": "ok",
       "matches": 1,
-      "seconds": 64.2,
+      "seconds": 63.5,
       "error": null,
-      "lastSuccessfulRun": "2026-11-27T17:30:28.775928+00:00",
+      "lastSuccessfulRun": "2026-11-29T16:23:38.840620+00:00",
       "previousStoresKept": false
     }
   ]
