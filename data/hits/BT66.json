@@ -1,17 +1,17 @@
 [
   {
-    "id": "308947",
-    "name": "Tasto",
-    "uniqueName": "tasto-silverwood",
-    "address": "33 Church Place,Lurgan, Craigavon, BT66 6EU",
-    "postalCode": "BT66 6EU",
-    "lat": 54.462939,
-    "lng": -6.334476,
-    "url": "https://www.just-eat.co.uk/restaurants-tasto-silverwood/menu",
+    "id": "315864",
+    "name": "The sugar shack",
+    "uniqueName": "thr-sugar-shack-silverwood",
+    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
+    "postalCode": "BT66 8EB",
+    "lat": 54.460013,
+    "lng": -6.332809,
+    "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
     "items": [
       {
         "name": "Christmas Chip",
-        "pricePence": 1150
+        "pricePence": 800
       }
     ],
     "foundIn": [
@@ -44,6 +44,26 @@
     "located": true
   },
   {
+    "id": "308947",
+    "name": "Tasto",
+    "uniqueName": "tasto-silverwood",
+    "address": "33 Church Place,Lurgan, Craigavon, BT66 6EU",
+    "postalCode": "BT66 6EU",
+    "lat": 54.462939,
+    "lng": -6.334476,
+    "url": "https://www.just-eat.co.uk/restaurants-tasto-silverwood/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1150
+      }
+    ],
+    "foundIn": [
+      "BT66"
+    ],
+    "located": true
+  },
+  {
     "id": "236027",
     "name": "Park Avenue Takeaway",
     "uniqueName": "park-avenue-takeaway-silverwood-bt66",
@@ -55,6 +75,26 @@
     "items": [
       {
         "name": "Christmas Loaded Fries",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT66"
+    ],
+    "located": true
+  },
+  {
+    "id": "436437",
+    "name": "The Snack Shack",
+    "uniqueName": "the-snack-shack-silverwood",
+    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
+    "postalCode": "BT66 8EB",
+    "lat": 54.460059,
+    "lng": -6.332795,
+    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-silverwood/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
         "pricePence": 850
       }
     ],
@@ -84,66 +124,6 @@
     "located": true
   },
   {
-    "id": "315864",
-    "name": "The sugar shack",
-    "uniqueName": "thr-sugar-shack-silverwood",
-    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
-    "postalCode": "BT66 8EB",
-    "lat": 54.460013,
-    "lng": -6.332809,
-    "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 800
-      }
-    ],
-    "foundIn": [
-      "BT66"
-    ],
-    "located": true
-  },
-  {
-    "id": "436437",
-    "name": "The Snack Shack",
-    "uniqueName": "the-snack-shack-silverwood",
-    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
-    "postalCode": "BT66 8EB",
-    "lat": 54.460059,
-    "lng": -6.332795,
-    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-silverwood/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT66"
-    ],
-    "located": true
-  },
-  {
-    "id": "183288",
-    "name": "Domino's - Lurgan",
-    "uniqueName": "dominoslurgan-silverwood",
-    "address": "Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
-    "postalCode": "BT66 8RL",
-    "lat": 54.457374,
-    "lng": -6.356394,
-    "url": "https://www.just-eat.co.uk/restaurants-dominoslurgan-silverwood/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT66"
-    ],
-    "located": true
-  },
-  {
     "id": "177714",
     "name": "The Mill Cafe And Bagel Bar",
     "uniqueName": "the-mill-cafe-and-bagel-bar-silverwood",
@@ -156,46 +136,6 @@
       {
         "name": "Festive Fries",
         "pricePence": 1350
-      }
-    ],
-    "foundIn": [
-      "BT66"
-    ],
-    "located": true
-  },
-  {
-    "id": "300160",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Lurgan",
-    "uniqueName": "chick-n-dip-from-dominos---lurgan-silverwood",
-    "address": "Dominos, Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
-    "postalCode": "BT66 8RL",
-    "lat": 54.457394,
-    "lng": -6.356335,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---lurgan-silverwood/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT66"
-    ],
-    "located": true
-  },
-  {
-    "id": "160887",
-    "name": "Apache Pizza (Lurgan)",
-    "uniqueName": "apache-pizza-lurgan-silverwood-bt66",
-    "address": "35A Church Place, Craigavon, Lurgan, BT66 6EU",
-    "postalCode": "BT66 6EU",
-    "lat": 54.462692,
-    "lng": -6.335183,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-lurgan-silverwood-bt66/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [

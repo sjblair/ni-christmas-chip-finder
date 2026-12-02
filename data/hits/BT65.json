@@ -1,5 +1,25 @@
 [
   {
+    "id": "315864",
+    "name": "The sugar shack",
+    "uniqueName": "thr-sugar-shack-silverwood",
+    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
+    "postalCode": "BT66 8EB",
+    "lat": 54.460013,
+    "lng": -6.332809,
+    "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 800
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
+  },
+  {
     "id": "308947",
     "name": "Tasto",
     "uniqueName": "tasto-silverwood",
@@ -20,26 +40,6 @@
     "located": true
   },
   {
-    "id": "180894",
-    "name": "Just Eat store 180894",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
-        "pricePence": 155
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": false
-  },
-  {
     "id": "242613",
     "name": "Danny's Chippy",
     "uniqueName": "dannys-chippy-ballynaghty",
@@ -56,86 +56,6 @@
       {
         "name": "Christmas Menu - Chicken & Bacon Christmas Chip",
         "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "104575",
-    "name": "D. Town Diner",
-    "uniqueName": "d-town-diner-silverwood",
-    "address": "83 Belfast Road, Lurgan, BT66 7JS",
-    "postalCode": "BT66 7JS",
-    "lat": 54.462557,
-    "lng": -6.291804,
-    "url": "https://www.just-eat.co.uk/restaurants-d-town-diner-silverwood/menu",
-    "items": [
-      {
-        "name": "Festive  Fries",
-        "pricePence": 990
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "236027",
-    "name": "Park Avenue Takeaway",
-    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
-    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
-    "postalCode": "BT66 7BD",
-    "lat": 54.458759,
-    "lng": -6.317661,
-    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
-    "items": [
-      {
-        "name": "Christmas Loaded Fries",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "125698",
-    "name": "Bob and Berts - Portadown",
-    "uniqueName": "bobandberts-portadown-ballynaghty",
-    "address": "5 Market Street, Portadown, BT62 3JY",
-    "postalCode": "BT62 3JY",
-    "lat": 54.422424,
-    "lng": -6.443916,
-    "url": "https://www.just-eat.co.uk/restaurants-bobandberts-portadown-ballynaghty/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "315864",
-    "name": "The sugar shack",
-    "uniqueName": "thr-sugar-shack-silverwood",
-    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
-    "postalCode": "BT66 8EB",
-    "lat": 54.460013,
-    "lng": -6.332809,
-    "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 800
       }
     ],
     "foundIn": [
@@ -184,18 +104,38 @@
     "located": true
   },
   {
-    "id": "183288",
-    "name": "Domino's - Lurgan",
-    "uniqueName": "dominoslurgan-silverwood",
-    "address": "Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
-    "postalCode": "BT66 8RL",
-    "lat": 54.457374,
-    "lng": -6.356394,
-    "url": "https://www.just-eat.co.uk/restaurants-dominoslurgan-silverwood/menu",
+    "id": "236027",
+    "name": "Park Avenue Takeaway",
+    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
+    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
+    "postalCode": "BT66 7BD",
+    "lat": 54.458759,
+    "lng": -6.317661,
+    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
     "items": [
       {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
+        "name": "Christmas Loaded Fries",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
+  },
+  {
+    "id": "104575",
+    "name": "D. Town Diner",
+    "uniqueName": "d-town-diner-silverwood",
+    "address": "83 Belfast Road, Lurgan, BT66 7JS",
+    "postalCode": "BT66 7JS",
+    "lat": 54.462557,
+    "lng": -6.291804,
+    "url": "https://www.just-eat.co.uk/restaurants-d-town-diner-silverwood/menu",
+    "items": [
+      {
+        "name": "Festive  Fries",
+        "pricePence": 990
       }
     ],
     "foundIn": [
@@ -224,26 +164,6 @@
     "located": true
   },
   {
-    "id": "300160",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Lurgan",
-    "uniqueName": "chick-n-dip-from-dominos---lurgan-silverwood",
-    "address": "Dominos, Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
-    "postalCode": "BT66 8RL",
-    "lat": 54.457394,
-    "lng": -6.356335,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---lurgan-silverwood/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
     "id": "177714",
     "name": "The Mill Cafe And Bagel Bar",
     "uniqueName": "the-mill-cafe-and-bagel-bar-silverwood",
@@ -256,26 +176,6 @@
       {
         "name": "Festive Fries",
         "pricePence": 1350
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "160887",
-    "name": "Apache Pizza (Lurgan)",
-    "uniqueName": "apache-pizza-lurgan-silverwood-bt66",
-    "address": "35A Church Place, Craigavon, Lurgan, BT66 6EU",
-    "postalCode": "BT66 6EU",
-    "lat": 54.462692,
-    "lng": -6.335183,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-lurgan-silverwood-bt66/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [

@@ -40,26 +40,6 @@
     "located": false
   },
   {
-    "id": "125705",
-    "name": "Bob and Berts - Ballymena",
-    "uniqueName": "bobandberts-ballymena",
-    "address": "39-41 Ballymoney Street, Ballymena, BT43 6AN",
-    "postalCode": "BT43 6AN",
-    "lat": 54.86734,
-    "lng": -6.27471,
-    "url": "https://www.just-eat.co.uk/restaurants-bobandberts-ballymena/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT42"
-    ],
-    "located": true
-  },
-  {
     "id": "239810",
     "name": "Just Eat store 239810",
     "uniqueName": "",
@@ -78,46 +58,6 @@
       "BT42"
     ],
     "located": false
-  },
-  {
-    "id": "183229",
-    "name": "Just Eat store 183229",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT42"
-    ],
-    "located": false
-  },
-  {
-    "id": "300175",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Ballymena",
-    "uniqueName": "chick-n-dip-from-dominos---ballymena-rathkenny",
-    "address": "Dominos, 1 Smithfield Place, BALLYMENA, BT43 5HB",
-    "postalCode": "BT43 5HB",
-    "lat": 54.865364,
-    "lng": -6.280839,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---ballymena-rathkenny/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT42"
-    ],
-    "located": true
   },
   {
     "id": "163651",

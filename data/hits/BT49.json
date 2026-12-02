@@ -1,43 +1,27 @@
 [
   {
-    "id": "300125",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Limavady",
-    "uniqueName": "chick-n-dip-from-dominos---limavady-artikelly",
-    "address": "Dominos, 19 Ballyquin Road, Limavady, BT49 9EY",
-    "postalCode": "BT49 9EY",
-    "lat": 55.03707,
-    "lng": -6.94038,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---limavady-artikelly/menu",
+    "id": "426338",
+    "name": "ALL FIRED UP",
+    "uniqueName": "all-fired-up-artikelly",
+    "address": "Unit 8 Neptune road, Limavady, BT49 9PZ",
+    "postalCode": "BT49 9PZ",
+    "lat": 55.043969,
+    "lng": -7.04132,
+    "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-artikelly/menu",
     "items": [
       {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
+        "name": "Festive Fries Small",
+        "pricePence": 950
+      },
+      {
+        "name": "Festive Fries Large",
+        "pricePence": 1200
       }
     ],
     "foundIn": [
       "BT49"
     ],
     "located": true
-  },
-  {
-    "id": "227174",
-    "name": "Just Eat store 227174",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT49"
-    ],
-    "located": false
   },
   {
     "id": "63865",

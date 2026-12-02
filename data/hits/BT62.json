@@ -1,5 +1,25 @@
 [
   {
+    "id": "249534",
+    "name": "Just Eat store 249534",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Loaded Chip",
+        "pricePence": 1295
+      }
+    ],
+    "foundIn": [
+      "BT62"
+    ],
+    "located": false
+  },
+  {
     "id": "242613",
     "name": "Danny's Chippy",
     "uniqueName": "dannys-chippy-ballynaghty",
@@ -24,26 +44,6 @@
     "located": true
   },
   {
-    "id": "180894",
-    "name": "Just Eat store 180894",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
-        "pricePence": 155
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": false
-  },
-  {
     "id": "232598",
     "name": "Corcrain Chippy",
     "uniqueName": "corcrain-chippy-ballynaghty",
@@ -64,86 +64,6 @@
     "located": true
   },
   {
-    "id": "125698",
-    "name": "Just Eat store 125698",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": false
-  },
-  {
-    "id": "249534",
-    "name": "Just Eat store 249534",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Loaded Chip",
-        "pricePence": 1295
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": false
-  },
-  {
-    "id": "315864",
-    "name": "Just Eat store 315864",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 800
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": false
-  },
-  {
-    "id": "436437",
-    "name": "Just Eat store 436437",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": false
-  },
-  {
     "id": "84630",
     "name": "The Full Monty",
     "uniqueName": "the-full-monty-new-ballymacanallen",
@@ -156,46 +76,6 @@
       {
         "name": "Festive Chip",
         "pricePence": 1075
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": true
-  },
-  {
-    "id": "183249",
-    "name": "Domino's - Portadown",
-    "uniqueName": "dominos-portadown-ballynaghty",
-    "address": "111 Armagh Road, CRAIGAVON, BT62 3DN",
-    "postalCode": "BT62 3DN",
-    "lat": 54.411989,
-    "lng": -6.455873,
-    "url": "https://www.just-eat.co.uk/restaurants-dominos-portadown-ballynaghty/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": true
-  },
-  {
-    "id": "300150",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Portadown",
-    "uniqueName": "chick-n-dip-from-dominos---portadown-ballynaghty",
-    "address": "Dominos, 111 Armagh Road, CRAIGAVON, BT62 3DN",
-    "postalCode": "BT62 3DN",
-    "lat": 54.41209,
-    "lng": -6.455912,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---portadown-ballynaghty/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
       }
     ],
     "foundIn": [
@@ -224,23 +104,27 @@
     "located": false
   },
   {
-    "id": "106962",
-    "name": "Apache Pizza (Portadown)",
-    "uniqueName": "apache-pizza-portadown-new-ballynaghty",
-    "address": "21D High Street, Portadown, BT62 1HZ",
-    "postalCode": "BT62 1HZ",
-    "lat": 54.422897,
-    "lng": -6.44299,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portadown-new-ballynaghty/menu",
+    "id": "206369",
+    "name": "Just Eat store 206369",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
     "items": [
       {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
+        "name": "Chips, Stuffing & Gravy",
+        "pricePence": 530
+      },
+      {
+        "name": "Chips, Stuffing & Pepper Sauce",
+        "pricePence": 530
       }
     ],
     "foundIn": [
       "BT62"
     ],
-    "located": true
+    "located": false
   }
 ]

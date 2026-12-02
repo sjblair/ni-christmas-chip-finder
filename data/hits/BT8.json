@@ -20,26 +20,6 @@
     "located": false
   },
   {
-    "id": "110685",
-    "name": "The Atlantic Saintfield Road",
-    "uniqueName": "the-atlantic--new-ballylesson",
-    "address": "Unit 1 188 Saintfield Road, Belfast, BT8 6NN",
-    "postalCode": "BT8 6NN",
-    "lat": 54.555473,
-    "lng": -5.906901,
-    "url": "https://www.just-eat.co.uk/restaurants-the-atlantic--new-ballylesson/menu",
-    "items": [
-      {
-        "name": "Jumbo Christmas Chips",
-        "pricePence": 999
-      }
-    ],
-    "foundIn": [
-      "BT8"
-    ],
-    "located": true
-  },
-  {
     "id": "318375",
     "name": "Smyths Fish and Chips",
     "uniqueName": "smyths-fish-and-chips-castlereagh-bt6",
@@ -60,24 +40,24 @@
     "located": true
   },
   {
-    "id": "114072",
-    "name": "Just Eat store 114072",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
+    "id": "110685",
+    "name": "The Atlantic Saintfield Road",
+    "uniqueName": "the-atlantic--new-ballylesson",
+    "address": "Unit 1 188 Saintfield Road, Belfast, BT8 6NN",
+    "postalCode": "BT8 6NN",
+    "lat": 54.555473,
+    "lng": -5.906901,
+    "url": "https://www.just-eat.co.uk/restaurants-the-atlantic--new-ballylesson/menu",
     "items": [
       {
-        "name": "Christmas Chip",
+        "name": "Jumbo Christmas Chips",
         "pricePence": 999
       }
     ],
     "foundIn": [
       "BT8"
     ],
-    "located": false
+    "located": true
   },
   {
     "id": "299470",
@@ -92,26 +72,6 @@
       {
         "name": "New!! Christmas Chips \ud83c\udf84\ud83c\udf84\ud83c\udf81\ud83c\udf81",
         "pricePence": 1480
-      }
-    ],
-    "foundIn": [
-      "BT8"
-    ],
-    "located": false
-  },
-  {
-    "id": "112089",
-    "name": "Just Eat store 112089",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1295
       }
     ],
     "foundIn": [
@@ -152,6 +112,46 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1200
+      }
+    ],
+    "foundIn": [
+      "BT8"
+    ],
+    "located": false
+  },
+  {
+    "id": "112089",
+    "name": "Just Eat store 112089",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1295
+      }
+    ],
+    "foundIn": [
+      "BT8"
+    ],
+    "located": false
+  },
+  {
+    "id": "114072",
+    "name": "Just Eat store 114072",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 999
       }
     ],
     "foundIn": [
@@ -220,34 +220,14 @@
     "located": false
   },
   {
-    "id": "192658",
-    "name": "Domino's - Belfast - Saintfield Road",
-    "uniqueName": "dominos---belfast---saintfield-road-ballylesson",
-    "address": "81 Saintfield Road, Belfast, BT8 7HN",
-    "postalCode": "BT8 7HN",
-    "lat": 54.557613,
-    "lng": -5.909098,
-    "url": "https://www.just-eat.co.uk/restaurants-dominos---belfast---saintfield-road-ballylesson/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT8"
-    ],
-    "located": true
-  },
-  {
-    "id": "300213",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - Saintfield",
-    "uniqueName": "chick-n-dip-from-dominos---belfast---saintfield-ballylesson",
-    "address": "Dominos, 81 Saintfield Road, Belfast, BT8 7HN",
-    "postalCode": "BT8 7HN",
-    "lat": 54.55762,
-    "lng": -5.909095,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---saintfield-ballylesson/menu",
+    "id": "300214",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - South",
+    "uniqueName": "chick-n-dip-from-dominos---belfast---south-ballymurphy",
+    "address": "Dominos, 2 Lisburn Road, BELFAST, BT9 6AA",
+    "postalCode": "BT9 6AA",
+    "lat": 54.587925,
+    "lng": -5.936624,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---south-ballymurphy/menu",
     "items": [
       {
         "name": "Loaded Fries - Festive",
@@ -278,25 +258,5 @@
       "BT8"
     ],
     "located": false
-  },
-  {
-    "id": "300214",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - South",
-    "uniqueName": "chick-n-dip-from-dominos---belfast---south-ballymurphy",
-    "address": "Dominos, 2 Lisburn Road, BELFAST, BT9 6AA",
-    "postalCode": "BT9 6AA",
-    "lat": 54.587925,
-    "lng": -5.936624,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---south-ballymurphy/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT8"
-    ],
-    "located": true
   }
 ]
