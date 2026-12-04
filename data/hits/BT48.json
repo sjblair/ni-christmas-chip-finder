@@ -48,26 +48,6 @@
     "located": true
   },
   {
-    "id": "99289",
-    "name": "KFC Londonderry - Lesley Retail Park",
-    "uniqueName": "kfclesleyretailpark-edenballymore",
-    "address": "Strand Road, Londonderry, BT48 7PB",
-    "postalCode": "BT48 7PB",
-    "lat": 55.008954,
-    "lng": -7.316989,
-    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
     "id": "188213",
     "name": "Red Barrel Street Food",
     "uniqueName": "red-barrel-street-food-edenballymore",
@@ -88,6 +68,26 @@
     "located": true
   },
   {
+    "id": "99289",
+    "name": "KFC Londonderry - Lesley Retail Park",
+    "uniqueName": "kfclesleyretailpark-edenballymore",
+    "address": "Strand Road, Londonderry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.008954,
+    "lng": -7.316989,
+    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
     "id": "439791",
     "name": "Urban Fuel",
     "uniqueName": "urban-fuel-edenballymore",
@@ -100,26 +100,6 @@
       {
         "name": "Festive Fries",
         "pricePence": 750
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
-    "id": "83485",
-    "name": "Apache Pizza (Cityside)",
-    "uniqueName": "apache-pizza-edenballymore",
-    "address": "12 Waterloo Place, Londonderry, BT48 6BU",
-    "postalCode": "BT48 6BU",
-    "lat": 54.99798,
-    "lng": -7.321187,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-edenballymore/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [

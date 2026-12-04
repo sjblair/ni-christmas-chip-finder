@@ -24,6 +24,26 @@
     "located": true
   },
   {
+    "id": "112089",
+    "name": "Treat Street",
+    "uniqueName": "treatstreetballyrushboy",
+    "address": "Unit 6 Library Court, 402 Upper Newtownards Road, Belfast, BT4 3GE",
+    "postalCode": "BT4 3GE",
+    "lat": 54.595169,
+    "lng": -5.865838,
+    "url": "https://www.just-eat.co.uk/restaurants-treatstreetballyrushboy/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1295
+      }
+    ],
+    "foundIn": [
+      "BT16"
+    ],
+    "located": true
+  },
+  {
     "id": "118590",
     "name": "No.36",
     "uniqueName": "no36-ballyrushboy",
@@ -40,46 +60,6 @@
       {
         "name": "Crinkle Cut Fries Loaded With Stuffing & Gravy",
         "pricePence": 700
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
-    "id": "318375",
-    "name": "Smyths Fish and Chips",
-    "uniqueName": "smyths-fish-and-chips-castlereagh-bt6",
-    "address": "365 Woodstock Road, Belfast, BT6 8PU",
-    "postalCode": "BT6 8PU",
-    "lat": 54.587856,
-    "lng": -5.900856,
-    "url": "https://www.just-eat.co.uk/restaurants-smyths-fish-and-chips-castlereagh-bt6/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
-    "id": "128522",
-    "name": "Binky\u2019s",
-    "uniqueName": "binkys-dundonald",
-    "address": "Binky\u2019s, Unit 5, Eastpoint Entertainment Village, Dundonald, BT16 1XT",
-    "postalCode": "BT16 1XT",
-    "lat": 54.589169,
-    "lng": -5.823176,
-    "url": "https://www.just-eat.co.uk/restaurants-binkys-dundonald/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1650
       }
     ],
     "foundIn": [
@@ -128,26 +108,6 @@
     "located": false
   },
   {
-    "id": "112089",
-    "name": "Treat Street",
-    "uniqueName": "treatstreetballyrushboy",
-    "address": "Unit 6 Library Court, 402 Upper Newtownards Road, Belfast, BT4 3GE",
-    "postalCode": "BT4 3GE",
-    "lat": 54.595169,
-    "lng": -5.865838,
-    "url": "https://www.just-eat.co.uk/restaurants-treatstreetballyrushboy/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1295
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
     "id": "443145",
     "name": "The Snack Shack- Bangor",
     "uniqueName": "the-snack-shack-ballymagee",
@@ -160,6 +120,26 @@
       {
         "name": "Christmas Chips",
         "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT16"
+    ],
+    "located": true
+  },
+  {
+    "id": "128522",
+    "name": "Binky\u2019s",
+    "uniqueName": "binkys-dundonald",
+    "address": "Binky\u2019s, Unit 5, Eastpoint Entertainment Village, Dundonald, BT16 1XT",
+    "postalCode": "BT16 1XT",
+    "lat": 54.589169,
+    "lng": -5.823176,
+    "url": "https://www.just-eat.co.uk/restaurants-binkys-dundonald/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1650
       }
     ],
     "foundIn": [
@@ -240,26 +220,6 @@
       {
         "name": "Festive Loaded Fries",
         "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
-    "id": "228830",
-    "name": "Apache pizza (Dundonald)",
-    "uniqueName": "apache-pizza-dundonald-dundonald",
-    "address": "63 Comber Road\nDundonald, Belfast, BT16 2AE",
-    "postalCode": "BT16 2AE",
-    "lat": 54.59249,
-    "lng": -5.811238,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-dundonald-dundonald/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [

@@ -68,142 +68,6 @@
       "located": true
     },
     {
-      "id": "228866",
-      "name": "Apache Pizza (Andersontown Road)",
-      "uniqueName": "apache-pizza-andersonstown-road-andersonstown",
-      "address": "125 Andersonstown Road, Belfast, BT11 9BT",
-      "postalCode": "BT11 9BT",
-      "lat": 54.574064,
-      "lng": -5.987141,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-andersonstown-road-andersonstown/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT6",
-        "BT7",
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT17"
-      ],
-      "located": true
-    },
-    {
-      "id": "83485",
-      "name": "Apache Pizza (Cityside)",
-      "uniqueName": "apache-pizza-edenballymore",
-      "address": "12 Waterloo Place, Londonderry, BT48 6BU",
-      "postalCode": "BT48 6BU",
-      "lat": 54.99798,
-      "lng": -7.321187,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-edenballymore/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT48"
-      ],
-      "located": true
-    },
-    {
-      "id": "163353",
-      "name": "Apache Pizza (Dublin road)",
-      "uniqueName": "apache-belfast",
-      "address": "87 Dublin Road, Belfast, BT2 7HF",
-      "postalCode": "BT2 7HF",
-      "lat": 54.59078,
-      "lng": -5.93359,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-belfast/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT3",
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT7",
-        "BT9",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT15"
-      ],
-      "located": true
-    },
-    {
-      "id": "228830",
-      "name": "Apache pizza (Dundonald)",
-      "uniqueName": "apache-pizza-dundonald-dundonald",
-      "address": "63 Comber Road\nDundonald, Belfast, BT16 2AE",
-      "postalCode": "BT16 2AE",
-      "lat": 54.59249,
-      "lng": -5.811238,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-dundonald-dundonald/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT16",
-        "BT18"
-      ],
-      "located": true
-    },
-    {
-      "id": "201774",
-      "name": "Apache Pizza (Springfield Road)",
-      "uniqueName": "apache-west-belfast-ballymagarry",
-      "address": "101 Springfield Road, Belfast, BT12 7AR",
-      "postalCode": "BT12 7AR",
-      "lat": 54.597507,
-      "lng": -5.957981,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-west-belfast-ballymagarry/menu",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT3",
-        "BT6",
-        "BT7",
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT15"
-      ],
-      "located": true
-    },
-    {
       "id": "446764",
       "name": "Ards Fish & Chip Co",
       "uniqueName": "ards-fish-and-chip-co-comber-bt23",
@@ -677,60 +541,6 @@
       "located": true
     },
     {
-      "id": "300232",
-      "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - North",
-      "uniqueName": "chick-n-dip-from-dominos---belfast---north-low-wood",
-      "address": "Dominos, 235 Antrim Road, Belfast, BT15 2GZ",
-      "postalCode": "BT15 2GZ",
-      "lat": 54.616016,
-      "lng": -5.937208,
-      "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---north-low-wood/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT3",
-        "BT13",
-        "BT14",
-        "BT15",
-        "BT36",
-        "BT37"
-      ],
-      "located": true
-    },
-    {
-      "id": "300214",
-      "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - South",
-      "uniqueName": "chick-n-dip-from-dominos---belfast---south-ballymurphy",
-      "address": "Dominos, 2 Lisburn Road, BELFAST, BT9 6AA",
-      "postalCode": "BT9 6AA",
-      "lat": 54.587925,
-      "lng": -5.936624,
-      "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---south-ballymurphy/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT7",
-        "BT8",
-        "BT9",
-        "BT11",
-        "BT12"
-      ],
-      "located": true
-    },
-    {
       "id": "151028",
       "name": "ChippyHut",
       "uniqueName": "chippyhut-croghfern",
@@ -986,51 +796,6 @@
         "BT64",
         "BT65",
         "BT66"
-      ],
-      "located": true
-    },
-    {
-      "id": "192655",
-      "name": "Domino's - Belfast - North",
-      "uniqueName": "dominos---belfast---north-low-wood",
-      "address": "235 Antrim Road, Belfast, BT15 2GZ",
-      "postalCode": "BT15 2GZ",
-      "lat": 54.616186,
-      "lng": -5.937212,
-      "url": "https://www.just-eat.co.uk/restaurants-dominos---belfast---north-low-wood/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT3",
-        "BT13",
-        "BT14",
-        "BT15"
-      ],
-      "located": true
-    },
-    {
-      "id": "184377",
-      "name": "Domino's - Belfast - South",
-      "uniqueName": "dominos-belfast-south-ballymurphy",
-      "address": "2 Lisburn Road, BELFAST, BT9 6AA",
-      "postalCode": "BT9 6AA",
-      "lat": 54.58778,
-      "lng": -5.936561,
-      "url": "https://www.just-eat.co.uk/restaurants-dominos-belfast-south-ballymurphy/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT9"
       ],
       "located": true
     },
@@ -1433,7 +1198,7 @@
       "items": [
         {
           "name": "Christmas Chip",
-          "pricePence": 900
+          "pricePence": 1050
         }
       ],
       "foundIn": [
@@ -1763,26 +1528,6 @@
       "located": false
     },
     {
-      "id": "157962",
-      "name": "Just Eat store 157962",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Ham Hock And Stuffing Loaded Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT47"
-      ],
-      "located": false
-    },
-    {
       "id": "165036",
       "name": "Just Eat store 165036",
       "uniqueName": "",
@@ -1888,6 +1633,26 @@
       "foundIn": [
         "BT16",
         "BT23"
+      ],
+      "located": false
+    },
+    {
+      "id": "236435",
+      "name": "Just Eat store 236435",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 499
+        }
+      ],
+      "foundIn": [
+        "BT52"
       ],
       "located": false
     },
@@ -2390,6 +2155,38 @@
         "BT9",
         "BT12",
         "BT13"
+      ],
+      "located": true
+    },
+    {
+      "id": "72478",
+      "name": "KFC Connswater",
+      "uniqueName": "kfc-connswater",
+      "address": "Arches Retail Park, Connswater, Belfast, BT4 1AL",
+      "postalCode": "BT4 1AL",
+      "lat": 54.59673,
+      "lng": -5.892918,
+      "url": "https://www.just-eat.co.uk/restaurants-kfc-connswater/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 499
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT4",
+        "BT5",
+        "BT6",
+        "BT7",
+        "BT9",
+        "BT12",
+        "BT13",
+        "BT14",
+        "BT15",
+        "BT18",
+        "BT37"
       ],
       "located": true
     },
@@ -3355,6 +3152,29 @@
       "located": true
     },
     {
+      "id": "278293",
+      "name": "Smash n Bird",
+      "uniqueName": "smash-n-bird-aghadowey",
+      "address": "57 Eglinton Street, Portrush, BT56 8DZ",
+      "postalCode": "BT56 8DZ",
+      "lat": 55.202772,
+      "lng": -6.652813,
+      "url": "https://www.just-eat.co.uk/restaurants-smash-n-bird-aghadowey/menu",
+      "items": [
+        {
+          "name": "Festive Fries",
+          "pricePence": 1200
+        }
+      ],
+      "foundIn": [
+        "BT52",
+        "BT55",
+        "BT56",
+        "BT57"
+      ],
+      "located": true
+    },
+    {
       "id": "318375",
       "name": "Smyths Fish and Chips",
       "uniqueName": "smyths-fish-and-chips-castlereagh-bt6",
@@ -3372,7 +3192,6 @@
       "foundIn": [
         "BT1",
         "BT2",
-        "BT3",
         "BT4",
         "BT5",
         "BT6",
@@ -3380,11 +3199,7 @@
         "BT8",
         "BT9",
         "BT12",
-        "BT13",
-        "BT14",
-        "BT15",
-        "BT16",
-        "BT18"
+        "BT13"
       ],
       "located": true
     },
@@ -3475,6 +3290,38 @@
       "foundIn": [
         "BT65",
         "BT66"
+      ],
+      "located": true
+    },
+    {
+      "id": "442858",
+      "name": "Tasty Nosh - Belfast City Centre",
+      "uniqueName": "tasty-nosh---belfast-city-centre-belfast-bt1",
+      "address": "8 Church Lane, Belfast, BT1 4QN",
+      "postalCode": "BT1 4QN",
+      "lat": 54.600169,
+      "lng": -5.92548,
+      "url": "https://www.just-eat.co.uk/restaurants-tasty-nosh---belfast-city-centre-belfast-bt1/menu",
+      "items": [
+        {
+          "name": "Christmas Chip",
+          "pricePence": 1395
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT3",
+        "BT4",
+        "BT5",
+        "BT6",
+        "BT7",
+        "BT9",
+        "BT11",
+        "BT12",
+        "BT13",
+        "BT14",
+        "BT15"
       ],
       "located": true
     },
@@ -3986,7 +3833,7 @@
       "items": [
         {
           "name": "New!! Christmas Chips \ud83c\udf84\ud83c\udf84\ud83c\udf81\ud83c\udf81",
-          "pricePence": 1480
+          "pricePence": 1455
         }
       ],
       "foundIn": [

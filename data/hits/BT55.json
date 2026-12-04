@@ -1,25 +1,5 @@
 [
   {
-    "id": "106260",
-    "name": "Gareth's Takeaway",
-    "uniqueName": "gareths-takeaway-portstewart",
-    "address": "173 Larkhill Filling Station Unit 2 Coleraine Road, Portstewart, BT55 7HU",
-    "postalCode": "BT55 7HU",
-    "lat": 55.174194,
-    "lng": -6.713566,
-    "url": "https://www.just-eat.co.uk/restaurants-gareths-takeaway-portstewart/menu",
-    "items": [
-      {
-        "name": "Festive Chips",
-        "pricePence": 1000
-      }
-    ],
-    "foundIn": [
-      "BT55"
-    ],
-    "located": true
-  },
-  {
     "id": "290685",
     "name": "The Happy Haddock",
     "uniqueName": "the-happy-haddock-ballylintagh",
@@ -92,6 +72,46 @@
       {
         "name": "Christmas Loaded Chips",
         "pricePence": 1090
+      }
+    ],
+    "foundIn": [
+      "BT55"
+    ],
+    "located": true
+  },
+  {
+    "id": "106260",
+    "name": "Gareth's Takeaway",
+    "uniqueName": "gareths-takeaway-portstewart",
+    "address": "173 Larkhill Filling Station Unit 2 Coleraine Road, Portstewart, BT55 7HU",
+    "postalCode": "BT55 7HU",
+    "lat": 55.174194,
+    "lng": -6.713566,
+    "url": "https://www.just-eat.co.uk/restaurants-gareths-takeaway-portstewart/menu",
+    "items": [
+      {
+        "name": "Festive Chips",
+        "pricePence": 1000
+      }
+    ],
+    "foundIn": [
+      "BT55"
+    ],
+    "located": true
+  },
+  {
+    "id": "278293",
+    "name": "Smash n Bird",
+    "uniqueName": "smash-n-bird-aghadowey",
+    "address": "57 Eglinton Street, Portrush, BT56 8DZ",
+    "postalCode": "BT56 8DZ",
+    "lat": 55.202772,
+    "lng": -6.652813,
+    "url": "https://www.just-eat.co.uk/restaurants-smash-n-bird-aghadowey/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1200
       }
     ],
     "foundIn": [

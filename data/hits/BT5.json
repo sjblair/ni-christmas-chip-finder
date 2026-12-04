@@ -1,25 +1,5 @@
 [
   {
-    "id": "69453",
-    "name": "The Chip Co.",
-    "uniqueName": "the-chip-co-ballynafoy",
-    "address": "60 Botanic Avenue, Belfast, BT7 1JN",
-    "postalCode": "BT7 1JN",
-    "lat": 54.586429,
-    "lng": -5.932494,
-    "url": "https://www.just-eat.co.uk/restaurants-the-chip-co-ballynafoy/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1295
-      }
-    ],
-    "foundIn": [
-      "BT5"
-    ],
-    "located": true
-  },
-  {
     "id": "72732",
     "name": "Arnold's",
     "uniqueName": "arnolds-belfast",
@@ -36,6 +16,26 @@
       {
         "name": "Gravy Chips With Stuffing",
         "pricePence": 575
+      }
+    ],
+    "foundIn": [
+      "BT5"
+    ],
+    "located": true
+  },
+  {
+    "id": "112089",
+    "name": "Treat Street",
+    "uniqueName": "treatstreetballyrushboy",
+    "address": "Unit 6 Library Court, 402 Upper Newtownards Road, Belfast, BT4 3GE",
+    "postalCode": "BT4 3GE",
+    "lat": 54.595169,
+    "lng": -5.865838,
+    "url": "https://www.just-eat.co.uk/restaurants-treatstreetballyrushboy/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1295
       }
     ],
     "foundIn": [
@@ -112,6 +112,26 @@
     "located": true
   },
   {
+    "id": "69453",
+    "name": "The Chip Co.",
+    "uniqueName": "the-chip-co-ballynafoy",
+    "address": "60 Botanic Avenue, Belfast, BT7 1JN",
+    "postalCode": "BT7 1JN",
+    "lat": 54.586429,
+    "lng": -5.932494,
+    "url": "https://www.just-eat.co.uk/restaurants-the-chip-co-ballynafoy/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1295
+      }
+    ],
+    "foundIn": [
+      "BT5"
+    ],
+    "located": true
+  },
+  {
     "id": "67958",
     "name": "Kings Chippy",
     "uniqueName": "kings-chippy-ballynafoy",
@@ -152,6 +172,26 @@
     "located": true
   },
   {
+    "id": "442858",
+    "name": "Tasty Nosh - Belfast City Centre",
+    "uniqueName": "tasty-nosh---belfast-city-centre-belfast-bt1",
+    "address": "8 Church Lane, Belfast, BT1 4QN",
+    "postalCode": "BT1 4QN",
+    "lat": 54.600169,
+    "lng": -5.92548,
+    "url": "https://www.just-eat.co.uk/restaurants-tasty-nosh---belfast-city-centre-belfast-bt1/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1395
+      }
+    ],
+    "foundIn": [
+      "BT5"
+    ],
+    "located": true
+  },
+  {
     "id": "118782",
     "name": "Binky\u2019s",
     "uniqueName": "binkys-ballyrushboy",
@@ -183,27 +223,7 @@
     "items": [
       {
         "name": "New!! Christmas Chips \ud83c\udf84\ud83c\udf84\ud83c\udf81\ud83c\udf81",
-        "pricePence": 1480
-      }
-    ],
-    "foundIn": [
-      "BT5"
-    ],
-    "located": true
-  },
-  {
-    "id": "128522",
-    "name": "Binky\u2019s",
-    "uniqueName": "binkys-dundonald",
-    "address": "Binky\u2019s, Unit 5, Eastpoint Entertainment Village, Dundonald, BT16 1XT",
-    "postalCode": "BT16 1XT",
-    "lat": 54.589169,
-    "lng": -5.823176,
-    "url": "https://www.just-eat.co.uk/restaurants-binkys-dundonald/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1650
+        "pricePence": 1455
       }
     ],
     "foundIn": [
@@ -244,26 +264,6 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT5"
-    ],
-    "located": true
-  },
-  {
-    "id": "112089",
-    "name": "Treat Street",
-    "uniqueName": "treatstreetballyrushboy",
-    "address": "Unit 6 Library Court, 402 Upper Newtownards Road, Belfast, BT4 3GE",
-    "postalCode": "BT4 3GE",
-    "lat": 54.595169,
-    "lng": -5.865838,
-    "url": "https://www.just-eat.co.uk/restaurants-treatstreetballyrushboy/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1295
       }
     ],
     "foundIn": [
@@ -332,6 +332,26 @@
     "located": true
   },
   {
+    "id": "128522",
+    "name": "Binky\u2019s",
+    "uniqueName": "binkys-dundonald",
+    "address": "Binky\u2019s, Unit 5, Eastpoint Entertainment Village, Dundonald, BT16 1XT",
+    "postalCode": "BT16 1XT",
+    "lat": 54.589169,
+    "lng": -5.823176,
+    "url": "https://www.just-eat.co.uk/restaurants-binkys-dundonald/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1650
+      }
+    ],
+    "foundIn": [
+      "BT5"
+    ],
+    "located": true
+  },
+  {
     "id": "30057",
     "name": "Bella Pizza",
     "uniqueName": "bellapizza-bt4",
@@ -344,6 +364,26 @@
       {
         "name": "Xmas Chip",
         "pricePence": 1090
+      }
+    ],
+    "foundIn": [
+      "BT5"
+    ],
+    "located": true
+  },
+  {
+    "id": "72480",
+    "name": "KFC Ballyhackmore",
+    "uniqueName": "kfc-ballyhackmore",
+    "address": "327-329 Upper Newtownards Road, Belfast, BT5 6HX",
+    "postalCode": "BT5 6HX",
+    "lat": 54.594755,
+    "lng": -5.86314,
+    "url": "https://www.just-eat.co.uk/restaurants-kfc-ballyhackmore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [
@@ -372,38 +412,18 @@
     "located": false
   },
   {
-    "id": "72480",
-    "name": "KFC Ballyhackmore",
-    "uniqueName": "kfc-ballyhackmore",
-    "address": "327-329 Upper Newtownards Road, Belfast, BT5 6HX",
-    "postalCode": "BT5 6HX",
-    "lat": 54.594755,
-    "lng": -5.86314,
-    "url": "https://www.just-eat.co.uk/restaurants-kfc-ballyhackmore/menu",
+    "id": "72478",
+    "name": "KFC Connswater",
+    "uniqueName": "kfc-connswater",
+    "address": "Arches Retail Park, Connswater, Belfast, BT4 1AL",
+    "postalCode": "BT4 1AL",
+    "lat": 54.59673,
+    "lng": -5.892918,
+    "url": "https://www.just-eat.co.uk/restaurants-kfc-connswater/menu",
     "items": [
       {
         "name": "Festive Loaded Fries",
         "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT5"
-    ],
-    "located": true
-  },
-  {
-    "id": "300214",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - South",
-    "uniqueName": "chick-n-dip-from-dominos---belfast---south-ballymurphy",
-    "address": "Dominos, 2 Lisburn Road, BELFAST, BT9 6AA",
-    "postalCode": "BT9 6AA",
-    "lat": 54.587925,
-    "lng": -5.936624,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---south-ballymurphy/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
       }
     ],
     "foundIn": [
@@ -430,45 +450,5 @@
       "BT5"
     ],
     "located": false
-  },
-  {
-    "id": "228830",
-    "name": "Apache pizza (Dundonald)",
-    "uniqueName": "apache-pizza-dundonald-dundonald",
-    "address": "63 Comber Road\nDundonald, Belfast, BT16 2AE",
-    "postalCode": "BT16 2AE",
-    "lat": 54.59249,
-    "lng": -5.811238,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-dundonald-dundonald/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
-      }
-    ],
-    "foundIn": [
-      "BT5"
-    ],
-    "located": true
-  },
-  {
-    "id": "163353",
-    "name": "Apache Pizza (Dublin road)",
-    "uniqueName": "apache-belfast",
-    "address": "87 Dublin Road, Belfast, BT2 7HF",
-    "postalCode": "BT2 7HF",
-    "lat": 54.59078,
-    "lng": -5.93359,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-belfast/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
-      }
-    ],
-    "foundIn": [
-      "BT5"
-    ],
-    "located": true
   }
 ]
