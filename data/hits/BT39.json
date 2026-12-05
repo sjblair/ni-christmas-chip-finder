@@ -1,25 +1,5 @@
 [
   {
-    "id": "251115",
-    "name": "Bally Busters",
-    "uniqueName": "bally-busters-doagh",
-    "address": "22-26 The Square, Ballyclare, BT39 9BB",
-    "postalCode": "BT39 9BB",
-    "lat": 54.75308,
-    "lng": -6.001239,
-    "url": "https://www.just-eat.co.uk/restaurants-bally-busters-doagh/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1300
-      }
-    ],
-    "foundIn": [
-      "BT39"
-    ],
-    "located": true
-  },
-  {
     "id": "51401",
     "name": "New Mossley Chippy",
     "uniqueName": "new--mossley-chippy-newtownabbey",
@@ -40,6 +20,26 @@
     "located": true
   },
   {
+    "id": "251115",
+    "name": "Bally Busters",
+    "uniqueName": "bally-busters-doagh",
+    "address": "22-26 The Square, Ballyclare, BT39 9BB",
+    "postalCode": "BT39 9BB",
+    "lat": 54.75308,
+    "lng": -6.001239,
+    "url": "https://www.just-eat.co.uk/restaurants-bally-busters-doagh/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1300
+      }
+    ],
+    "foundIn": [
+      "BT39"
+    ],
+    "located": true
+  },
+  {
     "id": "295254",
     "name": "Caf\u00e9 Roo",
     "uniqueName": "cafe-roo-doagh",
@@ -52,6 +52,46 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1345
+      }
+    ],
+    "foundIn": [
+      "BT39"
+    ],
+    "located": true
+  },
+  {
+    "id": "183735",
+    "name": "Domino's - Ballyclare",
+    "uniqueName": "dominos-ballyclare-doagh",
+    "address": "50 The Square, BALLYCLARE, BT39 9BB",
+    "postalCode": "BT39 9BB",
+    "lat": 54.752799,
+    "lng": -6.002331,
+    "url": "https://www.just-eat.co.uk/restaurants-dominos-ballyclare-doagh/menu",
+    "items": [
+      {
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
+      }
+    ],
+    "foundIn": [
+      "BT39"
+    ],
+    "located": true
+  },
+  {
+    "id": "300244",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Ballyclare",
+    "uniqueName": "chick-n-dip-from-dominos---ballyclare-doagh",
+    "address": "Dominos, 50 The Square, BALLYCLARE, BT39 9BB",
+    "postalCode": "BT39 9BB",
+    "lat": 54.752823,
+    "lng": -6.002354,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---ballyclare-doagh/menu",
+    "items": [
+      {
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
       }
     ],
     "foundIn": [

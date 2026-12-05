@@ -1,5 +1,25 @@
 [
   {
+    "id": "270992",
+    "name": "Smash N Bird",
+    "uniqueName": "smash-n-birdcomamoney",
+    "address": "38 Clooney Terrace, Londonderry, BT47 6AP",
+    "postalCode": "BT47 6AP",
+    "lat": 54.995188,
+    "lng": -7.310066,
+    "url": "https://www.just-eat.co.uk/restaurants-smash-n-birdcomamoney/menu",
+    "items": [
+      {
+        "name": "Buttermilk Chicken Festive Fries",
+        "pricePence": 1000
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
     "id": "318515",
     "name": "Kennedy's",
     "uniqueName": "kennedys-edenballymore-bt48",
@@ -16,6 +36,66 @@
       {
         "name": "Turkey & Ham Festive Chips",
         "pricePence": 1210
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "175647",
+    "name": "Domino's - Derry - Londonderry - Strand Road",
+    "uniqueName": "dominos-derry-londonderry-cityside-edenballymore",
+    "address": "124 Strand Road, Derry, Derry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.007324,
+    "lng": -7.319314,
+    "url": "https://www.just-eat.co.uk/restaurants-dominos-derry-londonderry-cityside-edenballymore/menu",
+    "items": [
+      {
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "300287",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Derry  - Cityside",
+    "uniqueName": "chick-n-dip-from-dominos---derry----cityside-edenballymore",
+    "address": "Dominos, 124 Strand Road, Derry, Derry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.0077,
+    "lng": -7.319376,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---derry----cityside-edenballymore/menu",
+    "items": [
+      {
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "188213",
+    "name": "Red Barrel Street Food",
+    "uniqueName": "red-barrel-street-food-edenballymore",
+    "address": "Unit M15A Northside Village, London Derry, BT48 8NN",
+    "postalCode": "BT48 8NN",
+    "lat": 55.028233,
+    "lng": -7.316237,
+    "url": "https://www.just-eat.co.uk/restaurants-red-barrel-street-food-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1200
       }
     ],
     "foundIn": [
@@ -48,46 +128,6 @@
     "located": true
   },
   {
-    "id": "188213",
-    "name": "Red Barrel Street Food",
-    "uniqueName": "red-barrel-street-food-edenballymore",
-    "address": "Unit M15A Northside Village, London Derry, BT48 8NN",
-    "postalCode": "BT48 8NN",
-    "lat": 55.028233,
-    "lng": -7.316237,
-    "url": "https://www.just-eat.co.uk/restaurants-red-barrel-street-food-edenballymore/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
-    "id": "99289",
-    "name": "KFC Londonderry - Lesley Retail Park",
-    "uniqueName": "kfclesleyretailpark-edenballymore",
-    "address": "Strand Road, Londonderry, BT48 7PB",
-    "postalCode": "BT48 7PB",
-    "lat": 55.008954,
-    "lng": -7.316989,
-    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
     "id": "439791",
     "name": "Urban Fuel",
     "uniqueName": "urban-fuel-edenballymore",
@@ -100,6 +140,26 @@
       {
         "name": "Festive Fries",
         "pricePence": 750
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "83485",
+    "name": "Apache Pizza (Cityside)",
+    "uniqueName": "apache-pizza-edenballymore",
+    "address": "12 Waterloo Place, Londonderry, BT48 6BU",
+    "postalCode": "BT48 6BU",
+    "lat": 54.99798,
+    "lng": -7.321187,
+    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-edenballymore/menu",
+    "items": [
+      {
+        "name": "Ham Hock And Stuffing Loaded Fries",
+        "pricePence": 799
       }
     ],
     "foundIn": [
