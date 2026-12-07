@@ -176,26 +176,6 @@
     "located": true
   },
   {
-    "id": "131434",
-    "name": "Chips N Things",
-    "uniqueName": "chips-n-things-new-newtownabbey",
-    "address": "870 Shore Road, Newtownabbey, BT36 7DQ",
-    "postalCode": "BT36 7DQ",
-    "lat": 54.647554,
-    "lng": -5.92195,
-    "url": "https://www.just-eat.co.uk/restaurants-chips-n-things-new-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1408
-      }
-    ],
-    "foundIn": [
-      "BT37"
-    ],
-    "located": true
-  },
-  {
     "id": "159506",
     "name": "Ballyduff Chippy",
     "uniqueName": "ballyduff-chippy-newtownabbey",
@@ -212,6 +192,26 @@
       {
         "name": "Christmas Chip - Without Stuffing",
         "pricePence": 1195
+      }
+    ],
+    "foundIn": [
+      "BT37"
+    ],
+    "located": true
+  },
+  {
+    "id": "251115",
+    "name": "Bally Busters",
+    "uniqueName": "bally-busters-doagh",
+    "address": "22-26 The Square, Ballyclare, BT39 9BB",
+    "postalCode": "BT39 9BB",
+    "lat": 54.75308,
+    "lng": -6.001239,
+    "url": "https://www.just-eat.co.uk/restaurants-bally-busters-doagh/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1300
       }
     ],
     "foundIn": [
@@ -304,38 +304,18 @@
     "located": true
   },
   {
-    "id": "266593",
-    "name": "Murphy Browns",
-    "uniqueName": "murphy-browns-low-wood",
-    "address": "186 Cavehill Road, Belfast, BT15 5EX",
-    "postalCode": "BT15 5EX",
-    "lat": 54.6327,
-    "lng": -5.94791,
-    "url": "https://www.just-eat.co.uk/restaurants-murphy-browns-low-wood/menu",
-    "items": [
-      {
-        "name": "Christmas Chips \ud83c\udf84",
-        "pricePence": 1600
-      }
-    ],
-    "foundIn": [
-      "BT37"
-    ],
-    "located": true
-  },
-  {
-    "id": "432999",
-    "name": "Berlin Gemuse Kebap Haus",
-    "uniqueName": "berlin-gemuse-kebap-haus-ballysillan-lower",
-    "address": "Unit 2 hillview retail park , crumlin road, Belfast, BT14 7EL",
-    "postalCode": "BT14 7EL",
-    "lat": 54.6121089,
-    "lng": -5.9539494,
-    "url": "https://www.just-eat.co.uk/restaurants-berlin-gemuse-kebap-haus-ballysillan-lower/menu",
+    "id": "6537",
+    "name": "Pizzarella",
+    "uniqueName": "pizzarella",
+    "address": "376A Antrim Road, Glengornley, BT36 5EB",
+    "postalCode": "BT36 5EB",
+    "lat": 54.673084,
+    "lng": -5.960944,
+    "url": "https://www.just-eat.co.uk/restaurants-pizzarella/menu",
     "items": [
       {
         "name": "Christmas Chips",
-        "pricePence": 1200
+        "pricePence": 1095
       }
     ],
     "foundIn": [
@@ -368,18 +348,18 @@
     "located": true
   },
   {
-    "id": "251115",
-    "name": "Bally Busters",
-    "uniqueName": "bally-busters-doagh",
-    "address": "22-26 The Square, Ballyclare, BT39 9BB",
-    "postalCode": "BT39 9BB",
-    "lat": 54.75308,
-    "lng": -6.001239,
-    "url": "https://www.just-eat.co.uk/restaurants-bally-busters-doagh/menu",
+    "id": "131434",
+    "name": "Chips N Things",
+    "uniqueName": "chips-n-things-new-newtownabbey",
+    "address": "870 Shore Road, Newtownabbey, BT36 7DQ",
+    "postalCode": "BT36 7DQ",
+    "lat": 54.647554,
+    "lng": -5.92195,
+    "url": "https://www.just-eat.co.uk/restaurants-chips-n-things-new-newtownabbey/menu",
     "items": [
       {
         "name": "Christmas Chip",
-        "pricePence": 1300
+        "pricePence": 1408
       }
     ],
     "foundIn": [
@@ -448,6 +428,26 @@
     "located": true
   },
   {
+    "id": "266593",
+    "name": "Murphy Browns",
+    "uniqueName": "murphy-browns-low-wood",
+    "address": "186 Cavehill Road, Belfast, BT15 5EX",
+    "postalCode": "BT15 5EX",
+    "lat": 54.6327,
+    "lng": -5.94791,
+    "url": "https://www.just-eat.co.uk/restaurants-murphy-browns-low-wood/menu",
+    "items": [
+      {
+        "name": "Christmas Chips \ud83c\udf84",
+        "pricePence": 1600
+      }
+    ],
+    "foundIn": [
+      "BT37"
+    ],
+    "located": true
+  },
+  {
     "id": "243029",
     "name": "Gracie's Deli",
     "uniqueName": "gracies-deli-newtownabbey",
@@ -460,6 +460,26 @@
       {
         "name": "Christmas Chips With Turkey/Ham/Stuffing And Cocktail Sausages Smothered In Gravy",
         "pricePence": 995
+      }
+    ],
+    "foundIn": [
+      "BT37"
+    ],
+    "located": true
+  },
+  {
+    "id": "432999",
+    "name": "Berlin Gemuse Kebap Haus",
+    "uniqueName": "berlin-gemuse-kebap-haus-ballysillan-lower",
+    "address": "Unit 2 hillview retail park , crumlin road, Belfast, BT14 7EL",
+    "postalCode": "BT14 7EL",
+    "lat": 54.6121089,
+    "lng": -5.9539494,
+    "url": "https://www.just-eat.co.uk/restaurants-berlin-gemuse-kebap-haus-ballysillan-lower/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1200
       }
     ],
     "foundIn": [
@@ -576,6 +596,26 @@
     "lat": 54.603387,
     "lng": -5.940924,
     "url": "https://www.just-eat.co.uk/restaurants-kfc-shankhill/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
+      }
+    ],
+    "foundIn": [
+      "BT37"
+    ],
+    "located": true
+  },
+  {
+    "id": "72478",
+    "name": "KFC Connswater",
+    "uniqueName": "kfc-connswater",
+    "address": "Arches Retail Park, Connswater, Belfast, BT4 1AL",
+    "postalCode": "BT4 1AL",
+    "lat": 54.59673,
+    "lng": -5.892918,
+    "url": "https://www.just-eat.co.uk/restaurants-kfc-connswater/menu",
     "items": [
       {
         "name": "Festive Loaded Fries",

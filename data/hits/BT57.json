@@ -12,6 +12,10 @@
       {
         "name": "Festive Fries",
         "pricePence": 1200
+      },
+      {
+        "name": "Buttermilk Chicken Festive Fries",
+        "pricePence": 1000
       }
     ],
     "foundIn": [

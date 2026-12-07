@@ -100,28 +100,8 @@
     "located": true
   },
   {
-    "id": "125703",
-    "name": "Bob and Berts - Coleraine",
-    "uniqueName": "bobandberts-coleraine",
-    "address": "32A The Diamond, Coleraine, BT52 1DP",
-    "postalCode": "BT52 1DP",
-    "lat": 55.131898,
-    "lng": -6.670875,
-    "url": "https://www.just-eat.co.uk/restaurants-bobandberts-coleraine/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT52"
-    ],
-    "located": true
-  },
-  {
-    "id": "278293",
-    "name": "Just Eat store 278293",
+    "id": "110303",
+    "name": "Just Eat store 110303",
     "uniqueName": "",
     "address": "",
     "postalCode": "",
@@ -130,8 +110,8 @@
     "url": "",
     "items": [
       {
-        "name": "Festive Fries",
-        "pricePence": 1200
+        "name": "Christmas Loaded Chips",
+        "pricePence": 1090
       }
     ],
     "foundIn": [
@@ -160,8 +140,8 @@
     "located": true
   },
   {
-    "id": "110303",
-    "name": "Just Eat store 110303",
+    "id": "278293",
+    "name": "Just Eat store 278293",
     "uniqueName": "",
     "address": "",
     "postalCode": "",
@@ -170,8 +150,12 @@
     "url": "",
     "items": [
       {
-        "name": "Christmas Loaded Chips",
-        "pricePence": 1090
+        "name": "Festive Fries",
+        "pricePence": 1200
+      },
+      {
+        "name": "Buttermilk Chicken Festive Fries",
+        "pricePence": 1000
       }
     ],
     "foundIn": [
@@ -188,26 +172,6 @@
     "lat": 55.129252,
     "lng": -6.670828,
     "url": "https://www.just-eat.co.uk/restaurants-dominos-coleraine-ballylintagh/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT52"
-    ],
-    "located": true
-  },
-  {
-    "id": "300276",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Coleraine",
-    "uniqueName": "chick-n-dip-from-dominos---coleraine-ballylintagh",
-    "address": "Dominos, 3 Dunmore Street, COLERAINE, BT52 1EL",
-    "postalCode": "BT52 1EL",
-    "lat": 55.129253,
-    "lng": -6.670828,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---coleraine-ballylintagh/menu",
     "items": [
       {
         "name": "Loaded Fries - Festive",
@@ -238,6 +202,26 @@
       "BT52"
     ],
     "located": false
+  },
+  {
+    "id": "300276",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Coleraine",
+    "uniqueName": "chick-n-dip-from-dominos---coleraine-ballylintagh",
+    "address": "Dominos, 3 Dunmore Street, COLERAINE, BT52 1EL",
+    "postalCode": "BT52 1EL",
+    "lat": 55.129253,
+    "lng": -6.670828,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---coleraine-ballylintagh/menu",
+    "items": [
+      {
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
+      }
+    ],
+    "foundIn": [
+      "BT52"
+    ],
+    "located": true
   },
   {
     "id": "185300",
