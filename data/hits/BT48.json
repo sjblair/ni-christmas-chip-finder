@@ -84,6 +84,26 @@
     "located": true
   },
   {
+    "id": "99289",
+    "name": "KFC Londonderry - Lesley Retail Park",
+    "uniqueName": "kfclesleyretailpark-edenballymore",
+    "address": "Strand Road, Londonderry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.008954,
+    "lng": -7.316989,
+    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
     "id": "246712",
     "name": "McMullan Foods @ Avenue 17",
     "uniqueName": "mcmullan-foods--avenue-17-edenballymore",
@@ -133,7 +153,7 @@
     "uniqueName": "urban-fuel-edenballymore",
     "address": "Strand Road Derry/Londonderry,, Londonderry, BT48 7PX",
     "postalCode": "BT48 7PX",
-    "lat": 55.000073,
+    "lat": 55.000072,
     "lng": -7.321789,
     "url": "https://www.just-eat.co.uk/restaurants-urban-fuel-edenballymore/menu",
     "items": [
@@ -173,7 +193,7 @@
     "uniqueName": "golden-chippy-edenballymore",
     "address": "146a Bishop Street, Derry, BT48 6UJ",
     "postalCode": "BT48 6UJ",
-    "lat": 54.990912,
+    "lat": 54.990913,
     "lng": -7.327731,
     "url": "https://www.just-eat.co.uk/restaurants-golden-chippy-edenballymore/menu",
     "items": [

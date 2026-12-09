@@ -37,7 +37,15 @@
         },
         {
           "name": "Festive Fries Small",
-          "pricePence": 950
+          "pricePence": 900
+        },
+        {
+          "name": "Large Festive Fries",
+          "pricePence": 1200
+        },
+        {
+          "name": "Small Festive Fries",
+          "pricePence": 900
         }
       ],
       "foundIn": [
@@ -605,7 +613,7 @@
       "uniqueName": "ards-fish-and-chip-co-comber-bt23",
       "address": "5-7 Old Cross St,, Newtownards, BT23 7NW",
       "postalCode": "BT23 7NW",
-      "lat": 54.591472,
+      "lat": 54.591473,
       "lng": -5.69311,
       "url": "https://www.just-eat.co.uk/restaurants-ards-fish-and-chip-co-comber-bt23/menu",
       "items": [
@@ -653,7 +661,7 @@
       "uniqueName": "asda---dundonald-dundonald",
       "address": "1009 Upper Newtownards Road, Dundonald, BT16 1RN",
       "postalCode": "BT16 1RN",
-      "lat": 54.593728,
+      "lat": 54.593727,
       "lng": -5.802061,
       "url": "https://www.just-eat.co.uk/restaurants-asda---dundonald-dundonald/menu",
       "items": [
@@ -674,7 +682,7 @@
       "uniqueName": "asda-newtownards-comber",
       "address": "7 Circular Road Ards Shopping Centrew, Newtownards, BT23 4EU",
       "postalCode": "BT23 4EU",
-      "lat": 54.592565,
+      "lat": 54.592564,
       "lng": -5.709554,
       "url": "https://www.just-eat.co.uk/restaurants-asda-newtownards-comber/menu",
       "items": [
@@ -694,7 +702,7 @@
       "uniqueName": "asda-portadown-ballymacanallen",
       "address": "Bridge Street, Portadown, BT63 5AQ",
       "postalCode": "BT63 5AQ",
-      "lat": 54.428641,
+      "lat": 54.428642,
       "lng": -6.435236,
       "url": "https://www.just-eat.co.uk/restaurants-asda-portadown-ballymacanallen/menu",
       "items": [
@@ -717,8 +725,8 @@
       "uniqueName": "asda-shore-road-low-wood",
       "address": "219 Shore Road, Belfast, BT15 3PR",
       "postalCode": "BT15 3PR",
-      "lat": 54.6278284,
-      "lng": -5.9213653,
+      "lat": 54.627827,
+      "lng": -5.921365,
       "url": "https://www.just-eat.co.uk/restaurants-asda-shore-road-low-wood/menu",
       "items": [
         {
@@ -740,7 +748,7 @@
       "uniqueName": "asda-westwood-andersonstown",
       "address": "Unit 1 , Westwood Centre , Kennedy Way, Belfast, BT11 9AP",
       "postalCode": "BT11 9AP",
-      "lat": 54.577684,
+      "lat": 54.577682,
       "lng": -5.977838,
       "url": "https://www.just-eat.co.uk/restaurants-asda-westwood-andersonstown/menu",
       "items": [
@@ -940,8 +948,8 @@
       "uniqueName": "berlin-gemuse-kebap-haus-ballysillan-lower",
       "address": "Unit 2 hillview retail park , crumlin road, Belfast, BT14 7EL",
       "postalCode": "BT14 7EL",
-      "lat": 54.6121089,
-      "lng": -5.9539494,
+      "lat": 54.612106,
+      "lng": -5.953949,
       "url": "https://www.just-eat.co.uk/restaurants-berlin-gemuse-kebap-haus-ballysillan-lower/menu",
       "items": [
         {
@@ -1035,31 +1043,6 @@
         "BT4",
         "BT5",
         "BT16"
-      ],
-      "located": true
-    },
-    {
-      "id": "279996",
-      "name": "Bob and Berts - Ann Street",
-      "uniqueName": "bob-and-berts-ann-street-belfast",
-      "address": "38-40 Ann St, Belfast BT1 4EG, United Kingdom, Belfast, BT1 4EG",
-      "postalCode": "BT1 4EG",
-      "lat": 54.599206,
-      "lng": -5.926068,
-      "url": "https://www.just-eat.co.uk/restaurants-bob-and-berts-ann-street-belfast/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 1345
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT7",
-        "BT12",
-        "BT13",
-        "BT15"
       ],
       "located": true
     },
@@ -1158,7 +1141,7 @@
       "uniqueName": "cafe-roo-doagh",
       "address": "66 Main Street, Ballyclare, BT39 9AA",
       "postalCode": "BT39 9AA",
-      "lat": 54.751867,
+      "lat": 54.751865,
       "lng": -6.000082,
       "url": "https://www.just-eat.co.uk/restaurants-cafe-roo-doagh/menu",
       "items": [
@@ -2595,7 +2578,7 @@
       "uniqueName": "dominos---comber-comber",
       "address": "61 Castle Street, Comber, BT23 5DY",
       "postalCode": "BT23 5DY",
-      "lat": 54.551187,
+      "lat": 54.551186,
       "lng": -5.747308,
       "url": "https://www.just-eat.co.uk/restaurants-dominos---comber-comber/menu",
       "items": [
@@ -2777,7 +2760,7 @@
       "uniqueName": "dominos---maghera-upperlands",
       "address": "7 Hall Street, Maghera, BT46 5DA",
       "postalCode": "BT46 5DA",
-      "lat": 54.843974,
+      "lat": 54.843975,
       "lng": -6.674465,
       "url": "https://www.just-eat.co.uk/restaurants-dominos---maghera-upperlands/menu",
       "items": [
@@ -3199,7 +3182,7 @@
       "uniqueName": "golden-chippy-edenballymore",
       "address": "146a Bishop Street, Derry, BT48 6UJ",
       "postalCode": "BT48 6UJ",
-      "lat": 54.990912,
+      "lat": 54.990913,
       "lng": -7.327731,
       "url": "https://www.just-eat.co.uk/restaurants-golden-chippy-edenballymore/menu",
       "items": [
@@ -3390,7 +3373,7 @@
         },
         {
           "name": "Festive Chip (Large)",
-          "pricePence": 1000
+          "pricePence": 1100
         }
       ],
       "foundIn": [
@@ -3408,7 +3391,7 @@
       "uniqueName": "hotstuff-balloo",
       "address": "17 ashbury avenue, Bangor, BT19 6TH",
       "postalCode": "BT19 6TH",
-      "lat": 54.648437,
+      "lat": 54.648438,
       "lng": -5.635735,
       "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
       "items": [
@@ -3495,7 +3478,7 @@
       "uniqueName": "jjs-chippy-ltd-ballymagee",
       "address": "19 Clandeboye Road, Bangor, BT20 3LB",
       "postalCode": "BT20 3LB",
-      "lat": 54.654089,
+      "lat": 54.65409,
       "lng": -5.679814,
       "url": "https://www.just-eat.co.uk/restaurants-jjs-chippy-ltd-ballymagee/menu",
       "items": [
@@ -4822,6 +4805,46 @@
       "located": true
     },
     {
+      "id": "99289",
+      "name": "KFC Londonderry - Lesley Retail Park",
+      "uniqueName": "kfclesleyretailpark-edenballymore",
+      "address": "Strand Road, Londonderry, BT48 7PB",
+      "postalCode": "BT48 7PB",
+      "lat": 55.008954,
+      "lng": -7.316989,
+      "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 499
+        }
+      ],
+      "foundIn": [
+        "BT48"
+      ],
+      "located": true
+    },
+    {
+      "id": "170595",
+      "name": "KFC Newtownards",
+      "uniqueName": "kfc-newtownards-comber",
+      "address": "1 Belfast Road\r\nCorporation South\r\nNewtownards, Down, BT23 4BJ",
+      "postalCode": "BT23 4BJ",
+      "lat": 54.591413,
+      "lng": -5.711116,
+      "url": "https://www.just-eat.co.uk/restaurants-kfc-newtownards-comber/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 499
+        }
+      ],
+      "foundIn": [
+        "BT16"
+      ],
+      "located": true
+    },
+    {
       "id": "81390",
       "name": "KFC Shankill",
       "uniqueName": "kfc-shankhill",
@@ -5632,7 +5655,7 @@
       "uniqueName": "phat-b-burger-ballymagee-",
       "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
       "postalCode": "BT20 5BG",
-      "lat": 54.663665,
+      "lat": 54.663666,
       "lng": -5.666689,
       "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
       "items": [
@@ -6115,7 +6138,7 @@
       "uniqueName": "tasty-nosh---belfast-city-centre-belfast-bt1",
       "address": "8 Church Lane, Belfast, BT1 4QN",
       "postalCode": "BT1 4QN",
-      "lat": 54.600169,
+      "lat": 54.60017,
       "lng": -5.92548,
       "url": "https://www.just-eat.co.uk/restaurants-tasty-nosh---belfast-city-centre-belfast-bt1/menu",
       "items": [
@@ -6132,7 +6155,6 @@
         "BT6",
         "BT7",
         "BT9",
-        "BT10",
         "BT12",
         "BT13",
         "BT14",
@@ -6379,7 +6401,7 @@
       "uniqueName": "the-chip-inn-coleraine",
       "address": "2 The Rope Walk, Coleraine, BT51 3HA",
       "postalCode": "BT51 3HA",
-      "lat": 55.125383,
+      "lat": 55.12538,
       "lng": -6.679381,
       "url": "https://www.just-eat.co.uk/restaurants-the-chip-inn-coleraine/menu",
       "items": [
@@ -6688,27 +6710,6 @@
       "located": true
     },
     {
-      "id": "198265",
-      "name": "The Railway Fryer - Burger Bar & Kebabs",
-      "uniqueName": "the-railway-fryer-newtownabbey",
-      "address": "1 Crescent Corner, Newtownabbey, BT36 5PB",
-      "postalCode": "BT36 5PB",
-      "lat": 54.696042,
-      "lng": -5.950338,
-      "url": "https://www.just-eat.co.uk/restaurants-the-railway-fryer-newtownabbey/menu",
-      "items": [
-        {
-          "name": "Christmas Chip",
-          "pricePence": 1290
-        }
-      ],
-      "foundIn": [
-        "BT36",
-        "BT37"
-      ],
-      "located": true
-    },
-    {
       "id": "226433",
       "name": "The Ranch",
       "uniqueName": "the-ranch-comber",
@@ -6806,7 +6807,7 @@
       "uniqueName": "thr-sugar-shack-silverwood",
       "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
       "postalCode": "BT66 8EB",
-      "lat": 54.460013,
+      "lat": 54.460014,
       "lng": -6.332809,
       "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
       "items": [
@@ -6968,7 +6969,7 @@
       "uniqueName": "urban-fuel-edenballymore",
       "address": "Strand Road Derry/Londonderry,, Londonderry, BT48 7PX",
       "postalCode": "BT48 7PX",
-      "lat": 55.000073,
+      "lat": 55.000072,
       "lng": -7.321789,
       "url": "https://www.just-eat.co.uk/restaurants-urban-fuel-edenballymore/menu",
       "items": [

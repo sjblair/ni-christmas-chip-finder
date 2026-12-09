@@ -44,26 +44,6 @@
     "located": false
   },
   {
-    "id": "232598",
-    "name": "Corcrain Chippy",
-    "uniqueName": "corcrain-chippy-ballynaghty",
-    "address": "3 Corcrain Avenue\nPortadown, Craigavon, BT62 4AF",
-    "postalCode": "BT62 4AF",
-    "lat": 54.4258041,
-    "lng": -6.460443,
-    "url": "https://www.just-eat.co.uk/restaurants-corcrain-chippy-ballynaghty/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1400
-      }
-    ],
-    "foundIn": [
-      "BT62"
-    ],
-    "located": true
-  },
-  {
     "id": "249534",
     "name": "Just Eat store 249534",
     "uniqueName": "",
@@ -84,18 +64,18 @@
     "located": false
   },
   {
-    "id": "84630",
-    "name": "The Full Monty",
-    "uniqueName": "the-full-monty-new-ballymacanallen",
-    "address": "81 Bridge Street, Portadown, BT63 5AA",
-    "postalCode": "BT63 5AA",
-    "lat": 54.425687,
-    "lng": -6.438377,
-    "url": "https://www.just-eat.co.uk/restaurants-the-full-monty-new-ballymacanallen/menu",
+    "id": "232598",
+    "name": "Corcrain Chippy",
+    "uniqueName": "corcrain-chippy-ballynaghty",
+    "address": "3 Corcrain Avenue\nPortadown, Craigavon, BT62 4AF",
+    "postalCode": "BT62 4AF",
+    "lat": 54.4258041,
+    "lng": -6.460443,
+    "url": "https://www.just-eat.co.uk/restaurants-corcrain-chippy-ballynaghty/menu",
     "items": [
       {
-        "name": "Festive Chip",
-        "pricePence": 1075
+        "name": "Christmas Chips",
+        "pricePence": 1400
       }
     ],
     "foundIn": [
@@ -164,18 +144,18 @@
     "located": false
   },
   {
-    "id": "106962",
-    "name": "Apache Pizza (Portadown)",
-    "uniqueName": "apache-pizza-portadown-new-ballynaghty",
-    "address": "21D High Street, Portadown, BT62 1HZ",
-    "postalCode": "BT62 1HZ",
-    "lat": 54.422897,
-    "lng": -6.44299,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portadown-new-ballynaghty/menu",
+    "id": "84630",
+    "name": "The Full Monty",
+    "uniqueName": "the-full-monty-new-ballymacanallen",
+    "address": "81 Bridge Street, Portadown, BT63 5AA",
+    "postalCode": "BT63 5AA",
+    "lat": 54.425687,
+    "lng": -6.438377,
+    "url": "https://www.just-eat.co.uk/restaurants-the-full-monty-new-ballymacanallen/menu",
     "items": [
       {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
+        "name": "Festive Chip",
+        "pricePence": 1075
       }
     ],
     "foundIn": [
@@ -206,5 +186,25 @@
       "BT62"
     ],
     "located": false
+  },
+  {
+    "id": "106962",
+    "name": "Apache Pizza (Portadown)",
+    "uniqueName": "apache-pizza-portadown-new-ballynaghty",
+    "address": "21D High Street, Portadown, BT62 1HZ",
+    "postalCode": "BT62 1HZ",
+    "lat": 54.422897,
+    "lng": -6.44299,
+    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portadown-new-ballynaghty/menu",
+    "items": [
+      {
+        "name": "Ham Hock And Stuffing Loaded Fries",
+        "pricePence": 799
+      }
+    ],
+    "foundIn": [
+      "BT62"
+    ],
+    "located": true
   }
 ]

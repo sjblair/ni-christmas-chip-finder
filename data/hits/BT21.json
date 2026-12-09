@@ -20,6 +20,26 @@
     "located": true
   },
   {
+    "id": "292472",
+    "name": "Phat B Burger",
+    "uniqueName": "phat-b-burger-ballymagee-",
+    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
+    "postalCode": "BT20 5BG",
+    "lat": 54.663666,
+    "lng": -5.666689,
+    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1495
+      }
+    ],
+    "foundIn": [
+      "BT21"
+    ],
+    "located": true
+  },
+  {
     "id": "210823",
     "name": "Marciano\u2019s Plus",
     "uniqueName": "marcianos-plus-ballymagee",
@@ -36,26 +56,6 @@
       {
         "name": "Christmas Dinner Loaded Chips - Regular Size",
         "pricePence": 1170
-      }
-    ],
-    "foundIn": [
-      "BT21"
-    ],
-    "located": true
-  },
-  {
-    "id": "443145",
-    "name": "The Snack Shack- Bangor",
-    "uniqueName": "the-snack-shack-ballymagee",
-    "address": "14 Gray's Hill, Bangor, BT20 3BB",
-    "postalCode": "BT20 3BB",
-    "lat": 54.661876,
-    "lng": -5.672979,
-    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-ballymagee/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
       }
     ],
     "foundIn": [
@@ -84,18 +84,18 @@
     "located": true
   },
   {
-    "id": "292472",
-    "name": "Phat B Burger",
-    "uniqueName": "phat-b-burger-ballymagee-",
-    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
-    "postalCode": "BT20 5BG",
-    "lat": 54.663665,
-    "lng": -5.666689,
-    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
+    "id": "443145",
+    "name": "The Snack Shack- Bangor",
+    "uniqueName": "the-snack-shack-ballymagee",
+    "address": "14 Gray's Hill, Bangor, BT20 3BB",
+    "postalCode": "BT20 3BB",
+    "lat": 54.661876,
+    "lng": -5.672979,
+    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-ballymagee/menu",
     "items": [
       {
-        "name": "Festive Fries",
-        "pricePence": 1495
+        "name": "Christmas Chips",
+        "pricePence": 850
       }
     ],
     "foundIn": [
@@ -144,14 +144,14 @@
     "located": true
   },
   {
-    "id": "300279",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Bangor (NI)",
-    "uniqueName": "chick-n-dip-from-dominos---bangor-ni-ballymagee",
-    "address": "Dominos, 96 Abbey Street, BANGOR, BT20 4JB",
-    "postalCode": "BT20 4JB",
-    "lat": 54.65696,
-    "lng": -5.674096,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---bangor-ni-ballymagee/menu",
+    "id": "300112",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Bangor - Ashbury",
+    "uniqueName": "chick-n-dip-from-dominos---bangor---ashbury-balloo",
+    "address": "Dominos, Unit 11, Ashbury Shopping Centre, Bangor, BT19 6TH",
+    "postalCode": "BT19 6TH",
+    "lat": 54.648098,
+    "lng": -5.637247,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---bangor---ashbury-balloo/menu",
     "items": [
       {
         "name": "Loaded Fries - Festive",
@@ -164,14 +164,14 @@
     "located": true
   },
   {
-    "id": "300112",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Bangor - Ashbury",
-    "uniqueName": "chick-n-dip-from-dominos---bangor---ashbury-balloo",
-    "address": "Dominos, Unit 11, Ashbury Shopping Centre, Bangor, BT19 6TH",
-    "postalCode": "BT19 6TH",
-    "lat": 54.648098,
-    "lng": -5.637247,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---bangor---ashbury-balloo/menu",
+    "id": "300279",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Bangor (NI)",
+    "uniqueName": "chick-n-dip-from-dominos---bangor-ni-ballymagee",
+    "address": "Dominos, 96 Abbey Street, BANGOR, BT20 4JB",
+    "postalCode": "BT20 4JB",
+    "lat": 54.65696,
+    "lng": -5.674096,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---bangor-ni-ballymagee/menu",
     "items": [
       {
         "name": "Loaded Fries - Festive",

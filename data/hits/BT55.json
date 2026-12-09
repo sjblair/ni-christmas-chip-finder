@@ -25,73 +25,13 @@
     "uniqueName": "the-chip-inn-coleraine",
     "address": "2 The Rope Walk, Coleraine, BT51 3HA",
     "postalCode": "BT51 3HA",
-    "lat": 55.125383,
+    "lat": 55.12538,
     "lng": -6.679381,
     "url": "https://www.just-eat.co.uk/restaurants-the-chip-inn-coleraine/menu",
     "items": [
       {
         "name": "Christmas Chip",
         "pricePence": 1404
-      }
-    ],
-    "foundIn": [
-      "BT55"
-    ],
-    "located": true
-  },
-  {
-    "id": "42440",
-    "name": "Turf 'n' Surf",
-    "uniqueName": "turfandsurf-bt51",
-    "address": "11 Waterside, Colraine, BT51 3DP",
-    "postalCode": "BT51 3DP",
-    "lat": 55.13178,
-    "lng": -6.67651,
-    "url": "https://www.just-eat.co.uk/restaurants-turfandsurf-bt51/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT55"
-    ],
-    "located": true
-  },
-  {
-    "id": "106260",
-    "name": "Gareth's Takeaway",
-    "uniqueName": "gareths-takeaway-portstewart",
-    "address": "173 Larkhill Filling Station Unit 2 Coleraine Road, Portstewart, BT55 7HU",
-    "postalCode": "BT55 7HU",
-    "lat": 55.174194,
-    "lng": -6.713566,
-    "url": "https://www.just-eat.co.uk/restaurants-gareths-takeaway-portstewart/menu",
-    "items": [
-      {
-        "name": "Festive Chips",
-        "pricePence": 1000
-      }
-    ],
-    "foundIn": [
-      "BT55"
-    ],
-    "located": true
-  },
-  {
-    "id": "110303",
-    "name": "The Prom Chippy",
-    "uniqueName": "the-prom-chippy-new-portstewart",
-    "address": "31A The Promenade, Portstewart, BT55 7AE",
-    "postalCode": "BT55 7AE",
-    "lat": 55.18535,
-    "lng": -6.718389,
-    "url": "https://www.just-eat.co.uk/restaurants-the-prom-chippy-new-portstewart/menu",
-    "items": [
-      {
-        "name": "Christmas Loaded Chips",
-        "pricePence": 1090
       }
     ],
     "foundIn": [
@@ -136,6 +76,66 @@
       {
         "name": "Christmas Fries",
         "pricePence": 1200
+      }
+    ],
+    "foundIn": [
+      "BT55"
+    ],
+    "located": true
+  },
+  {
+    "id": "106260",
+    "name": "Gareth's Takeaway",
+    "uniqueName": "gareths-takeaway-portstewart",
+    "address": "173 Larkhill Filling Station Unit 2 Coleraine Road, Portstewart, BT55 7HU",
+    "postalCode": "BT55 7HU",
+    "lat": 55.174194,
+    "lng": -6.713566,
+    "url": "https://www.just-eat.co.uk/restaurants-gareths-takeaway-portstewart/menu",
+    "items": [
+      {
+        "name": "Festive Chips",
+        "pricePence": 1000
+      }
+    ],
+    "foundIn": [
+      "BT55"
+    ],
+    "located": true
+  },
+  {
+    "id": "42440",
+    "name": "Turf 'n' Surf",
+    "uniqueName": "turfandsurf-bt51",
+    "address": "11 Waterside, Colraine, BT51 3DP",
+    "postalCode": "BT51 3DP",
+    "lat": 55.13178,
+    "lng": -6.67651,
+    "url": "https://www.just-eat.co.uk/restaurants-turfandsurf-bt51/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1095
+      }
+    ],
+    "foundIn": [
+      "BT55"
+    ],
+    "located": true
+  },
+  {
+    "id": "110303",
+    "name": "The Prom Chippy",
+    "uniqueName": "the-prom-chippy-new-portstewart",
+    "address": "31A The Promenade, Portstewart, BT55 7AE",
+    "postalCode": "BT55 7AE",
+    "lat": 55.18535,
+    "lng": -6.718389,
+    "url": "https://www.just-eat.co.uk/restaurants-the-prom-chippy-new-portstewart/menu",
+    "items": [
+      {
+        "name": "Christmas Loaded Chips",
+        "pricePence": 1090
       }
     ],
     "foundIn": [

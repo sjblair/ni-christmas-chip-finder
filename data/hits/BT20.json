@@ -40,26 +40,6 @@
     "located": true
   },
   {
-    "id": "441516",
-    "name": "Hotstuff",
-    "uniqueName": "hotstuff-balloo",
-    "address": "17 ashbury avenue, Bangor, BT19 6TH",
-    "postalCode": "BT19 6TH",
-    "lat": 54.648437,
-    "lng": -5.635735,
-    "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1000
-      }
-    ],
-    "foundIn": [
-      "BT20"
-    ],
-    "located": true
-  },
-  {
     "id": "210823",
     "name": "Marciano\u2019s Plus",
     "uniqueName": "marcianos-plus-ballymagee",
@@ -129,7 +109,7 @@
     "uniqueName": "phat-b-burger-ballymagee-",
     "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
     "postalCode": "BT20 5BG",
-    "lat": 54.663665,
+    "lat": 54.663666,
     "lng": -5.666689,
     "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
     "items": [
@@ -156,6 +136,26 @@
       {
         "name": "Christmas Chip",
         "pricePence": 860
+      }
+    ],
+    "foundIn": [
+      "BT20"
+    ],
+    "located": true
+  },
+  {
+    "id": "441516",
+    "name": "Hotstuff",
+    "uniqueName": "hotstuff-balloo",
+    "address": "17 ashbury avenue, Bangor, BT19 6TH",
+    "postalCode": "BT19 6TH",
+    "lat": 54.648438,
+    "lng": -5.635735,
+    "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1000
       }
     ],
     "foundIn": [
@@ -204,6 +204,50 @@
     "located": true
   },
   {
+    "id": "111584",
+    "name": "KFC Bangor County Down - South Circular Road",
+    "uniqueName": "kfc-bangorcountydown-southcircularroad",
+    "address": "South Circular Road, Balloo Link, Bangor, BT19 7HJ",
+    "postalCode": "BT19 7HJ",
+    "lat": 54.645756,
+    "lng": -5.669385,
+    "url": "https://www.just-eat.co.uk/restaurants-kfc-bangorcountydown-southcircularroad/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
+      }
+    ],
+    "foundIn": [
+      "BT20"
+    ],
+    "located": true
+  },
+  {
+    "id": "446861",
+    "name": "JJ's CHIPPY",
+    "uniqueName": "jjs-chippy-ltd-ballymagee",
+    "address": "19 Clandeboye Road, Bangor, BT20 3LB",
+    "postalCode": "BT20 3LB",
+    "lat": 54.65409,
+    "lng": -5.679814,
+    "url": "https://www.just-eat.co.uk/restaurants-jjs-chippy-ltd-ballymagee/menu",
+    "items": [
+      {
+        "name": "Festive Chip",
+        "pricePence": 1095
+      },
+      {
+        "name": "Stuffing Gravy Chip",
+        "pricePence": 795
+      }
+    ],
+    "foundIn": [
+      "BT20"
+    ],
+    "located": true
+  },
+  {
     "id": "183306",
     "name": "Domino's - Bangor (Northern Ireland)",
     "uniqueName": "dominos-bangor-northern-ireland-ballymagee",
@@ -236,50 +280,6 @@
       {
         "name": "Loaded Fries - Festive",
         "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT20"
-    ],
-    "located": true
-  },
-  {
-    "id": "111584",
-    "name": "KFC Bangor County Down - South Circular Road",
-    "uniqueName": "kfc-bangorcountydown-southcircularroad",
-    "address": "South Circular Road, Balloo Link, Bangor, BT19 7HJ",
-    "postalCode": "BT19 7HJ",
-    "lat": 54.645756,
-    "lng": -5.669385,
-    "url": "https://www.just-eat.co.uk/restaurants-kfc-bangorcountydown-southcircularroad/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT20"
-    ],
-    "located": true
-  },
-  {
-    "id": "446861",
-    "name": "JJ's CHIPPY",
-    "uniqueName": "jjs-chippy-ltd-ballymagee",
-    "address": "19 Clandeboye Road, Bangor, BT20 3LB",
-    "postalCode": "BT20 3LB",
-    "lat": 54.654089,
-    "lng": -5.679814,
-    "url": "https://www.just-eat.co.uk/restaurants-jjs-chippy-ltd-ballymagee/menu",
-    "items": [
-      {
-        "name": "Festive Chip",
-        "pricePence": 1095
-      },
-      {
-        "name": "Stuffing Gravy Chip",
-        "pricePence": 795
       }
     ],
     "foundIn": [
