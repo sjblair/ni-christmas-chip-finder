@@ -20,14 +20,14 @@
     "located": true
   },
   {
-    "id": "292472",
-    "name": "Phat B Burger",
-    "uniqueName": "phat-b-burger-ballymagee-",
-    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
+    "id": "73807",
+    "name": "Bebe Adrianos Mexicanos",
+    "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
+    "address": "9-11 High Street, Bangor, BT20 5BG",
     "postalCode": "BT20 5BG",
-    "lat": 54.663666,
-    "lng": -5.666689,
-    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
+    "lat": 54.663677,
+    "lng": -5.666242,
+    "url": "https://www.just-eat.co.uk/restaurants-bebe-adrianos-mexicanos-ballymagee/menu",
     "items": [
       {
         "name": "Festive Fries",
@@ -40,38 +40,14 @@
     "located": true
   },
   {
-    "id": "210823",
-    "name": "Marciano\u2019s Plus",
-    "uniqueName": "marcianos-plus-ballymagee",
-    "address": "9 Belfast Road, Bangor, BT20 3PN",
-    "postalCode": "BT20 3PN",
-    "lat": 54.656403,
-    "lng": -5.675965,
-    "url": "https://www.just-eat.co.uk/restaurants-marcianos-plus-ballymagee/menu",
-    "items": [
-      {
-        "name": "Christmas Dinner Loaded Chips - Large Size",
-        "pricePence": 1755
-      },
-      {
-        "name": "Christmas Dinner Loaded Chips - Regular Size",
-        "pricePence": 1170
-      }
-    ],
-    "foundIn": [
-      "BT21"
-    ],
-    "located": true
-  },
-  {
-    "id": "73807",
-    "name": "Bebe Adrianos Mexicanos",
-    "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
-    "address": "9-11 High Street, Bangor, BT20 5BG",
+    "id": "292472",
+    "name": "Phat B Burger",
+    "uniqueName": "phat-b-burger-ballymagee-",
+    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
     "postalCode": "BT20 5BG",
-    "lat": 54.663677,
-    "lng": -5.666242,
-    "url": "https://www.just-eat.co.uk/restaurants-bebe-adrianos-mexicanos-ballymagee/menu",
+    "lat": 54.663666,
+    "lng": -5.666689,
+    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
     "items": [
       {
         "name": "Festive Fries",
@@ -116,46 +92,6 @@
       {
         "name": "Christmas Chips",
         "pricePence": 945
-      }
-    ],
-    "foundIn": [
-      "BT21"
-    ],
-    "located": true
-  },
-  {
-    "id": "195865",
-    "name": "Domino's - Bangor - Ashbury",
-    "uniqueName": "dominos---bangor---ashbury-balloo",
-    "address": "Unit 11, Ashbury Shopping Centre, Bangor, BT19 6TH",
-    "postalCode": "BT19 6TH",
-    "lat": 54.648244,
-    "lng": -5.635661,
-    "url": "https://www.just-eat.co.uk/restaurants-dominos---bangor---ashbury-balloo/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT21"
-    ],
-    "located": true
-  },
-  {
-    "id": "300112",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Bangor - Ashbury",
-    "uniqueName": "chick-n-dip-from-dominos---bangor---ashbury-balloo",
-    "address": "Dominos, Unit 11, Ashbury Shopping Centre, Bangor, BT19 6TH",
-    "postalCode": "BT19 6TH",
-    "lat": 54.648098,
-    "lng": -5.637247,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---bangor---ashbury-balloo/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
       }
     ],
     "foundIn": [

@@ -1,45 +1,5 @@
 [
   {
-    "id": "197652",
-    "name": "J's Plaice",
-    "uniqueName": "js-plaice-comber",
-    "address": "43 South Street, Newtownards, BT23 4JT",
-    "postalCode": "BT23 4JT",
-    "lat": 54.591755,
-    "lng": -5.696792,
-    "url": "https://www.just-eat.co.uk/restaurants-js-plaice-comber/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1045
-      }
-    ],
-    "foundIn": [
-      "BT23"
-    ],
-    "located": true
-  },
-  {
-    "id": "443145",
-    "name": "Just Eat store 443145",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT23"
-    ],
-    "located": false
-  },
-  {
     "id": "448774",
     "name": "Just Eat store 448774",
     "uniqueName": "",
@@ -62,6 +22,26 @@
       "BT23"
     ],
     "located": false
+  },
+  {
+    "id": "197652",
+    "name": "J's Plaice",
+    "uniqueName": "js-plaice-comber",
+    "address": "43 South Street, Newtownards, BT23 4JT",
+    "postalCode": "BT23 4JT",
+    "lat": 54.591755,
+    "lng": -5.696792,
+    "url": "https://www.just-eat.co.uk/restaurants-js-plaice-comber/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1045
+      }
+    ],
+    "foundIn": [
+      "BT23"
+    ],
+    "located": true
   },
   {
     "id": "114762",
@@ -108,6 +88,26 @@
     "located": false
   },
   {
+    "id": "443145",
+    "name": "Just Eat store 443145",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT23"
+    ],
+    "located": false
+  },
+  {
     "id": "226433",
     "name": "The Ranch",
     "uniqueName": "the-ranch-comber",
@@ -120,46 +120,6 @@
       {
         "name": "Xmas Chip",
         "pricePence": 900
-      }
-    ],
-    "foundIn": [
-      "BT23"
-    ],
-    "located": true
-  },
-  {
-    "id": "446764",
-    "name": "Ards Fish & Chip Co",
-    "uniqueName": "ards-fish-and-chip-co-comber-bt23",
-    "address": "5-7 Old Cross St,, Newtownards, BT23 7NW",
-    "postalCode": "BT23 7NW",
-    "lat": 54.591473,
-    "lng": -5.69311,
-    "url": "https://www.just-eat.co.uk/restaurants-ards-fish-and-chip-co-comber-bt23/menu",
-    "items": [
-      {
-        "name": "Festive Chip",
-        "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT23"
-    ],
-    "located": true
-  },
-  {
-    "id": "309376",
-    "name": "Domino's - Comber",
-    "uniqueName": "dominos---comber-comber",
-    "address": "61 Castle Street, Comber, BT23 5DY",
-    "postalCode": "BT23 5DY",
-    "lat": 54.551186,
-    "lng": -5.747308,
-    "url": "https://www.just-eat.co.uk/restaurants-dominos---comber-comber/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
       }
     ],
     "foundIn": [
@@ -188,18 +148,18 @@
     "located": false
   },
   {
-    "id": "309374",
-    "name": "CHICK 'N' DIP from Domino's - Comber",
-    "uniqueName": "chick-n-dip-from-dominos---comber-comber",
-    "address": "61 Castle Street, Comber, BT23 5DY",
-    "postalCode": "BT23 5DY",
-    "lat": 54.551186,
-    "lng": -5.747308,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---comber-comber/menu",
+    "id": "446764",
+    "name": "Ards Fish & Chip Co",
+    "uniqueName": "ards-fish-and-chip-co-comber-bt23",
+    "address": "5-7 Old Cross St,, Newtownards, BT23 7NW",
+    "postalCode": "BT23 7NW",
+    "lat": 54.591473,
+    "lng": -5.69311,
+    "url": "https://www.just-eat.co.uk/restaurants-ards-fish-and-chip-co-comber-bt23/menu",
     "items": [
       {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
+        "name": "Festive Chip",
+        "pricePence": 1095
       }
     ],
     "foundIn": [

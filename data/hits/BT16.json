@@ -24,46 +24,6 @@
     "located": true
   },
   {
-    "id": "199846",
-    "name": "Asda Superstore - Dundonald",
-    "uniqueName": "asda---dundonald-dundonald",
-    "address": "1009 Upper Newtownards Road, Dundonald, BT16 1RN",
-    "postalCode": "BT16 1RN",
-    "lat": 54.593727,
-    "lng": -5.802061,
-    "url": "https://www.just-eat.co.uk/restaurants-asda---dundonald-dundonald/menu",
-    "items": [
-      {
-        "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
-        "pricePence": 125
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
-    "id": "422733",
-    "name": "Fish & Chicken House",
-    "uniqueName": "fish-and-chicken-house-ballyrushboy",
-    "address": "346 Upper Newtownards Road, Belfast, BT4 3EX",
-    "postalCode": "BT4 3EX",
-    "lat": 54.5954,
-    "lng": -5.869036,
-    "url": "https://www.just-eat.co.uk/restaurants-fish-and-chicken-house-ballyrushboy/menu",
-    "items": [
-      {
-        "name": "Christmas Chips With Can Of Coke",
-        "pricePence": 1399
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
     "id": "443145",
     "name": "The Snack Shack- Bangor",
     "uniqueName": "the-snack-shack-ballymagee",
@@ -76,26 +36,6 @@
       {
         "name": "Christmas Chips",
         "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
-    "id": "196189",
-    "name": "Asda Superstore - Newtownards",
-    "uniqueName": "asda-newtownards-comber",
-    "address": "7 Circular Road Ards Shopping Centrew, Newtownards, BT23 4EU",
-    "postalCode": "BT23 4EU",
-    "lat": 54.592564,
-    "lng": -5.709554,
-    "url": "https://www.just-eat.co.uk/restaurants-asda-newtownards-comber/menu",
-    "items": [
-      {
-        "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
-        "pricePence": 125
       }
     ],
     "foundIn": [
@@ -126,6 +66,46 @@
       "BT16"
     ],
     "located": true
+  },
+  {
+    "id": "422733",
+    "name": "Fish & Chicken House",
+    "uniqueName": "fish-and-chicken-house-ballyrushboy",
+    "address": "346 Upper Newtownards Road, Belfast, BT4 3EX",
+    "postalCode": "BT4 3EX",
+    "lat": 54.5954,
+    "lng": -5.869036,
+    "url": "https://www.just-eat.co.uk/restaurants-fish-and-chicken-house-ballyrushboy/menu",
+    "items": [
+      {
+        "name": "Christmas Chips With Can Of Coke",
+        "pricePence": 1399
+      }
+    ],
+    "foundIn": [
+      "BT16"
+    ],
+    "located": true
+  },
+  {
+    "id": "118782",
+    "name": "Just Eat store 118782",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1650
+      }
+    ],
+    "foundIn": [
+      "BT16"
+    ],
+    "located": false
   },
   {
     "id": "112089",
@@ -188,26 +168,6 @@
     "located": true
   },
   {
-    "id": "118782",
-    "name": "Just Eat store 118782",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1650
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": false
-  },
-  {
     "id": "226433",
     "name": "The Ranch",
     "uniqueName": "the-ranch-comber",
@@ -226,6 +186,26 @@
       "BT16"
     ],
     "located": true
+  },
+  {
+    "id": "230626",
+    "name": "Just Eat store 230626",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Festive Chip",
+        "pricePence": 950
+      }
+    ],
+    "foundIn": [
+      "BT16"
+    ],
+    "located": false
   },
   {
     "id": "177467",
@@ -286,46 +266,6 @@
       "BT16"
     ],
     "located": true
-  },
-  {
-    "id": "170595",
-    "name": "KFC Newtownards",
-    "uniqueName": "kfc-newtownards-comber",
-    "address": "1 Belfast Road\r\nCorporation South\r\nNewtownards, Down, BT23 4BJ",
-    "postalCode": "BT23 4BJ",
-    "lat": 54.591413,
-    "lng": -5.711116,
-    "url": "https://www.just-eat.co.uk/restaurants-kfc-newtownards-comber/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": true
-  },
-  {
-    "id": "230626",
-    "name": "Just Eat store 230626",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Chip",
-        "pricePence": 950
-      }
-    ],
-    "foundIn": [
-      "BT16"
-    ],
-    "located": false
   },
   {
     "id": "228830",

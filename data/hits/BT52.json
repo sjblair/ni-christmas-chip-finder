@@ -20,46 +20,6 @@
     "located": true
   },
   {
-    "id": "234889",
-    "name": "Just Eat store 234889",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
-        "pricePence": 125
-      }
-    ],
-    "foundIn": [
-      "BT52"
-    ],
-    "located": false
-  },
-  {
-    "id": "436678",
-    "name": "The Chip Inn",
-    "uniqueName": "the-chip-inn-coleraine",
-    "address": "2 The Rope Walk, Coleraine, BT51 3HA",
-    "postalCode": "BT51 3HA",
-    "lat": 55.12538,
-    "lng": -6.679381,
-    "url": "https://www.just-eat.co.uk/restaurants-the-chip-inn-coleraine/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1404
-      }
-    ],
-    "foundIn": [
-      "BT52"
-    ],
-    "located": true
-  },
-  {
     "id": "92736",
     "name": "Gareth's Takeaway",
     "uniqueName": "gareths-takeaway-ballylintagh",
@@ -98,6 +58,26 @@
       "BT52"
     ],
     "located": true
+  },
+  {
+    "id": "110303",
+    "name": "Just Eat store 110303",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Loaded Chips",
+        "pricePence": 1090
+      }
+    ],
+    "foundIn": [
+      "BT52"
+    ],
+    "located": false
   },
   {
     "id": "278293",
@@ -144,24 +124,24 @@
     "located": true
   },
   {
-    "id": "110303",
-    "name": "Just Eat store 110303",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
+    "id": "436678",
+    "name": "The Chip Inn",
+    "uniqueName": "the-chip-inn-coleraine",
+    "address": "2 The Rope Walk, Coleraine, BT51 3HA",
+    "postalCode": "BT51 3HA",
+    "lat": 55.12538,
+    "lng": -6.679381,
+    "url": "https://www.just-eat.co.uk/restaurants-the-chip-inn-coleraine/menu",
     "items": [
       {
-        "name": "Christmas Loaded Chips",
-        "pricePence": 1090
+        "name": "Christmas Chip",
+        "pricePence": 1404
       }
     ],
     "foundIn": [
       "BT52"
     ],
-    "located": false
+    "located": true
   },
   {
     "id": "183228",

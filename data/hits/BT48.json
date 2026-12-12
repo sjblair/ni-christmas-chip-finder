@@ -20,30 +20,6 @@
     "located": true
   },
   {
-    "id": "318515",
-    "name": "Kennedy's",
-    "uniqueName": "kennedys-edenballymore-bt48",
-    "address": "2 Ballynagard Road, Londonderry, BT48 8JJ",
-    "postalCode": "BT48 8JJ",
-    "lat": 55.04237,
-    "lng": -7.276189,
-    "url": "https://www.just-eat.co.uk/restaurants-kennedys-edenballymore-bt48/menu",
-    "items": [
-      {
-        "name": "Chicken Festive Chip",
-        "pricePence": 1155
-      },
-      {
-        "name": "Turkey & Ham Festive Chips",
-        "pricePence": 1210
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
     "id": "175647",
     "name": "Domino's - Derry - Londonderry - Strand Road",
     "uniqueName": "dominos-derry-londonderry-cityside-edenballymore",
@@ -84,18 +60,22 @@
     "located": true
   },
   {
-    "id": "99289",
-    "name": "KFC Londonderry - Lesley Retail Park",
-    "uniqueName": "kfclesleyretailpark-edenballymore",
-    "address": "Strand Road, Londonderry, BT48 7PB",
-    "postalCode": "BT48 7PB",
-    "lat": 55.008954,
-    "lng": -7.316989,
-    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "id": "318515",
+    "name": "Kennedy's",
+    "uniqueName": "kennedys-edenballymore-bt48",
+    "address": "2 Ballynagard Road, Londonderry, BT48 8JJ",
+    "postalCode": "BT48 8JJ",
+    "lat": 55.04237,
+    "lng": -7.276189,
+    "url": "https://www.just-eat.co.uk/restaurants-kennedys-edenballymore-bt48/menu",
     "items": [
       {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
+        "name": "Chicken Festive Chip",
+        "pricePence": 1155
+      },
+      {
+        "name": "Turkey & Ham Festive Chips",
+        "pricePence": 1210
       }
     ],
     "foundIn": [
@@ -140,6 +120,26 @@
       {
         "name": "Festive Fries",
         "pricePence": 1200
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "99289",
+    "name": "KFC Londonderry - Lesley Retail Park",
+    "uniqueName": "kfclesleyretailpark-edenballymore",
+    "address": "Strand Road, Londonderry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.008954,
+    "lng": -7.316989,
+    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [

@@ -108,26 +108,6 @@
     "located": true
   },
   {
-    "id": "299470",
-    "name": "The Pharaoh",
-    "uniqueName": "the-pharaoh-castlereagh",
-    "address": "9 Elesington Ct, Castlereagh, Belfast, BT6 9JY",
-    "postalCode": "BT6 9JY",
-    "lat": 54.578596,
-    "lng": -5.89613,
-    "url": "https://www.just-eat.co.uk/restaurants-the-pharaoh-castlereagh/menu",
-    "items": [
-      {
-        "name": "New!! Christmas Chips \ud83c\udf84\ud83c\udf84\ud83c\udf81\ud83c\udf81",
-        "pricePence": 1455
-      }
-    ],
-    "foundIn": [
-      "BT3"
-    ],
-    "located": true
-  },
-  {
     "id": "83467",
     "name": "Love Pizza",
     "uniqueName": "love-pizza-ballynafoy",
@@ -168,6 +148,26 @@
       {
         "name": "Christmas Fries In A Yorkshire Pudding",
         "pricePence": 1599
+      }
+    ],
+    "foundIn": [
+      "BT3"
+    ],
+    "located": true
+  },
+  {
+    "id": "299470",
+    "name": "The Pharaoh",
+    "uniqueName": "the-pharaoh-castlereagh",
+    "address": "9 Elesington Ct, Castlereagh, Belfast, BT6 9JY",
+    "postalCode": "BT6 9JY",
+    "lat": 54.578596,
+    "lng": -5.89613,
+    "url": "https://www.just-eat.co.uk/restaurants-the-pharaoh-castlereagh/menu",
+    "items": [
+      {
+        "name": "New!! Christmas Chips \ud83c\udf84\ud83c\udf84\ud83c\udf81\ud83c\udf81",
+        "pricePence": 1455
       }
     ],
     "foundIn": [
@@ -336,8 +336,8 @@
     "located": true
   },
   {
-    "id": "192655",
-    "name": "Just Eat store 192655",
+    "id": "300232",
+    "name": "Just Eat store 300232",
     "uniqueName": "",
     "address": "",
     "postalCode": "",
@@ -356,8 +356,8 @@
     "located": false
   },
   {
-    "id": "300232",
-    "name": "Just Eat store 300232",
+    "id": "192655",
+    "name": "Just Eat store 192655",
     "uniqueName": "",
     "address": "",
     "postalCode": "",

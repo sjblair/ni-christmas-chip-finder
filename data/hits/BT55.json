@@ -20,18 +20,38 @@
     "located": true
   },
   {
-    "id": "436678",
-    "name": "The Chip Inn",
-    "uniqueName": "the-chip-inn-coleraine",
-    "address": "2 The Rope Walk, Coleraine, BT51 3HA",
-    "postalCode": "BT51 3HA",
-    "lat": 55.12538,
-    "lng": -6.679381,
-    "url": "https://www.just-eat.co.uk/restaurants-the-chip-inn-coleraine/menu",
+    "id": "110303",
+    "name": "The Prom Chippy",
+    "uniqueName": "the-prom-chippy-new-portstewart",
+    "address": "31A The Promenade, Portstewart, BT55 7AE",
+    "postalCode": "BT55 7AE",
+    "lat": 55.18535,
+    "lng": -6.718389,
+    "url": "https://www.just-eat.co.uk/restaurants-the-prom-chippy-new-portstewart/menu",
     "items": [
       {
-        "name": "Christmas Chip",
-        "pricePence": 1404
+        "name": "Christmas Loaded Chips",
+        "pricePence": 1090
+      }
+    ],
+    "foundIn": [
+      "BT55"
+    ],
+    "located": true
+  },
+  {
+    "id": "106260",
+    "name": "Gareth's Takeaway",
+    "uniqueName": "gareths-takeaway-portstewart",
+    "address": "173 Larkhill Filling Station Unit 2 Coleraine Road, Portstewart, BT55 7HU",
+    "postalCode": "BT55 7HU",
+    "lat": 55.174194,
+    "lng": -6.713566,
+    "url": "https://www.just-eat.co.uk/restaurants-gareths-takeaway-portstewart/menu",
+    "items": [
+      {
+        "name": "Festive Chips",
+        "pricePence": 1000
       }
     ],
     "foundIn": [
@@ -84,18 +104,18 @@
     "located": true
   },
   {
-    "id": "106260",
-    "name": "Gareth's Takeaway",
-    "uniqueName": "gareths-takeaway-portstewart",
-    "address": "173 Larkhill Filling Station Unit 2 Coleraine Road, Portstewart, BT55 7HU",
-    "postalCode": "BT55 7HU",
-    "lat": 55.174194,
-    "lng": -6.713566,
-    "url": "https://www.just-eat.co.uk/restaurants-gareths-takeaway-portstewart/menu",
+    "id": "436678",
+    "name": "The Chip Inn",
+    "uniqueName": "the-chip-inn-coleraine",
+    "address": "2 The Rope Walk, Coleraine, BT51 3HA",
+    "postalCode": "BT51 3HA",
+    "lat": 55.12538,
+    "lng": -6.679381,
+    "url": "https://www.just-eat.co.uk/restaurants-the-chip-inn-coleraine/menu",
     "items": [
       {
-        "name": "Festive Chips",
-        "pricePence": 1000
+        "name": "Christmas Chip",
+        "pricePence": 1404
       }
     ],
     "foundIn": [
@@ -116,26 +136,6 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT55"
-    ],
-    "located": true
-  },
-  {
-    "id": "110303",
-    "name": "The Prom Chippy",
-    "uniqueName": "the-prom-chippy-new-portstewart",
-    "address": "31A The Promenade, Portstewart, BT55 7AE",
-    "postalCode": "BT55 7AE",
-    "lat": 55.18535,
-    "lng": -6.718389,
-    "url": "https://www.just-eat.co.uk/restaurants-the-prom-chippy-new-portstewart/menu",
-    "items": [
-      {
-        "name": "Christmas Loaded Chips",
-        "pricePence": 1090
       }
     ],
     "foundIn": [
