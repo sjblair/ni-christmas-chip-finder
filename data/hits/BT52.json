@@ -1,25 +1,5 @@
 [
   {
-    "id": "290685",
-    "name": "The Happy Haddock",
-    "uniqueName": "the-happy-haddock-ballylintagh",
-    "address": "60 Railway Road, Coleraine, BT52 1PF",
-    "postalCode": "BT52 1PF",
-    "lat": 55.133888,
-    "lng": -6.664012,
-    "url": "https://www.just-eat.co.uk/restaurants-the-happy-haddock-ballylintagh/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1404
-      }
-    ],
-    "foundIn": [
-      "BT52"
-    ],
-    "located": true
-  },
-  {
     "id": "92736",
     "name": "Gareth's Takeaway",
     "uniqueName": "gareths-takeaway-ballylintagh",
@@ -80,28 +60,24 @@
     "located": false
   },
   {
-    "id": "278293",
-    "name": "Just Eat store 278293",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
+    "id": "290685",
+    "name": "The Happy Haddock",
+    "uniqueName": "the-happy-haddock-ballylintagh",
+    "address": "60 Railway Road, Coleraine, BT52 1PF",
+    "postalCode": "BT52 1PF",
+    "lat": 55.133888,
+    "lng": -6.664012,
+    "url": "https://www.just-eat.co.uk/restaurants-the-happy-haddock-ballylintagh/menu",
     "items": [
       {
-        "name": "Festive Fries",
-        "pricePence": 1200
-      },
-      {
-        "name": "Buttermilk Chicken Festive Fries",
-        "pricePence": 1000
+        "name": "Christmas Chip",
+        "pricePence": 1404
       }
     ],
     "foundIn": [
       "BT52"
     ],
-    "located": false
+    "located": true
   },
   {
     "id": "42440",
@@ -142,6 +118,30 @@
       "BT52"
     ],
     "located": true
+  },
+  {
+    "id": "278293",
+    "name": "Just Eat store 278293",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1200
+      },
+      {
+        "name": "Buttermilk Chicken Festive Fries",
+        "pricePence": 1000
+      }
+    ],
+    "foundIn": [
+      "BT52"
+    ],
+    "located": false
   },
   {
     "id": "183228",

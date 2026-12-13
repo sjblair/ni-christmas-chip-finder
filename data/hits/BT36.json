@@ -20,6 +20,26 @@
     "located": true
   },
   {
+    "id": "135659",
+    "name": "The CHIP YARD Whiteabbey",
+    "uniqueName": "the-chip-yard-whiteabbey",
+    "address": "556 Shore Road, Newtownabbey, BT37 0SJ",
+    "postalCode": "BT37 0SJ",
+    "lat": 54.674123,
+    "lng": -5.895844,
+    "url": "https://www.just-eat.co.uk/restaurants-the-chip-yard-whiteabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1450
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
     "id": "59804",
     "name": "Love Pizza",
     "uniqueName": "love-pizza-low-wood",
@@ -120,46 +140,6 @@
     "located": true
   },
   {
-    "id": "47531",
-    "name": "The Cod House",
-    "uniqueName": "thecodhouse-bt36",
-    "address": "337 Antrim Road, Glengormley, BT36 5DZ",
-    "postalCode": "BT36 5DZ",
-    "lat": 54.672338,
-    "lng": -5.959806,
-    "url": "https://www.just-eat.co.uk/restaurants-thecodhouse-bt36/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "51401",
-    "name": "New Mossley Chippy",
-    "uniqueName": "new--mossley-chippy-newtownabbey",
-    "address": "Unit 2-3 New Mossley Centre, Ballyearl Drive, Newtownabbey, BT36 5BZ",
-    "postalCode": "BT36 5BZ",
-    "lat": 54.691365,
-    "lng": -5.961978,
-    "url": "https://www.just-eat.co.uk/restaurants-new--mossley-chippy-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1150
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
     "id": "23695",
     "name": "Mannys",
     "uniqueName": "Mannys-BT36",
@@ -171,70 +151,6 @@
     "items": [
       {
         "name": "Christmas Chip",
-        "pricePence": 1195
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "135659",
-    "name": "The CHIP YARD Whiteabbey",
-    "uniqueName": "the-chip-yard-whiteabbey",
-    "address": "556 Shore Road, Newtownabbey, BT37 0SJ",
-    "postalCode": "BT37 0SJ",
-    "lat": 54.674123,
-    "lng": -5.895844,
-    "url": "https://www.just-eat.co.uk/restaurants-the-chip-yard-whiteabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1450
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "131434",
-    "name": "Just Eat store 131434",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1408
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": false
-  },
-  {
-    "id": "159506",
-    "name": "Ballyduff Chippy",
-    "uniqueName": "ballyduff-chippy-newtownabbey",
-    "address": "70 Fairview Road, Newtownabbey, BT36 6QN",
-    "postalCode": "BT36 6QN",
-    "lat": 54.689173,
-    "lng": -5.938302,
-    "url": "https://www.just-eat.co.uk/restaurants-ballyduff-chippy-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chip - With Stuffing",
-        "pricePence": 1195
-      },
-      {
-        "name": "Christmas Chip - Without Stuffing",
         "pricePence": 1195
       }
     ],
@@ -304,26 +220,6 @@
     "located": true
   },
   {
-    "id": "266593",
-    "name": "Murphy Browns",
-    "uniqueName": "murphy-browns-low-wood",
-    "address": "186 Cavehill Road, Belfast, BT15 5EX",
-    "postalCode": "BT15 5EX",
-    "lat": 54.6327,
-    "lng": -5.94791,
-    "url": "https://www.just-eat.co.uk/restaurants-murphy-browns-low-wood/menu",
-    "items": [
-      {
-        "name": "Christmas Chips \ud83c\udf84",
-        "pricePence": 1600
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
     "id": "230781",
     "name": "Just Eat store 230781",
     "uniqueName": "",
@@ -364,6 +260,90 @@
     "located": false
   },
   {
+    "id": "47531",
+    "name": "The Cod House",
+    "uniqueName": "thecodhouse-bt36",
+    "address": "337 Antrim Road, Glengormley, BT36 5DZ",
+    "postalCode": "BT36 5DZ",
+    "lat": 54.672338,
+    "lng": -5.959806,
+    "url": "https://www.just-eat.co.uk/restaurants-thecodhouse-bt36/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1095
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "51401",
+    "name": "New Mossley Chippy",
+    "uniqueName": "new--mossley-chippy-newtownabbey",
+    "address": "Unit 2-3 New Mossley Centre, Ballyearl Drive, Newtownabbey, BT36 5BZ",
+    "postalCode": "BT36 5BZ",
+    "lat": 54.691365,
+    "lng": -5.961978,
+    "url": "https://www.just-eat.co.uk/restaurants-new--mossley-chippy-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1150
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "131434",
+    "name": "Just Eat store 131434",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1408
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": false
+  },
+  {
+    "id": "159506",
+    "name": "Ballyduff Chippy",
+    "uniqueName": "ballyduff-chippy-newtownabbey",
+    "address": "70 Fairview Road, Newtownabbey, BT36 6QN",
+    "postalCode": "BT36 6QN",
+    "lat": 54.689173,
+    "lng": -5.938302,
+    "url": "https://www.just-eat.co.uk/restaurants-ballyduff-chippy-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chip - With Stuffing",
+        "pricePence": 1195
+      },
+      {
+        "name": "Christmas Chip - Without Stuffing",
+        "pricePence": 1195
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
     "id": "243029",
     "name": "Gracie's Deli",
     "uniqueName": "gracies-deli-newtownabbey",
@@ -376,6 +356,26 @@
       {
         "name": "Christmas Chips With Turkey/Ham/Stuffing And Cocktail Sausages Smothered In Gravy",
         "pricePence": 995
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "266593",
+    "name": "Murphy Browns",
+    "uniqueName": "murphy-browns-low-wood",
+    "address": "186 Cavehill Road, Belfast, BT15 5EX",
+    "postalCode": "BT15 5EX",
+    "lat": 54.6327,
+    "lng": -5.94791,
+    "url": "https://www.just-eat.co.uk/restaurants-murphy-browns-low-wood/menu",
+    "items": [
+      {
+        "name": "Christmas Chips \ud83c\udf84",
+        "pricePence": 1600
       }
     ],
     "foundIn": [
@@ -404,18 +404,18 @@
     "located": true
   },
   {
-    "id": "300232",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - North",
-    "uniqueName": "chick-n-dip-from-dominos---belfast---north-low-wood",
-    "address": "Dominos, 235 Antrim Road, Belfast, BT15 2GZ",
-    "postalCode": "BT15 2GZ",
-    "lat": 54.616016,
-    "lng": -5.937208,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---north-low-wood/menu",
+    "id": "72487",
+    "name": "KFC Glengormley",
+    "uniqueName": "kfcglengormley-newtownabbey",
+    "address": "376 Antrim Road, Glengormley, BT36 5EB",
+    "postalCode": "BT36 5EB",
+    "lat": 54.673059,
+    "lng": -5.961835,
+    "url": "https://www.just-eat.co.uk/restaurants-kfcglengormley-newtownabbey/menu",
     "items": [
       {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [
@@ -432,26 +432,6 @@
     "lat": 54.6595,
     "lng": -5.924458,
     "url": "https://www.just-eat.co.uk/restaurants-kfc-newtonabbey/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "72487",
-    "name": "KFC Glengormley",
-    "uniqueName": "kfcglengormley-newtownabbey",
-    "address": "376 Antrim Road, Glengormley, BT36 5EB",
-    "postalCode": "BT36 5EB",
-    "lat": 54.673059,
-    "lng": -5.961835,
-    "url": "https://www.just-eat.co.uk/restaurants-kfcglengormley-newtownabbey/menu",
     "items": [
       {
         "name": "Festive Loaded Fries",
@@ -484,6 +464,26 @@
     "located": true
   },
   {
+    "id": "300165",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Glengormley",
+    "uniqueName": "chick-n-dip-from-dominos---glengormley-newtownabbey",
+    "address": "Dominos, 162 Antrim Road, Newtownabbey, BT36 7QZ",
+    "postalCode": "BT36 7QZ",
+    "lat": 54.665466,
+    "lng": -5.949802,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---glengormley-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
     "id": "248579",
     "name": "Shellys Deli (Vivo Mossley)",
     "uniqueName": "shellys-deli-newtownabbey",
@@ -504,14 +504,14 @@
     "located": true
   },
   {
-    "id": "300165",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Glengormley",
-    "uniqueName": "chick-n-dip-from-dominos---glengormley-newtownabbey",
-    "address": "Dominos, 162 Antrim Road, Newtownabbey, BT36 7QZ",
-    "postalCode": "BT36 7QZ",
-    "lat": 54.665466,
-    "lng": -5.949802,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---glengormley-newtownabbey/menu",
+    "id": "300232",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Belfast - North",
+    "uniqueName": "chick-n-dip-from-dominos---belfast---north-low-wood",
+    "address": "Dominos, 235 Antrim Road, Belfast, BT15 2GZ",
+    "postalCode": "BT15 2GZ",
+    "lat": 54.616016,
+    "lng": -5.937208,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---belfast---north-low-wood/menu",
     "items": [
       {
         "name": "Loaded Fries - Festive",

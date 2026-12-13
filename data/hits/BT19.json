@@ -1,5 +1,25 @@
 [
   {
+    "id": "292472",
+    "name": "Phat B Burger",
+    "uniqueName": "phat-b-burger-ballymagee-",
+    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
+    "postalCode": "BT20 5BG",
+    "lat": 54.663666,
+    "lng": -5.666689,
+    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1495
+      }
+    ],
+    "foundIn": [
+      "BT19"
+    ],
+    "located": true
+  },
+  {
     "id": "443145",
     "name": "The Snack Shack- Bangor",
     "uniqueName": "the-snack-shack-ballymagee",
@@ -12,6 +32,26 @@
       {
         "name": "Christmas Chips",
         "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT19"
+    ],
+    "located": true
+  },
+  {
+    "id": "73807",
+    "name": "Bebe Adrianos Mexicanos",
+    "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
+    "address": "9-11 High Street, Bangor, BT20 5BG",
+    "postalCode": "BT20 5BG",
+    "lat": 54.663677,
+    "lng": -5.666242,
+    "url": "https://www.just-eat.co.uk/restaurants-bebe-adrianos-mexicanos-ballymagee/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1495
       }
     ],
     "foundIn": [
@@ -72,46 +112,6 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1000
-      }
-    ],
-    "foundIn": [
-      "BT19"
-    ],
-    "located": true
-  },
-  {
-    "id": "73807",
-    "name": "Bebe Adrianos Mexicanos",
-    "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
-    "address": "9-11 High Street, Bangor, BT20 5BG",
-    "postalCode": "BT20 5BG",
-    "lat": 54.663677,
-    "lng": -5.666242,
-    "url": "https://www.just-eat.co.uk/restaurants-bebe-adrianos-mexicanos-ballymagee/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1495
-      }
-    ],
-    "foundIn": [
-      "BT19"
-    ],
-    "located": true
-  },
-  {
-    "id": "292472",
-    "name": "Phat B Burger",
-    "uniqueName": "phat-b-burger-ballymagee-",
-    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
-    "postalCode": "BT20 5BG",
-    "lat": 54.663666,
-    "lng": -5.666689,
-    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 1495
       }
     ],
     "foundIn": [
@@ -256,6 +256,26 @@
       {
         "name": "Ham Hock And Stuffing Loaded Fries",
         "pricePence": 799
+      }
+    ],
+    "foundIn": [
+      "BT19"
+    ],
+    "located": true
+  },
+  {
+    "id": "73681",
+    "name": "Super Chippy Super Pizza",
+    "uniqueName": "super-chippy-super-pizza-balloo",
+    "address": "Units 5-6 Rathgael Exchange, 104 Rathgael Road, Bangor, BT19 1RS",
+    "postalCode": "BT19 1RS",
+    "lat": 54.642731,
+    "lng": -5.693489,
+    "url": "https://www.just-eat.co.uk/restaurants-super-chippy-super-pizza-balloo/menu",
+    "items": [
+      {
+        "name": "Chips Stuffing Gravy",
+        "pricePence": 750
       }
     ],
     "foundIn": [
