@@ -40,26 +40,6 @@
     "located": true
   },
   {
-    "id": "267552",
-    "name": "Just Eat store 267552",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": false
-  },
-  {
     "id": "242613",
     "name": "Danny's Chippy",
     "uniqueName": "dannys-chippy-ballynaghty",
@@ -164,46 +144,6 @@
     "located": true
   },
   {
-    "id": "183288",
-    "name": "Domino's - Lurgan",
-    "uniqueName": "dominoslurgan-silverwood",
-    "address": "Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
-    "postalCode": "BT66 8RL",
-    "lat": 54.457374,
-    "lng": -6.356394,
-    "url": "https://www.just-eat.co.uk/restaurants-dominoslurgan-silverwood/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "300160",
-    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Lurgan",
-    "uniqueName": "chick-n-dip-from-dominos---lurgan-silverwood",
-    "address": "Dominos, Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
-    "postalCode": "BT66 8RL",
-    "lat": 54.457394,
-    "lng": -6.356335,
-    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---lurgan-silverwood/menu",
-    "items": [
-      {
-        "name": "Loaded Fries - Festive",
-        "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
     "id": "177714",
     "name": "The Mill Cafe And Bagel Bar",
     "uniqueName": "the-mill-cafe-and-bagel-bar-silverwood",
@@ -236,26 +176,6 @@
       {
         "name": "Festive Loaded Fries",
         "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "160887",
-    "name": "Apache Pizza (Lurgan)",
-    "uniqueName": "apache-pizza-lurgan-silverwood-bt66",
-    "address": "35A Church Place, Craigavon, Lurgan, BT66 6EU",
-    "postalCode": "BT66 6EU",
-    "lat": 54.462692,
-    "lng": -6.335183,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-lurgan-silverwood-bt66/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [

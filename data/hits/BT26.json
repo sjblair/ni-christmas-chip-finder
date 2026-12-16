@@ -20,26 +20,6 @@
     "located": true
   },
   {
-    "id": "103897",
-    "name": "Golden Cod",
-    "uniqueName": "golden-cod-ballynadolly-bt28",
-    "address": "Unit 4 99 Knockmore Road Ballymacoss, Lisburn, BT28 2EA",
-    "postalCode": "BT28 2EA",
-    "lat": 54.517716,
-    "lng": -6.080232,
-    "url": "https://www.just-eat.co.uk/restaurants-golden-cod-ballynadolly-bt28/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1395
-      }
-    ],
-    "foundIn": [
-      "BT26"
-    ],
-    "located": true
-  },
-  {
     "id": "114072",
     "name": "Just Eat store 114072",
     "uniqueName": "",
@@ -92,46 +72,6 @@
       {
         "name": "Festive Loaded Fries",
         "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT26"
-    ],
-    "located": true
-  },
-  {
-    "id": "101701",
-    "name": "Apache Pizza (Lisburn)",
-    "uniqueName": "apache-pizzabt28",
-    "address": "1A Mercer Street,83 Sloan Street, Lisburn, BT27 5AJ",
-    "postalCode": "BT27 5AJ",
-    "lat": 54.509342,
-    "lng": -6.03353,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizzabt28/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
-      }
-    ],
-    "foundIn": [
-      "BT26"
-    ],
-    "located": true
-  },
-  {
-    "id": "440590",
-    "name": "Apache Pizza Dromore",
-    "uniqueName": "apache-pizza-dromore-waringsford",
-    "address": "7 Princes Street, Dromore, BT25 1AY",
-    "postalCode": "BT25 1AY",
-    "lat": 54.41504,
-    "lng": -6.148318,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-dromore-waringsford/menu",
-    "items": [
-      {
-        "name": "Ham Hock And Stuffing Loaded Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [
