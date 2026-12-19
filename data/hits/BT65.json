@@ -40,6 +40,26 @@
     "located": true
   },
   {
+    "id": "236027",
+    "name": "Park Avenue Takeaway",
+    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
+    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
+    "postalCode": "BT66 7BD",
+    "lat": 54.458759,
+    "lng": -6.317661,
+    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
+    "items": [
+      {
+        "name": "Christmas Loaded Fries",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
+  },
+  {
     "id": "104575",
     "name": "D. Town Diner",
     "uniqueName": "d-town-diner-silverwood",
@@ -144,46 +164,6 @@
     "located": true
   },
   {
-    "id": "436437",
-    "name": "The Snack Shack",
-    "uniqueName": "the-snack-shack-silverwood",
-    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
-    "postalCode": "BT66 8EB",
-    "lat": 54.460059,
-    "lng": -6.332795,
-    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-silverwood/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "236027",
-    "name": "Park Avenue Takeaway",
-    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
-    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
-    "postalCode": "BT66 7BD",
-    "lat": 54.458759,
-    "lng": -6.317661,
-    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
-    "items": [
-      {
-        "name": "Christmas Loaded Fries",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
     "id": "267552",
     "name": "Just Eat store 267552",
     "uniqueName": "",
@@ -202,6 +182,26 @@
       "BT65"
     ],
     "located": false
+  },
+  {
+    "id": "436437",
+    "name": "The Snack Shack",
+    "uniqueName": "the-snack-shack-silverwood",
+    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
+    "postalCode": "BT66 8EB",
+    "lat": 54.460059,
+    "lng": -6.332795,
+    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-silverwood/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
   },
   {
     "id": "183288",

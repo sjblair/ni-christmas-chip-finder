@@ -50,20 +50,20 @@
     "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-artikelly/menu",
     "items": [
       {
-        "name": "Large Festive Fries",
-        "pricePence": 1200
-      },
-      {
         "name": "Small Festive Fries",
         "pricePence": 900
       },
       {
-        "name": "Festive Fries Large",
+        "name": "Large Festive Fries",
         "pricePence": 1200
       },
       {
         "name": "Festive Fries Small",
         "pricePence": 900
+      },
+      {
+        "name": "Festive Fries Large",
+        "pricePence": 1200
       }
     ],
     "foundIn": [
