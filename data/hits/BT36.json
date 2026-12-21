@@ -56,38 +56,18 @@
     "located": true
   },
   {
-    "id": "51401",
-    "name": "New Mossley Chippy",
-    "uniqueName": "new--mossley-chippy-newtownabbey",
-    "address": "Unit 2-3 New Mossley Centre, Ballyearl Drive, Newtownabbey, BT36 5BZ",
-    "postalCode": "BT36 5BZ",
-    "lat": 54.691365,
-    "lng": -5.961978,
-    "url": "https://www.just-eat.co.uk/restaurants-new--mossley-chippy-newtownabbey/menu",
+    "id": "23695",
+    "name": "Mannys",
+    "uniqueName": "Mannys-BT36",
+    "address": "290 Antrim Road, Glenformley, BT36 7QT",
+    "postalCode": "BT36 7QT",
+    "lat": 54.669195,
+    "lng": -5.956117,
+    "url": "https://www.just-eat.co.uk/restaurants-Mannys-BT36/menu",
     "items": [
       {
         "name": "Christmas Chip",
-        "pricePence": 1150
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "198265",
-    "name": "The Railway Fryer - Burger Bar & Kebabs",
-    "uniqueName": "the-railway-fryer-newtownabbey",
-    "address": "1 Crescent Corner, Newtownabbey, BT36 5PB",
-    "postalCode": "BT36 5PB",
-    "lat": 54.696042,
-    "lng": -5.950338,
-    "url": "https://www.just-eat.co.uk/restaurants-the-railway-fryer-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1290
+        "pricePence": 1195
       }
     ],
     "foundIn": [
@@ -108,6 +88,26 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1450
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "198265",
+    "name": "The Railway Fryer - Burger Bar & Kebabs",
+    "uniqueName": "the-railway-fryer-newtownabbey",
+    "address": "1 Crescent Corner, Newtownabbey, BT36 5PB",
+    "postalCode": "BT36 5PB",
+    "lat": 54.696042,
+    "lng": -5.950338,
+    "url": "https://www.just-eat.co.uk/restaurants-the-railway-fryer-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1290
       }
     ],
     "foundIn": [
@@ -138,26 +138,6 @@
       "BT36"
     ],
     "located": true
-  },
-  {
-    "id": "131434",
-    "name": "Just Eat store 131434",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1408
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": false
   },
   {
     "id": "230781",
@@ -220,26 +200,6 @@
     "located": true
   },
   {
-    "id": "141398",
-    "name": "Speedy Bites",
-    "uniqueName": "speedy-bites-newtownabbey",
-    "address": "611 Shore Road, Newtownabbey, BT37 0ST",
-    "postalCode": "BT37 0ST",
-    "lat": 54.67692,
-    "lng": -5.89193,
-    "url": "https://www.just-eat.co.uk/restaurants-speedy-bites-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1300
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
     "id": "266593",
     "name": "Murphy Browns",
     "uniqueName": "murphy-browns-low-wood",
@@ -252,66 +212,6 @@
       {
         "name": "Christmas Chips \ud83c\udf84",
         "pricePence": 1600
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "23695",
-    "name": "Mannys",
-    "uniqueName": "Mannys-BT36",
-    "address": "290 Antrim Road, Glenformley, BT36 7QT",
-    "postalCode": "BT36 7QT",
-    "lat": 54.669195,
-    "lng": -5.956117,
-    "url": "https://www.just-eat.co.uk/restaurants-Mannys-BT36/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1195
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "251115",
-    "name": "Bally Busters",
-    "uniqueName": "bally-busters-doagh",
-    "address": "22-26 The Square, Ballyclare, BT39 9BB",
-    "postalCode": "BT39 9BB",
-    "lat": 54.75308,
-    "lng": -6.001239,
-    "url": "https://www.just-eat.co.uk/restaurants-bally-busters-doagh/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1300
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "243029",
-    "name": "Gracie's Deli",
-    "uniqueName": "gracies-deli-newtownabbey",
-    "address": "90-92 Ballyclare Road, Newtownabbey, BT36 5HN",
-    "postalCode": "BT36 5HN",
-    "lat": 54.677711,
-    "lng": -5.961893,
-    "url": "https://www.just-eat.co.uk/restaurants-gracies-deli-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Christmas Chips With Turkey/Ham/Stuffing And Cocktail Sausages Smothered In Gravy",
-        "pricePence": 995
       }
     ],
     "foundIn": [
@@ -340,6 +240,106 @@
     "located": false
   },
   {
+    "id": "51401",
+    "name": "New Mossley Chippy",
+    "uniqueName": "new--mossley-chippy-newtownabbey",
+    "address": "Unit 2-3 New Mossley Centre, Ballyearl Drive, Newtownabbey, BT36 5BZ",
+    "postalCode": "BT36 5BZ",
+    "lat": 54.691365,
+    "lng": -5.961978,
+    "url": "https://www.just-eat.co.uk/restaurants-new--mossley-chippy-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1150
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "251115",
+    "name": "Bally Busters",
+    "uniqueName": "bally-busters-doagh",
+    "address": "22-26 The Square, Ballyclare, BT39 9BB",
+    "postalCode": "BT39 9BB",
+    "lat": 54.75308,
+    "lng": -6.001239,
+    "url": "https://www.just-eat.co.uk/restaurants-bally-busters-doagh/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1300
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "141398",
+    "name": "Speedy Bites",
+    "uniqueName": "speedy-bites-newtownabbey",
+    "address": "611 Shore Road, Newtownabbey, BT37 0ST",
+    "postalCode": "BT37 0ST",
+    "lat": 54.67692,
+    "lng": -5.89193,
+    "url": "https://www.just-eat.co.uk/restaurants-speedy-bites-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1300
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "131434",
+    "name": "Just Eat store 131434",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1408
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": false
+  },
+  {
+    "id": "243029",
+    "name": "Gracie's Deli",
+    "uniqueName": "gracies-deli-newtownabbey",
+    "address": "90-92 Ballyclare Road, Newtownabbey, BT36 5HN",
+    "postalCode": "BT36 5HN",
+    "lat": 54.677711,
+    "lng": -5.961893,
+    "url": "https://www.just-eat.co.uk/restaurants-gracies-deli-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Christmas Chips With Turkey/Ham/Stuffing And Cocktail Sausages Smothered In Gravy",
+        "pricePence": 995
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
     "id": "192651",
     "name": "Domino's - Glengormley",
     "uniqueName": "dominos---glengormley-newtownabbey",
@@ -352,26 +352,6 @@
       {
         "name": "Loaded Fries - Festive",
         "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
-    "id": "193544",
-    "name": "Apache Pizza- (Whiteabbey)",
-    "uniqueName": "apache-pizza--whiteabbey-croghfern",
-    "address": "558 Shore Road, Newtownabbey, BT37 0SJ",
-    "postalCode": "BT37 0SJ",
-    "lat": 54.675262,
-    "lng": -5.89474,
-    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza--whiteabbey-croghfern/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Gravy Fries",
-        "pricePence": 799
       }
     ],
     "foundIn": [
@@ -400,26 +380,6 @@
     "located": true
   },
   {
-    "id": "72487",
-    "name": "KFC Glengormley",
-    "uniqueName": "kfcglengormley-newtownabbey",
-    "address": "376 Antrim Road, Glengormley, BT36 5EB",
-    "postalCode": "BT36 5EB",
-    "lat": 54.673059,
-    "lng": -5.961835,
-    "url": "https://www.just-eat.co.uk/restaurants-kfcglengormley-newtownabbey/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT36"
-    ],
-    "located": true
-  },
-  {
     "id": "99983",
     "name": "KFC - Newtonabbey",
     "uniqueName": "kfc-newtonabbey",
@@ -440,18 +400,18 @@
     "located": true
   },
   {
-    "id": "191168",
-    "name": "KFC - Abbey Shopping Centre",
-    "uniqueName": "kfc---abbey-shopping-centre-croghfern",
-    "address": "Longwood Road\r\nDrumnadrough\r\nNewtownabbey\r\nAntrim, Belfast, BT37 9UH",
-    "postalCode": "BT37 9UH",
-    "lat": 54.655165,
-    "lng": -5.918632,
-    "url": "https://www.just-eat.co.uk/restaurants-kfc---abbey-shopping-centre-croghfern/menu",
+    "id": "193544",
+    "name": "Apache Pizza- (Whiteabbey)",
+    "uniqueName": "apache-pizza--whiteabbey-croghfern",
+    "address": "558 Shore Road, Newtownabbey, BT37 0SJ",
+    "postalCode": "BT37 0SJ",
+    "lat": 54.675262,
+    "lng": -5.89474,
+    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza--whiteabbey-croghfern/menu",
     "items": [
       {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
+        "name": "Festive Loaded Gravy Fries",
+        "pricePence": 799
       }
     ],
     "foundIn": [
@@ -492,6 +452,46 @@
       {
         "name": "Loaded Fries - Festive",
         "pricePence": 699
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "72487",
+    "name": "KFC Glengormley",
+    "uniqueName": "kfcglengormley-newtownabbey",
+    "address": "376 Antrim Road, Glengormley, BT36 5EB",
+    "postalCode": "BT36 5EB",
+    "lat": 54.673059,
+    "lng": -5.961835,
+    "url": "https://www.just-eat.co.uk/restaurants-kfcglengormley-newtownabbey/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
+      }
+    ],
+    "foundIn": [
+      "BT36"
+    ],
+    "located": true
+  },
+  {
+    "id": "191168",
+    "name": "KFC - Abbey Shopping Centre",
+    "uniqueName": "kfc---abbey-shopping-centre-croghfern",
+    "address": "Longwood Road\r\nDrumnadrough\r\nNewtownabbey\r\nAntrim, Belfast, BT37 9UH",
+    "postalCode": "BT37 9UH",
+    "lat": 54.655165,
+    "lng": -5.918632,
+    "url": "https://www.just-eat.co.uk/restaurants-kfc---abbey-shopping-centre-croghfern/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [

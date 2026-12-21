@@ -58,12 +58,12 @@
         "pricePence": 1200
       },
       {
-        "name": "Festive Fries Small",
-        "pricePence": 900
-      },
-      {
         "name": "Festive Fries Large",
         "pricePence": 1200
+      },
+      {
+        "name": "Festive Fries Small",
+        "pricePence": 900
       }
     ],
     "foundIn": [

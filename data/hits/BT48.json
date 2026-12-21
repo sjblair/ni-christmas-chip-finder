@@ -20,34 +20,6 @@
     "located": true
   },
   {
-    "id": "318515",
-    "name": "Kennedy's",
-    "uniqueName": "kennedys-edenballymore-bt48",
-    "address": "2 Ballynagard Road, Londonderry, BT48 8JJ",
-    "postalCode": "BT48 8JJ",
-    "lat": 55.04237,
-    "lng": -7.276189,
-    "url": "https://www.just-eat.co.uk/restaurants-kennedys-edenballymore-bt48/menu",
-    "items": [
-      {
-        "name": "Xmas Chip And Small Box",
-        "pricePence": 803
-      },
-      {
-        "name": "Chicken Festive Chip",
-        "pricePence": 1155
-      },
-      {
-        "name": "Turkey & Ham Festive Chips",
-        "pricePence": 1210
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
     "id": "175647",
     "name": "Domino's - Derry - Londonderry - Strand Road",
     "uniqueName": "dominos-derry-londonderry-cityside-edenballymore",
@@ -60,30 +32,6 @@
       {
         "name": "Loaded Fries - Festive",
         "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
-    "id": "246712",
-    "name": "McMullan Foods @ Avenue 17",
-    "uniqueName": "mcmullan-foods--avenue-17-edenballymore",
-    "address": "17 Rosemount Avenue, Londonderry, BT48 0HQ",
-    "postalCode": "BT48 0HQ",
-    "lat": 55.004724,
-    "lng": -7.331876,
-    "url": "https://www.just-eat.co.uk/restaurants-mcmullan-foods--avenue-17-edenballymore/menu",
-    "items": [
-      {
-        "name": "Festive Chips Meal Deal",
-        "pricePence": 1195
-      },
-      {
-        "name": "Large Chips, Gravy & Stuffing",
-        "pricePence": 515
       }
     ],
     "foundIn": [
@@ -132,26 +80,6 @@
     "located": true
   },
   {
-    "id": "99289",
-    "name": "KFC Londonderry - Lesley Retail Park",
-    "uniqueName": "kfclesleyretailpark-edenballymore",
-    "address": "Strand Road, Londonderry, BT48 7PB",
-    "postalCode": "BT48 7PB",
-    "lat": 55.008954,
-    "lng": -7.316989,
-    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT48"
-    ],
-    "located": true
-  },
-  {
     "id": "439791",
     "name": "Urban Fuel",
     "uniqueName": "urban-fuel-edenballymore",
@@ -164,6 +92,94 @@
       {
         "name": "Festive Fries",
         "pricePence": 750
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "211702",
+    "name": "The Scullery",
+    "uniqueName": "the-scullery-edenballymore",
+    "address": "48 Waterloo Street, Londonderry, BT48 6HF",
+    "postalCode": "BT48 6HF",
+    "lat": 54.997479,
+    "lng": -7.321544,
+    "url": "https://www.just-eat.co.uk/restaurants-the-scullery-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 1200
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "318515",
+    "name": "Kennedy's",
+    "uniqueName": "kennedys-edenballymore-bt48",
+    "address": "2 Ballynagard Road, Londonderry, BT48 8JJ",
+    "postalCode": "BT48 8JJ",
+    "lat": 55.04237,
+    "lng": -7.276189,
+    "url": "https://www.just-eat.co.uk/restaurants-kennedys-edenballymore-bt48/menu",
+    "items": [
+      {
+        "name": "Chicken Festive Chip",
+        "pricePence": 1155
+      },
+      {
+        "name": "Turkey & Ham Festive Chips",
+        "pricePence": 1210
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "246712",
+    "name": "McMullan Foods @ Avenue 17",
+    "uniqueName": "mcmullan-foods--avenue-17-edenballymore",
+    "address": "17 Rosemount Avenue, Londonderry, BT48 0HQ",
+    "postalCode": "BT48 0HQ",
+    "lat": 55.004724,
+    "lng": -7.331876,
+    "url": "https://www.just-eat.co.uk/restaurants-mcmullan-foods--avenue-17-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Chips Meal Deal",
+        "pricePence": 1195
+      },
+      {
+        "name": "Large Chips, Gravy & Stuffing",
+        "pricePence": 515
+      }
+    ],
+    "foundIn": [
+      "BT48"
+    ],
+    "located": true
+  },
+  {
+    "id": "99289",
+    "name": "KFC Londonderry - Lesley Retail Park",
+    "uniqueName": "kfclesleyretailpark-edenballymore",
+    "address": "Strand Road, Londonderry, BT48 7PB",
+    "postalCode": "BT48 7PB",
+    "lat": 55.008954,
+    "lng": -7.316989,
+    "url": "https://www.just-eat.co.uk/restaurants-kfclesleyretailpark-edenballymore/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [
