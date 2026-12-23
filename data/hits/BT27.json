@@ -108,26 +108,6 @@
     "located": true
   },
   {
-    "id": "114072",
-    "name": "Just Eat store 114072",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 999
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": false
-  },
-  {
     "id": "302916",
     "name": "Icon Fish, Chips & Pizza",
     "uniqueName": "icon-pizza-ballynadolly",
@@ -166,6 +146,26 @@
       "BT27"
     ],
     "located": true
+  },
+  {
+    "id": "139653",
+    "name": "Just Eat store 139653",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 879
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": false
   },
   {
     "id": "220168",
@@ -248,6 +248,26 @@
     "located": false
   },
   {
+    "id": "114072",
+    "name": "Just Eat store 114072",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 999
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": false
+  },
+  {
     "id": "210923",
     "name": "Just Eat store 210923",
     "uniqueName": "",
@@ -260,26 +280,6 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": false
-  },
-  {
-    "id": "139653",
-    "name": "Just Eat store 139653",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Fries",
-        "pricePence": 879
       }
     ],
     "foundIn": [
@@ -368,6 +368,26 @@
     "located": true
   },
   {
+    "id": "176765",
+    "name": "Just Eat store 176765",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Festive Chip",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT27"
+    ],
+    "located": false
+  },
+  {
     "id": "177470",
     "name": "Just Eat store 177470",
     "uniqueName": "",
@@ -426,46 +446,6 @@
       "BT27"
     ],
     "located": true
-  },
-  {
-    "id": "175857",
-    "name": "Just Eat store 175857",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Lunch Specials - Loaded Festive Fries",
-        "pricePence": 1294
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": false
-  },
-  {
-    "id": "176765",
-    "name": "Just Eat store 176765",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Chip",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT27"
-    ],
-    "located": false
   },
   {
     "id": "139986",

@@ -20,26 +20,6 @@
     "located": false
   },
   {
-    "id": "175447",
-    "name": "Just Eat store 175447",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Loaded Gravy Fries",
-        "pricePence": 799
-      }
-    ],
-    "foundIn": [
-      "BT82"
-    ],
-    "located": false
-  },
-  {
     "id": "183265",
     "name": "Just Eat store 183265",
     "uniqueName": "",

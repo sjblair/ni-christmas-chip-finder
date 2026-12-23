@@ -41,13 +41,13 @@
   },
   {
     "id": "426338",
-    "name": "ALL FIRED UP",
-    "uniqueName": "all-fired-up-artikelly",
+    "name": "ALL FIRED UP BALLYKELLY",
+    "uniqueName": "all-fired-up-ballykelly",
     "address": "Unit 8 Neptune road, Limavady, BT49 9PZ",
     "postalCode": "BT49 9PZ",
-    "lat": 55.043969,
+    "lat": 55.04397,
     "lng": -7.04132,
-    "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-artikelly/menu",
+    "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-ballykelly/menu",
     "items": [
       {
         "name": "Small Festive Fries",
@@ -58,12 +58,12 @@
         "pricePence": 1200
       },
       {
-        "name": "Festive Fries Large",
-        "pricePence": 1200
-      },
-      {
         "name": "Festive Fries Small",
         "pricePence": 900
+      },
+      {
+        "name": "Festive Fries Large",
+        "pricePence": 1200
       }
     ],
     "foundIn": [

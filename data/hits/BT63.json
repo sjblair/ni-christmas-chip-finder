@@ -1,7 +1,7 @@
 [
   {
-    "id": "232598",
-    "name": "Just Eat store 232598",
+    "id": "249534",
+    "name": "Just Eat store 249534",
     "uniqueName": "",
     "address": "",
     "postalCode": "",
@@ -10,8 +10,8 @@
     "url": "",
     "items": [
       {
-        "name": "Christmas Chips",
-        "pricePence": 1400
+        "name": "Christmas Loaded Chip",
+        "pricePence": 1295
       }
     ],
     "foundIn": [
@@ -40,26 +40,6 @@
     "located": false
   },
   {
-    "id": "249534",
-    "name": "Just Eat store 249534",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Loaded Chip",
-        "pricePence": 1295
-      }
-    ],
-    "foundIn": [
-      "BT63"
-    ],
-    "located": false
-  },
-  {
     "id": "242613",
     "name": "Danny's Chippy",
     "uniqueName": "dannys-chippy-ballynaghty",
@@ -76,10 +56,6 @@
       {
         "name": "Christmas Menu - Chicken & Bacon Christmas Chip",
         "pricePence": 1345
-      },
-      {
-        "name": "Day 21 - Christmas Chip",
-        "pricePence": 650
       }
     ],
     "foundIn": [
@@ -100,6 +76,26 @@
       {
         "name": "Christmas Chip",
         "pricePence": 800
+      }
+    ],
+    "foundIn": [
+      "BT63"
+    ],
+    "located": false
+  },
+  {
+    "id": "232598",
+    "name": "Just Eat store 232598",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 1400
       }
     ],
     "foundIn": [
@@ -220,26 +216,6 @@
       {
         "name": "Loaded Fries - Festive",
         "pricePence": 699
-      }
-    ],
-    "foundIn": [
-      "BT63"
-    ],
-    "located": false
-  },
-  {
-    "id": "161209",
-    "name": "Just Eat store 161209",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
       }
     ],
     "foundIn": [

@@ -23,13 +23,13 @@
     },
     {
       "id": "426338",
-      "name": "ALL FIRED UP",
-      "uniqueName": "all-fired-up-artikelly",
+      "name": "ALL FIRED UP BALLYKELLY",
+      "uniqueName": "all-fired-up-ballykelly",
       "address": "Unit 8 Neptune road, Limavady, BT49 9PZ",
       "postalCode": "BT49 9PZ",
-      "lat": 55.043969,
+      "lat": 55.04397,
       "lng": -7.04132,
-      "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-artikelly/menu",
+      "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-ballykelly/menu",
       "items": [
         {
           "name": "Festive Fries Large",
@@ -72,27 +72,6 @@
         "BT10",
         "BT11",
         "BT17"
-      ],
-      "located": true
-    },
-    {
-      "id": "244778",
-      "name": "Apache Pizza (Enniskillen)",
-      "uniqueName": "apache-pizza-enniskillen-rossole-bt74-1",
-      "address": "64 Belmore Street, Enniskillen, BT74 6AA",
-      "postalCode": "BT74 6AA",
-      "lat": 54.344196,
-      "lng": -7.63201,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-enniskillen-rossole-bt74-1/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Gravy Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT74",
-        "BT94"
       ],
       "located": true
     },
@@ -736,7 +715,7 @@
       "items": [
         {
           "name": "Christmas Chips",
-          "pricePence": 1150
+          "pricePence": 1200
         }
       ],
       "foundIn": [
@@ -785,8 +764,10 @@
         }
       ],
       "foundIn": [
+        "BT9",
         "BT10",
         "BT11",
+        "BT12",
         "BT17"
       ],
       "located": true
@@ -854,6 +835,76 @@
       "located": true
     },
     {
+      "id": "188370",
+      "name": "Centra (Chichester Street)",
+      "uniqueName": "centra-chichester-street-belfast",
+      "address": "71-75 Chichester Street, Belfast, BT1 4JE",
+      "postalCode": "BT1 4JE",
+      "lat": 54.59755,
+      "lng": -5.924598,
+      "url": "https://www.just-eat.co.uk/restaurants-centra-chichester-street-belfast/menu",
+      "items": [
+        {
+          "name": "Christmas Chip Wrap",
+          "pricePence": 889
+        },
+        {
+          "name": "Festive Fries",
+          "pricePence": 1059
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT4",
+        "BT6",
+        "BT7",
+        "BT13",
+        "BT14",
+        "BT15",
+        "BT37"
+      ],
+      "located": true
+    },
+    {
+      "id": "269635",
+      "name": "CENTRA DELI BRADBURY PLACE",
+      "uniqueName": "centra-deli-bradbury-place-ballynafoy",
+      "address": "2-6 BRADBURY PLACE, BELFAST, BT7 1RX",
+      "postalCode": "BT7 1RX",
+      "lat": 54.589189,
+      "lng": -5.934214,
+      "url": "https://www.just-eat.co.uk/restaurants-centra-deli-bradbury-place-ballynafoy/menu",
+      "items": [
+        {
+          "name": "Festive Fries (Large)",
+          "pricePence": 1030
+        },
+        {
+          "name": "Festive Fries (Small)",
+          "pricePence": 905
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT4",
+        "BT5",
+        "BT6",
+        "BT7",
+        "BT8",
+        "BT9",
+        "BT10",
+        "BT11",
+        "BT12",
+        "BT13",
+        "BT14",
+        "BT15",
+        "BT17"
+      ],
+      "located": true
+    },
+    {
       "id": "139653",
       "name": "Centra Great Victoria Street",
       "uniqueName": "centraquickstop-belfast",
@@ -882,6 +933,38 @@
         "BT15",
         "BT17",
         "BT27"
+      ],
+      "located": true
+    },
+    {
+      "id": "422768",
+      "name": "Centra Lisburn Deli",
+      "uniqueName": "centra-lisburn-deli-duneight",
+      "address": "2 Ballynahinch Road, Lisburn, BT27 5EY",
+      "postalCode": "BT27 5EY",
+      "lat": 54.507256,
+      "lng": -6.037523,
+      "url": "https://www.just-eat.co.uk/restaurants-centra-lisburn-deli-duneight/menu",
+      "items": [
+        {
+          "name": "Festive Fries (Large)",
+          "pricePence": 1030
+        },
+        {
+          "name": "Festive Fries (Small)",
+          "pricePence": 905
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT8",
+        "BT9",
+        "BT10",
+        "BT11",
+        "BT12",
+        "BT13",
+        "BT17"
       ],
       "located": true
     },
@@ -1826,10 +1909,6 @@
         {
           "name": "Christmas Menu - Turkey & Ham Christmas Chip",
           "pricePence": 1345
-        },
-        {
-          "name": "Day 21 - Christmas Chip",
-          "pricePence": 650
         }
       ],
       "foundIn": [
@@ -2888,32 +2967,6 @@
       "located": true
     },
     {
-      "id": "125134",
-      "name": "Hatch and Wolf",
-      "uniqueName": "hatchandwolf-lisnasharragh",
-      "address": "25 Bloomfield Avenue, Belfast, BT5 5AA",
-      "postalCode": "BT5 5AA",
-      "lat": 54.5970977,
-      "lng": -5.8894246,
-      "url": "https://www.just-eat.co.uk/restaurants-hatchandwolf-lisnasharragh/menu",
-      "items": [
-        {
-          "name": "Christmas Chips",
-          "pricePence": 1195
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT3",
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT7"
-      ],
-      "located": true
-    },
-    {
       "id": "139710",
       "name": "Havana Chippy",
       "uniqueName": "havana-chippy-ballysillan-lower",
@@ -2980,35 +3033,6 @@
       "foundIn": [
         "BT27",
         "BT28"
-      ],
-      "located": true
-    },
-    {
-      "id": "446519",
-      "name": "Ivor's Restaurant",
-      "uniqueName": "ivors-restaurant-andersonstown",
-      "address": "124 Andersonstown Road, Belfast, BT11 9BX",
-      "postalCode": "BT11 9BX",
-      "lat": 54.573803,
-      "lng": -5.986246,
-      "url": "https://www.just-eat.co.uk/restaurants-ivors-restaurant-andersonstown/menu",
-      "items": [
-        {
-          "name": "Christmas Chip",
-          "pricePence": 1200
-        },
-        {
-          "name": "Festive Chip",
-          "pricePence": 1200
-        }
-      ],
-      "foundIn": [
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT17"
       ],
       "located": true
     },
@@ -3293,26 +3317,6 @@
       "located": false
     },
     {
-      "id": "175447",
-      "name": "Just Eat store 175447",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Festive Loaded Gravy Fries",
-          "pricePence": 799
-        }
-      ],
-      "foundIn": [
-        "BT82"
-      ],
-      "located": false
-    },
-    {
       "id": "175739",
       "name": "Just Eat store 175739",
       "uniqueName": "",
@@ -3329,27 +3333,6 @@
       ],
       "foundIn": [
         "BT79"
-      ],
-      "located": false
-    },
-    {
-      "id": "175857",
-      "name": "Just Eat store 175857",
-      "uniqueName": "",
-      "address": "",
-      "postalCode": "",
-      "lat": null,
-      "lng": null,
-      "url": "",
-      "items": [
-        {
-          "name": "Lunch Specials - Loaded Festive Fries",
-          "pricePence": 1294
-        }
-      ],
-      "foundIn": [
-        "BT27",
-        "BT28"
       ],
       "located": false
     },
@@ -3847,6 +3830,26 @@
       "located": false
     },
     {
+      "id": "439791",
+      "name": "Just Eat store 439791",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Fries",
+          "pricePence": 750
+        }
+      ],
+      "foundIn": [
+        "BT48"
+      ],
+      "located": false
+    },
+    {
       "id": "448774",
       "name": "Just Eat store 448774",
       "uniqueName": "",
@@ -4065,29 +4068,6 @@
         "BT15",
         "BT36",
         "BT37"
-      ],
-      "located": true
-    },
-    {
-      "id": "161209",
-      "name": "KFC - Portadown",
-      "uniqueName": "kfcportadown-ballymacanallen",
-      "address": "146 Bridge Street, Portadown, BT63 5AP",
-      "postalCode": "BT63 5AP",
-      "lat": 54.427543,
-      "lng": -6.432884,
-      "url": "https://www.just-eat.co.uk/restaurants-kfcportadown-ballymacanallen/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 499
-        }
-      ],
-      "foundIn": [
-        "BT62",
-        "BT63",
-        "BT64",
-        "BT65"
       ],
       "located": true
     },
@@ -4885,7 +4865,8 @@
       ],
       "foundIn": [
         "BT36",
-        "BT37"
+        "BT37",
+        "BT39"
       ],
       "located": true
     },
@@ -5040,7 +5021,7 @@
       "uniqueName": "papa-gs-pizza-omagh",
       "address": "48A Brookmount Road, Omagh, BT78 5HY",
       "postalCode": "BT78 5HY",
-      "lat": 54.600444,
+      "lat": 54.600445,
       "lng": -7.317604,
       "url": "https://www.just-eat.co.uk/restaurants-papa-gs-pizza-omagh/menu",
       "items": [
@@ -6475,26 +6456,6 @@
         "BT10",
         "BT11",
         "BT17"
-      ],
-      "located": true
-    },
-    {
-      "id": "439791",
-      "name": "Urban Fuel",
-      "uniqueName": "urban-fuel-edenballymore",
-      "address": "Strand Road Derry/Londonderry,, Londonderry, BT48 7PX",
-      "postalCode": "BT48 7PX",
-      "lat": 55.000072,
-      "lng": -7.321789,
-      "url": "https://www.just-eat.co.uk/restaurants-urban-fuel-edenballymore/menu",
-      "items": [
-        {
-          "name": "Festive Fries",
-          "pricePence": 750
-        }
-      ],
-      "foundIn": [
-        "BT48"
       ],
       "located": true
     },

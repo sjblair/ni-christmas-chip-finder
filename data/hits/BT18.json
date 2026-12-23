@@ -24,18 +24,22 @@
     "located": true
   },
   {
-    "id": "118782",
-    "name": "Binky\u2019s",
-    "uniqueName": "binkys-ballyrushboy",
-    "address": "20-22 Belmont Road, Belfast, BT4 2AN",
-    "postalCode": "BT4 2AN",
-    "lat": 54.600551,
-    "lng": -5.877029,
-    "url": "https://www.just-eat.co.uk/restaurants-binkys-ballyrushboy/menu",
+    "id": "322166",
+    "name": "Joshie\u2019s Munch Box",
+    "uniqueName": "joshies-munch-box-ballyrushboy",
+    "address": "345 Newtownards Road, Belfast, BT4 1AJ",
+    "postalCode": "BT4 1AJ",
+    "lat": 54.598343,
+    "lng": -5.894241,
+    "url": "https://www.just-eat.co.uk/restaurants-joshies-munch-box-ballyrushboy/menu",
     "items": [
       {
-        "name": "Festive Fries",
-        "pricePence": 1650
+        "name": "Christmas Chip",
+        "pricePence": 1150
+      },
+      {
+        "name": "Triple Decker Christmas With Chips And Gravy Dip",
+        "pricePence": 1400
       }
     ],
     "foundIn": [
@@ -68,30 +72,6 @@
     "located": true
   },
   {
-    "id": "322166",
-    "name": "Joshie\u2019s Munch Box",
-    "uniqueName": "joshies-munch-box-ballyrushboy",
-    "address": "345 Newtownards Road, Belfast, BT4 1AJ",
-    "postalCode": "BT4 1AJ",
-    "lat": 54.598343,
-    "lng": -5.894241,
-    "url": "https://www.just-eat.co.uk/restaurants-joshies-munch-box-ballyrushboy/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1150
-      },
-      {
-        "name": "Triple Decker Christmas With Chips And Gravy Dip",
-        "pricePence": 1400
-      }
-    ],
-    "foundIn": [
-      "BT18"
-    ],
-    "located": true
-  },
-  {
     "id": "318375",
     "name": "Smyths Fish and Chips",
     "uniqueName": "smyths-fish-and-chips-castlereagh-bt6",
@@ -104,26 +84,6 @@
       {
         "name": "Christmas Chip",
         "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT18"
-    ],
-    "located": true
-  },
-  {
-    "id": "443145",
-    "name": "The Snack Shack- Bangor",
-    "uniqueName": "the-snack-shack-ballymagee",
-    "address": "14 Gray's Hill, Bangor, BT20 3BB",
-    "postalCode": "BT20 3BB",
-    "lat": 54.661876,
-    "lng": -5.672979,
-    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-ballymagee/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
       }
     ],
     "foundIn": [
@@ -164,6 +124,46 @@
       {
         "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
         "pricePence": 125
+      }
+    ],
+    "foundIn": [
+      "BT18"
+    ],
+    "located": true
+  },
+  {
+    "id": "118782",
+    "name": "Binky\u2019s",
+    "uniqueName": "binkys-ballyrushboy",
+    "address": "20-22 Belmont Road, Belfast, BT4 2AN",
+    "postalCode": "BT4 2AN",
+    "lat": 54.600551,
+    "lng": -5.877029,
+    "url": "https://www.just-eat.co.uk/restaurants-binkys-ballyrushboy/menu",
+    "items": [
+      {
+        "name": "Festive Fries",
+        "pricePence": 1650
+      }
+    ],
+    "foundIn": [
+      "BT18"
+    ],
+    "located": true
+  },
+  {
+    "id": "443145",
+    "name": "The Snack Shack- Bangor",
+    "uniqueName": "the-snack-shack-ballymagee",
+    "address": "14 Gray's Hill, Bangor, BT20 3BB",
+    "postalCode": "BT20 3BB",
+    "lat": 54.661876,
+    "lng": -5.672979,
+    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-ballymagee/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 850
       }
     ],
     "foundIn": [
