@@ -20,26 +20,6 @@
     "located": true
   },
   {
-    "id": "290685",
-    "name": "Just Eat store 290685",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1404
-      }
-    ],
-    "foundIn": [
-      "BT51"
-    ],
-    "located": false
-  },
-  {
     "id": "42440",
     "name": "Just Eat store 42440",
     "uniqueName": "",
@@ -72,6 +52,26 @@
       {
         "name": "Festive Chips",
         "pricePence": 1000
+      }
+    ],
+    "foundIn": [
+      "BT51"
+    ],
+    "located": false
+  },
+  {
+    "id": "290685",
+    "name": "Just Eat store 290685",
+    "uniqueName": "",
+    "address": "",
+    "postalCode": "",
+    "lat": null,
+    "lng": null,
+    "url": "",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1404
       }
     ],
     "foundIn": [

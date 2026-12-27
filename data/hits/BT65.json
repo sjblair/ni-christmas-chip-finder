@@ -1,25 +1,5 @@
 [
   {
-    "id": "125698",
-    "name": "Bob and Berts - Portadown",
-    "uniqueName": "bobandberts-portadown-ballynaghty",
-    "address": "5 Market Street, Portadown, BT62 3JY",
-    "postalCode": "BT62 3JY",
-    "lat": 54.422424,
-    "lng": -6.443916,
-    "url": "https://www.just-eat.co.uk/restaurants-bobandberts-portadown-ballynaghty/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
     "id": "242613",
     "name": "Danny's Chippy",
     "uniqueName": "dannys-chippy-ballynaghty",
@@ -35,6 +15,66 @@
       },
       {
         "name": "Christmas Menu - Chicken & Bacon Christmas Chip",
+        "pricePence": 1345
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
+  },
+  {
+    "id": "236027",
+    "name": "Park Avenue Takeaway",
+    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
+    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
+    "postalCode": "BT66 7BD",
+    "lat": 54.458759,
+    "lng": -6.317661,
+    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
+    "items": [
+      {
+        "name": "Christmas Loaded Fries",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
+  },
+  {
+    "id": "104575",
+    "name": "D. Town Diner",
+    "uniqueName": "d-town-diner-silverwood",
+    "address": "83 Belfast Road, Lurgan, BT66 7JS",
+    "postalCode": "BT66 7JS",
+    "lat": 54.462557,
+    "lng": -6.291804,
+    "url": "https://www.just-eat.co.uk/restaurants-d-town-diner-silverwood/menu",
+    "items": [
+      {
+        "name": "Festive  Fries",
+        "pricePence": 990
+      }
+    ],
+    "foundIn": [
+      "BT65"
+    ],
+    "located": true
+  },
+  {
+    "id": "125698",
+    "name": "Bob and Berts - Portadown",
+    "uniqueName": "bobandberts-portadown-ballynaghty",
+    "address": "5 Market Street, Portadown, BT62 3JY",
+    "postalCode": "BT62 3JY",
+    "lat": 54.422424,
+    "lng": -6.443916,
+    "url": "https://www.just-eat.co.uk/restaurants-bobandberts-portadown-ballynaghty/menu",
+    "items": [
+      {
+        "name": "Festive Loaded Fries",
         "pricePence": 1345
       }
     ],
@@ -144,18 +184,18 @@
     "located": true
   },
   {
-    "id": "236027",
-    "name": "Park Avenue Takeaway",
-    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
-    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
-    "postalCode": "BT66 7BD",
-    "lat": 54.458759,
-    "lng": -6.317661,
-    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
+    "id": "183288",
+    "name": "Domino's - Lurgan",
+    "uniqueName": "dominoslurgan-silverwood",
+    "address": "Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
+    "postalCode": "BT66 8RL",
+    "lat": 54.457374,
+    "lng": -6.356394,
+    "url": "https://www.just-eat.co.uk/restaurants-dominoslurgan-silverwood/menu",
     "items": [
       {
-        "name": "Christmas Loaded Fries",
-        "pricePence": 850
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
       }
     ],
     "foundIn": [
@@ -164,18 +204,18 @@
     "located": true
   },
   {
-    "id": "104575",
-    "name": "D. Town Diner",
-    "uniqueName": "d-town-diner-silverwood",
-    "address": "83 Belfast Road, Lurgan, BT66 7JS",
-    "postalCode": "BT66 7JS",
-    "lat": 54.462557,
-    "lng": -6.291804,
-    "url": "https://www.just-eat.co.uk/restaurants-d-town-diner-silverwood/menu",
+    "id": "300160",
+    "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Lurgan",
+    "uniqueName": "chick-n-dip-from-dominos---lurgan-silverwood",
+    "address": "Dominos, Unit 2 2 Gilpinstown Road, Lurgan, CRAIGAVON, BT66 8RL",
+    "postalCode": "BT66 8RL",
+    "lat": 54.457394,
+    "lng": -6.356335,
+    "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---lurgan-silverwood/menu",
     "items": [
       {
-        "name": "Festive  Fries",
-        "pricePence": 990
+        "name": "Loaded Fries - Festive",
+        "pricePence": 699
       }
     ],
     "foundIn": [
@@ -196,26 +236,6 @@
       {
         "name": "Festive Fries",
         "pricePence": 1350
-      }
-    ],
-    "foundIn": [
-      "BT65"
-    ],
-    "located": true
-  },
-  {
-    "id": "161209",
-    "name": "KFC - Portadown",
-    "uniqueName": "kfcportadown-ballymacanallen",
-    "address": "146 Bridge Street, Portadown, BT63 5AP",
-    "postalCode": "BT63 5AP",
-    "lat": 54.427543,
-    "lng": -6.432884,
-    "url": "https://www.just-eat.co.uk/restaurants-kfcportadown-ballymacanallen/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
       }
     ],
     "foundIn": [
