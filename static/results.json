@@ -22,38 +22,6 @@
       "located": true
     },
     {
-      "id": "426338",
-      "name": "ALL FIRED UP BALLYKELLY",
-      "uniqueName": "all-fired-up-ballykelly",
-      "address": "Unit 8 Neptune road, Limavady, BT49 9PZ",
-      "postalCode": "BT49 9PZ",
-      "lat": 55.04397,
-      "lng": -7.04132,
-      "url": "https://www.just-eat.co.uk/restaurants-all-fired-up-ballykelly/menu",
-      "items": [
-        {
-          "name": "Festive Fries Large",
-          "pricePence": 1200
-        },
-        {
-          "name": "Festive Fries Small",
-          "pricePence": 900
-        },
-        {
-          "name": "Large Festive Fries",
-          "pricePence": 1200
-        },
-        {
-          "name": "Small Festive Fries",
-          "pricePence": 900
-        }
-      ],
-      "foundIn": [
-        "BT49"
-      ],
-      "located": true
-    },
-    {
       "id": "194765",
       "name": "Amelia's Loft",
       "uniqueName": "amelias-loft-tom-of-the-tae-end-bt17",
@@ -76,14 +44,14 @@
       "located": true
     },
     {
-      "id": "106962",
-      "name": "Apache Pizza (Portadown)",
-      "uniqueName": "apache-pizza-portadown-new-ballynaghty",
-      "address": "21D High Street, Portadown, BT62 1HZ",
-      "postalCode": "BT62 1HZ",
-      "lat": 54.422897,
-      "lng": -6.44299,
-      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portadown-new-ballynaghty/menu",
+      "id": "83485",
+      "name": "Apache Pizza (Cityside)",
+      "uniqueName": "apache-pizza-edenballymore",
+      "address": "12 Waterloo Place, Londonderry, BT48 6BU",
+      "postalCode": "BT48 6BU",
+      "lat": 54.99798,
+      "lng": -7.321187,
+      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-edenballymore/menu",
       "items": [
         {
           "name": "Festive Loaded Gravy Fries",
@@ -91,9 +59,49 @@
         }
       ],
       "foundIn": [
-        "BT62",
-        "BT63",
-        "BT64"
+        "BT48"
+      ],
+      "located": true
+    },
+    {
+      "id": "244778",
+      "name": "Apache Pizza (Enniskillen)",
+      "uniqueName": "apache-pizza-enniskillen-rossole-bt74-1",
+      "address": "64 Belmore Street, Enniskillen, BT74 6AA",
+      "postalCode": "BT74 6AA",
+      "lat": 54.344196,
+      "lng": -7.63201,
+      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-enniskillen-rossole-bt74-1/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT74",
+        "BT94"
+      ],
+      "located": true
+    },
+    {
+      "id": "180839",
+      "name": "Apache Pizza (Glengormley)",
+      "uniqueName": "apache-pizza-glengormley-newtownabbey",
+      "address": "8 Portland Avenue\nGlengormley, Newtownabbey, BT36 5EY",
+      "postalCode": "BT36 5EY",
+      "lat": 54.672195,
+      "lng": -5.958506,
+      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-glengormley-newtownabbey/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT36",
+        "BT37"
       ],
       "located": true
     },
@@ -250,6 +258,28 @@
         "BT14",
         "BT15",
         "BT37"
+      ],
+      "located": true
+    },
+    {
+      "id": "180920",
+      "name": "Asda Superstore - Westwood",
+      "uniqueName": "asda-westwood-andersonstown",
+      "address": "Unit 1 , Westwood Centre , Kennedy Way, Belfast, BT11 9AP",
+      "postalCode": "BT11 9AP",
+      "lat": 54.577682,
+      "lng": -5.977838,
+      "url": "https://www.just-eat.co.uk/restaurants-asda-westwood-andersonstown/menu",
+      "items": [
+        {
+          "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
+          "pricePence": 125
+        }
+      ],
+      "foundIn": [
+        "BT10",
+        "BT11",
+        "BT12"
       ],
       "located": true
     },
@@ -769,6 +799,26 @@
         "BT11",
         "BT12",
         "BT17"
+      ],
+      "located": true
+    },
+    {
+      "id": "22368",
+      "name": "Cafollas",
+      "uniqueName": "cafollas-bt61",
+      "address": "33-35 Lower English Street, Armagh, BT61 7LJ",
+      "postalCode": "BT61 7LJ",
+      "lat": 54.35142,
+      "lng": -6.655582,
+      "url": "https://www.just-eat.co.uk/restaurants-cafollas-bt61/menu",
+      "items": [
+        {
+          "name": "Christmas Chips",
+          "pricePence": 900
+        }
+      ],
+      "foundIn": [
+        "BT61"
       ],
       "located": true
     },
@@ -1468,26 +1518,6 @@
       ],
       "foundIn": [
         "BT67"
-      ],
-      "located": true
-    },
-    {
-      "id": "300284",
-      "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Newcastle (NI)",
-      "uniqueName": "chick-n-dip-from-dominos---newcastle-ni-the-spa",
-      "address": "Dominos, 4 Railway Street, Newcastle, BT33 0AL",
-      "postalCode": "BT33 0AL",
-      "lat": 54.214397,
-      "lng": -5.887302,
-      "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---newcastle-ni-the-spa/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT33"
       ],
       "located": true
     },
@@ -2392,26 +2422,6 @@
       "located": true
     },
     {
-      "id": "269094",
-      "name": "Domino's - Newcastle (Northern Ireland)",
-      "uniqueName": "dominos---newcastle-northern-ireland-the-spa",
-      "address": "4 Railway Street, Newcastle, BT33 0AL",
-      "postalCode": "BT33 0AL",
-      "lat": 54.214413,
-      "lng": -5.88736,
-      "url": "https://www.just-eat.co.uk/restaurants-dominos---newcastle-northern-ireland-the-spa/menu",
-      "items": [
-        {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
-        }
-      ],
-      "foundIn": [
-        "BT33"
-      ],
-      "located": true
-    },
-    {
       "id": "183249",
       "name": "Domino's - Portadown",
       "uniqueName": "dominos-portadown-ballynaghty",
@@ -2954,27 +2964,6 @@
       "located": true
     },
     {
-      "id": "302916",
-      "name": "Icon Fish, Chips & Pizza",
-      "uniqueName": "icon-pizza-ballynadolly",
-      "address": "30 Market Square, Antrim, Lisburn, BT28 1AG",
-      "postalCode": "BT28 1AG",
-      "lat": 54.510951,
-      "lng": -6.045601,
-      "url": "https://www.just-eat.co.uk/restaurants-icon-pizza-ballynadolly/menu",
-      "items": [
-        {
-          "name": "Festive Chip",
-          "pricePence": 895
-        }
-      ],
-      "foundIn": [
-        "BT27",
-        "BT28"
-      ],
-      "located": true
-    },
-    {
       "id": "197652",
       "name": "J's Plaice",
       "uniqueName": "js-plaice-comber",
@@ -3236,6 +3225,26 @@
       "located": false
     },
     {
+      "id": "157962",
+      "name": "Just Eat store 157962",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT47"
+      ],
+      "located": false
+    },
+    {
       "id": "165036",
       "name": "Just Eat store 165036",
       "uniqueName": "",
@@ -3277,6 +3286,26 @@
       "located": false
     },
     {
+      "id": "175447",
+      "name": "Just Eat store 175447",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT82"
+      ],
+      "located": false
+    },
+    {
       "id": "175739",
       "name": "Just Eat store 175739",
       "uniqueName": "",
@@ -3293,6 +3322,27 @@
       ],
       "foundIn": [
         "BT79"
+      ],
+      "located": false
+    },
+    {
+      "id": "175857",
+      "name": "Just Eat store 175857",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Lunch Specials - Loaded Festive Fries",
+          "pricePence": 1294
+        }
+      ],
+      "foundIn": [
+        "BT27",
+        "BT28"
       ],
       "located": false
     },
@@ -3790,8 +3840,8 @@
       "located": false
     },
     {
-      "id": "432437",
-      "name": "Just Eat store 432437",
+      "id": "426338",
+      "name": "Just Eat store 426338",
       "uniqueName": "",
       "address": "",
       "postalCode": "",
@@ -3800,12 +3850,24 @@
       "url": "",
       "items": [
         {
-          "name": "Loaded Fries - Festive",
-          "pricePence": 699
+          "name": "Festive Fries Large",
+          "pricePence": 1200
+        },
+        {
+          "name": "Festive Fries Small",
+          "pricePence": 900
+        },
+        {
+          "name": "Large Festive Fries",
+          "pricePence": 1200
+        },
+        {
+          "name": "Small Festive Fries",
+          "pricePence": 900
         }
       ],
       "foundIn": [
-        "BT34"
+        "BT49"
       ],
       "located": false
     },
@@ -3977,27 +4039,6 @@
       ],
       "foundIn": [
         "BT48"
-      ],
-      "located": true
-    },
-    {
-      "id": "191168",
-      "name": "KFC - Abbey Shopping Centre",
-      "uniqueName": "kfc---abbey-shopping-centre-croghfern",
-      "address": "Longwood Road\r\nDrumnadrough\r\nNewtownabbey\r\nAntrim, Belfast, BT37 9UH",
-      "postalCode": "BT37 9UH",
-      "lat": 54.655165,
-      "lng": -5.918632,
-      "url": "https://www.just-eat.co.uk/restaurants-kfc---abbey-shopping-centre-croghfern/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 499
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2"
       ],
       "located": true
     },
@@ -4530,44 +4571,6 @@
       "located": true
     },
     {
-      "id": "59804",
-      "name": "Love Pizza",
-      "uniqueName": "love-pizza-low-wood",
-      "address": "142 Cavehill Road, Belfast, BT15 5BU",
-      "postalCode": "BT15 5BU",
-      "lat": 54.630875,
-      "lng": -5.946594,
-      "url": "https://www.just-eat.co.uk/restaurants-love-pizza-low-wood/menu",
-      "items": [
-        {
-          "name": "Christmas Fries",
-          "pricePence": 1399
-        },
-        {
-          "name": "Christmas Fries In A Yorkshire Pudding",
-          "pricePence": 1599
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT3",
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT7",
-        "BT9",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT15",
-        "BT36",
-        "BT37"
-      ],
-      "located": true
-    },
-    {
       "id": "83467",
       "name": "Love Pizza",
       "uniqueName": "love-pizza-ballynafoy",
@@ -4787,77 +4790,6 @@
         "BT19",
         "BT20",
         "BT21"
-      ],
-      "located": true
-    },
-    {
-      "id": "69959",
-      "name": "Monte Carlo",
-      "uniqueName": "monte-carlo-bt9",
-      "address": "147 Lower Lisburn Road, Belfast, BT9 7AG",
-      "postalCode": "BT9 7AG",
-      "lat": 54.583939,
-      "lng": -5.944053,
-      "url": "https://www.just-eat.co.uk/restaurants-monte-carlo-bt9/menu",
-      "items": [
-        {
-          "name": "Christmas Chip",
-          "pricePence": 1399
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT3",
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT7",
-        "BT8",
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT15",
-        "BT17"
-      ],
-      "located": true
-    },
-    {
-      "id": "122218",
-      "name": "Monte Carlo",
-      "uniqueName": "monte-carlo-low-wood",
-      "address": "140 Cavehill Road, Belfast, BT15 5BU",
-      "postalCode": "BT15 5BU",
-      "lat": 54.631004,
-      "lng": -5.946621,
-      "url": "https://www.just-eat.co.uk/restaurants-monte-carlo-low-wood/menu",
-      "items": [
-        {
-          "name": "Christmas Chip",
-          "pricePence": 1399
-        }
-      ],
-      "foundIn": [
-        "BT1",
-        "BT2",
-        "BT3",
-        "BT4",
-        "BT5",
-        "BT6",
-        "BT7",
-        "BT9",
-        "BT10",
-        "BT11",
-        "BT12",
-        "BT13",
-        "BT14",
-        "BT15",
-        "BT18",
-        "BT36",
-        "BT37"
       ],
       "located": true
     },
@@ -5092,10 +5024,6 @@
         {
           "name": "Chip, Stuffing And Gravy",
           "pricePence": 700
-        },
-        {
-          "name": "Christmas Chips",
-          "pricePence": 1080
         }
       ],
       "foundIn": [
@@ -5587,6 +5515,27 @@
       "located": true
     },
     {
+      "id": "73681",
+      "name": "Super Chippy Super Pizza",
+      "uniqueName": "super-chippy-super-pizza-balloo",
+      "address": "Units 5-6 Rathgael Exchange, 104 Rathgael Road, Bangor, BT19 1RS",
+      "postalCode": "BT19 1RS",
+      "lat": 54.642731,
+      "lng": -5.693489,
+      "url": "https://www.just-eat.co.uk/restaurants-super-chippy-super-pizza-balloo/menu",
+      "items": [
+        {
+          "name": "Chips Stuffing Gravy",
+          "pricePence": 750
+        }
+      ],
+      "foundIn": [
+        "BT19",
+        "BT20"
+      ],
+      "located": true
+    },
+    {
       "id": "308947",
       "name": "Tasto",
       "uniqueName": "tasto-silverwood",
@@ -5604,6 +5553,36 @@
       "foundIn": [
         "BT65",
         "BT66"
+      ],
+      "located": true
+    },
+    {
+      "id": "442858",
+      "name": "Tasty Nosh - Belfast City Centre",
+      "uniqueName": "tasty-nosh---belfast-city-centre-belfast-bt1",
+      "address": "8 Church Lane, Belfast, BT1 4QN",
+      "postalCode": "BT1 4QN",
+      "lat": 54.60017,
+      "lng": -5.92548,
+      "url": "https://www.just-eat.co.uk/restaurants-tasty-nosh---belfast-city-centre-belfast-bt1/menu",
+      "items": [
+        {
+          "name": "Christmas Chip",
+          "pricePence": 1395
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT4",
+        "BT5",
+        "BT6",
+        "BT7",
+        "BT9",
+        "BT12",
+        "BT13",
+        "BT14",
+        "BT15"
       ],
       "located": true
     },
@@ -6150,6 +6129,27 @@
         "BT52",
         "BT55",
         "BT56"
+      ],
+      "located": true
+    },
+    {
+      "id": "198265",
+      "name": "The Railway Fryer - Burger Bar & Kebabs",
+      "uniqueName": "the-railway-fryer-newtownabbey",
+      "address": "1 Crescent Corner, Newtownabbey, BT36 5PB",
+      "postalCode": "BT36 5PB",
+      "lat": 54.696042,
+      "lng": -5.950338,
+      "url": "https://www.just-eat.co.uk/restaurants-the-railway-fryer-newtownabbey/menu",
+      "items": [
+        {
+          "name": "Christmas Chip",
+          "pricePence": 1290
+        }
+      ],
+      "foundIn": [
+        "BT36",
+        "BT37"
       ],
       "located": true
     },

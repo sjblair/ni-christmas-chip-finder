@@ -1,25 +1,5 @@
 [
   {
-    "id": "122218",
-    "name": "Just Eat store 122218",
-    "uniqueName": "",
-    "address": "",
-    "postalCode": "",
-    "lat": null,
-    "lng": null,
-    "url": "",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1399
-      }
-    ],
-    "foundIn": [
-      "BT18"
-    ],
-    "located": false
-  },
-  {
     "id": "72732",
     "name": "Arnold's",
     "uniqueName": "arnolds-belfast",

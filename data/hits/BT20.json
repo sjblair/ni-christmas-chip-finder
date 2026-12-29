@@ -60,6 +60,26 @@
     "located": true
   },
   {
+    "id": "441516",
+    "name": "Hotstuff",
+    "uniqueName": "hotstuff-balloo",
+    "address": "17 ashbury avenue, Bangor, BT19 6TH",
+    "postalCode": "BT19 6TH",
+    "lat": 54.648438,
+    "lng": -5.635735,
+    "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1000
+      }
+    ],
+    "foundIn": [
+      "BT20"
+    ],
+    "located": true
+  },
+  {
     "id": "73807",
     "name": "Bebe Adrianos Mexicanos",
     "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
@@ -92,26 +112,6 @@
       {
         "name": "Festive Fries",
         "pricePence": 1495
-      }
-    ],
-    "foundIn": [
-      "BT20"
-    ],
-    "located": true
-  },
-  {
-    "id": "441516",
-    "name": "Hotstuff",
-    "uniqueName": "hotstuff-balloo",
-    "address": "17 ashbury avenue, Bangor, BT19 6TH",
-    "postalCode": "BT19 6TH",
-    "lat": 54.648438,
-    "lng": -5.635735,
-    "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1000
       }
     ],
     "foundIn": [
@@ -256,6 +256,26 @@
       {
         "name": "Stuffing Gravy Chip",
         "pricePence": 795
+      }
+    ],
+    "foundIn": [
+      "BT20"
+    ],
+    "located": true
+  },
+  {
+    "id": "73681",
+    "name": "Super Chippy Super Pizza",
+    "uniqueName": "super-chippy-super-pizza-balloo",
+    "address": "Units 5-6 Rathgael Exchange, 104 Rathgael Road, Bangor, BT19 1RS",
+    "postalCode": "BT19 1RS",
+    "lat": 54.642731,
+    "lng": -5.693489,
+    "url": "https://www.just-eat.co.uk/restaurants-super-chippy-super-pizza-balloo/menu",
+    "items": [
+      {
+        "name": "Chips Stuffing Gravy",
+        "pricePence": 750
       }
     ],
     "foundIn": [
