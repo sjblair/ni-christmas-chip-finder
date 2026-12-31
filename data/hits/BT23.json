@@ -128,6 +128,26 @@
     "located": true
   },
   {
+    "id": "446764",
+    "name": "Ards Fish & Chip Co",
+    "uniqueName": "ards-fish-and-chip-co-comber-bt23",
+    "address": "5-7 Old Cross St,, Newtownards, BT23 7NW",
+    "postalCode": "BT23 7NW",
+    "lat": 54.591473,
+    "lng": -5.69311,
+    "url": "https://www.just-eat.co.uk/restaurants-ards-fish-and-chip-co-comber-bt23/menu",
+    "items": [
+      {
+        "name": "Festive Chip",
+        "pricePence": 1095
+      }
+    ],
+    "foundIn": [
+      "BT23"
+    ],
+    "located": true
+  },
+  {
     "id": "309376",
     "name": "Domino's - Comber",
     "uniqueName": "dominos---comber-comber",
@@ -186,25 +206,5 @@
       "BT23"
     ],
     "located": false
-  },
-  {
-    "id": "446764",
-    "name": "Ards Fish & Chip Co",
-    "uniqueName": "ards-fish-and-chip-co-comber-bt23",
-    "address": "5-7 Old Cross St,, Newtownards, BT23 7NW",
-    "postalCode": "BT23 7NW",
-    "lat": 54.591473,
-    "lng": -5.69311,
-    "url": "https://www.just-eat.co.uk/restaurants-ards-fish-and-chip-co-comber-bt23/menu",
-    "items": [
-      {
-        "name": "Festive Chip",
-        "pricePence": 1095
-      }
-    ],
-    "foundIn": [
-      "BT23"
-    ],
-    "located": true
   }
 ]
