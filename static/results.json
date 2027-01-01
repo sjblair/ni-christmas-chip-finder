@@ -44,6 +44,26 @@
       "located": true
     },
     {
+      "id": "83485",
+      "name": "Apache Pizza (Cityside)",
+      "uniqueName": "apache-pizza-edenballymore",
+      "address": "12 Waterloo Place, Londonderry, BT48 6BU",
+      "postalCode": "BT48 6BU",
+      "lat": 54.99798,
+      "lng": -7.321187,
+      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-edenballymore/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT48"
+      ],
+      "located": true
+    },
+    {
       "id": "244778",
       "name": "Apache Pizza (Enniskillen)",
       "uniqueName": "apache-pizza-enniskillen-rossole-bt74-1",
@@ -61,6 +81,49 @@
       "foundIn": [
         "BT74",
         "BT94"
+      ],
+      "located": true
+    },
+    {
+      "id": "180839",
+      "name": "Apache Pizza (Glengormley)",
+      "uniqueName": "apache-pizza-glengormley-newtownabbey",
+      "address": "8 Portland Avenue\nGlengormley, Newtownabbey, BT36 5EY",
+      "postalCode": "BT36 5EY",
+      "lat": 54.672195,
+      "lng": -5.958506,
+      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-glengormley-newtownabbey/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT36",
+        "BT37"
+      ],
+      "located": true
+    },
+    {
+      "id": "106962",
+      "name": "Apache Pizza (Portadown)",
+      "uniqueName": "apache-pizza-portadown-new-ballynaghty",
+      "address": "21D High Street, Portadown, BT62 1HZ",
+      "postalCode": "BT62 1HZ",
+      "lat": 54.422897,
+      "lng": -6.44299,
+      "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portadown-new-ballynaghty/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT62",
+        "BT63",
+        "BT64"
       ],
       "located": true
     },
@@ -287,31 +350,6 @@
         "BT36",
         "BT37",
         "BT39"
-      ],
-      "located": true
-    },
-    {
-      "id": "159506",
-      "name": "Ballyduff Chippy",
-      "uniqueName": "ballyduff-chippy-newtownabbey",
-      "address": "70 Fairview Road, Newtownabbey, BT36 6QN",
-      "postalCode": "BT36 6QN",
-      "lat": 54.689173,
-      "lng": -5.938302,
-      "url": "https://www.just-eat.co.uk/restaurants-ballyduff-chippy-newtownabbey/menu",
-      "items": [
-        {
-          "name": "Christmas Chip - With Stuffing",
-          "pricePence": 1195
-        },
-        {
-          "name": "Christmas Chip - Without Stuffing",
-          "pricePence": 1195
-        }
-      ],
-      "foundIn": [
-        "BT36",
-        "BT37"
       ],
       "located": true
     },
@@ -1441,6 +1479,26 @@
       "located": true
     },
     {
+      "id": "300284",
+      "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Newcastle (NI)",
+      "uniqueName": "chick-n-dip-from-dominos---newcastle-ni-the-spa",
+      "address": "Dominos, 4 Railway Street, Newcastle, BT33 0AL",
+      "postalCode": "BT33 0AL",
+      "lat": 54.214397,
+      "lng": -5.887302,
+      "url": "https://www.just-eat.co.uk/restaurants-chick-n-dip-from-dominos---newcastle-ni-the-spa/menu",
+      "items": [
+        {
+          "name": "Loaded Fries - Festive",
+          "pricePence": 699
+        }
+      ],
+      "foundIn": [
+        "BT33"
+      ],
+      "located": true
+    },
+    {
       "id": "300150",
       "name": "CHICK \u2018N\u2019 DIP from Domino\u2019s - Portadown",
       "uniqueName": "chick-n-dip-from-dominos---portadown-ballynaghty",
@@ -2301,6 +2359,26 @@
       "located": true
     },
     {
+      "id": "303031",
+      "name": "Domino's - Maghera",
+      "uniqueName": "dominos---maghera-upperlands",
+      "address": "7 Hall Street, Maghera, BT46 5DA",
+      "postalCode": "BT46 5DA",
+      "lat": 54.843975,
+      "lng": -6.674465,
+      "url": "https://www.just-eat.co.uk/restaurants-dominos---maghera-upperlands/menu",
+      "items": [
+        {
+          "name": "Loaded Fries - Festive",
+          "pricePence": 699
+        }
+      ],
+      "foundIn": [
+        "BT46"
+      ],
+      "located": true
+    },
+    {
       "id": "249446",
       "name": "Domino's - Moira",
       "uniqueName": "dominos---moira-aghalee",
@@ -2317,6 +2395,26 @@
       ],
       "foundIn": [
         "BT67"
+      ],
+      "located": true
+    },
+    {
+      "id": "269094",
+      "name": "Domino's - Newcastle (Northern Ireland)",
+      "uniqueName": "dominos---newcastle-northern-ireland-the-spa",
+      "address": "4 Railway Street, Newcastle, BT33 0AL",
+      "postalCode": "BT33 0AL",
+      "lat": 54.214413,
+      "lng": -5.88736,
+      "url": "https://www.just-eat.co.uk/restaurants-dominos---newcastle-northern-ireland-the-spa/menu",
+      "items": [
+        {
+          "name": "Loaded Fries - Festive",
+          "pricePence": 699
+        }
+      ],
+      "foundIn": [
+        "BT33"
       ],
       "located": true
     },
@@ -3102,6 +3200,26 @@
       "located": false
     },
     {
+      "id": "157962",
+      "name": "Just Eat store 157962",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Festive Loaded Gravy Fries",
+          "pricePence": 799
+        }
+      ],
+      "foundIn": [
+        "BT47"
+      ],
+      "located": false
+    },
+    {
       "id": "165036",
       "name": "Just Eat store 165036",
       "uniqueName": "",
@@ -3685,6 +3803,26 @@
       "located": false
     },
     {
+      "id": "432437",
+      "name": "Just Eat store 432437",
+      "uniqueName": "",
+      "address": "",
+      "postalCode": "",
+      "lat": null,
+      "lng": null,
+      "url": "",
+      "items": [
+        {
+          "name": "Loaded Fries - Festive",
+          "pricePence": 699
+        }
+      ],
+      "foundIn": [
+        "BT34"
+      ],
+      "located": false
+    },
+    {
       "id": "439791",
       "name": "Just Eat store 439791",
       "uniqueName": "",
@@ -3923,29 +4061,6 @@
         "BT15",
         "BT36",
         "BT37"
-      ],
-      "located": true
-    },
-    {
-      "id": "161209",
-      "name": "KFC - Portadown",
-      "uniqueName": "kfcportadown-ballymacanallen",
-      "address": "146 Bridge Street, Portadown, BT63 5AP",
-      "postalCode": "BT63 5AP",
-      "lat": 54.427543,
-      "lng": -6.432884,
-      "url": "https://www.just-eat.co.uk/restaurants-kfcportadown-ballymacanallen/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 499
-        }
-      ],
-      "foundIn": [
-        "BT62",
-        "BT63",
-        "BT64",
-        "BT65"
       ],
       "located": true
     },
@@ -4297,6 +4412,37 @@
       ],
       "foundIn": [
         "BT16"
+      ],
+      "located": true
+    },
+    {
+      "id": "81390",
+      "name": "KFC Shankill",
+      "uniqueName": "kfc-shankhill",
+      "address": "2-16 Shankill Road, Belfast, BT13 1DS",
+      "postalCode": "BT13 1DS",
+      "lat": 54.603387,
+      "lng": -5.940924,
+      "url": "https://www.just-eat.co.uk/restaurants-kfc-shankhill/menu",
+      "items": [
+        {
+          "name": "Festive Loaded Fries",
+          "pricePence": 499
+        }
+      ],
+      "foundIn": [
+        "BT1",
+        "BT2",
+        "BT7",
+        "BT9",
+        "BT10",
+        "BT12",
+        "BT13",
+        "BT14",
+        "BT15",
+        "BT17",
+        "BT27",
+        "BT37"
       ],
       "located": true
     },
@@ -4691,8 +4837,7 @@
       ],
       "foundIn": [
         "BT36",
-        "BT37",
-        "BT39"
+        "BT37"
       ],
       "located": true
     },
@@ -5292,27 +5437,6 @@
       "located": true
     },
     {
-      "id": "73681",
-      "name": "Super Chippy Super Pizza",
-      "uniqueName": "super-chippy-super-pizza-balloo",
-      "address": "Units 5-6 Rathgael Exchange, 104 Rathgael Road, Bangor, BT19 1RS",
-      "postalCode": "BT19 1RS",
-      "lat": 54.642731,
-      "lng": -5.693489,
-      "url": "https://www.just-eat.co.uk/restaurants-super-chippy-super-pizza-balloo/menu",
-      "items": [
-        {
-          "name": "Chips Stuffing Gravy",
-          "pricePence": 750
-        }
-      ],
-      "foundIn": [
-        "BT19",
-        "BT20"
-      ],
-      "located": true
-    },
-    {
       "id": "308947",
       "name": "Tasto",
       "uniqueName": "tasto-silverwood",
@@ -5359,8 +5483,7 @@
         "BT12",
         "BT13",
         "BT14",
-        "BT15",
-        "BT37"
+        "BT15"
       ],
       "located": true
     },
@@ -5440,28 +5563,6 @@
         "BT5",
         "BT6",
         "BT7"
-      ],
-      "located": true
-    },
-    {
-      "id": "150422",
-      "name": "The Burger Club",
-      "uniqueName": "the-burger-club-ballysillan-lower",
-      "address": "164 Cliftonville Road, Belfast, BT14 6LA",
-      "postalCode": "BT14 6LA",
-      "lat": 54.615804,
-      "lng": -5.94676,
-      "url": "https://www.just-eat.co.uk/restaurants-the-burger-club-ballysillan-lower/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 1195
-        }
-      ],
-      "foundIn": [
-        "BT13",
-        "BT14",
-        "BT15"
       ],
       "located": true
     },
@@ -5951,26 +6052,6 @@
         "BT19",
         "BT20",
         "BT23"
-      ],
-      "located": true
-    },
-    {
-      "id": "211702",
-      "name": "The Scullery",
-      "uniqueName": "the-scullery-edenballymore",
-      "address": "48 Waterloo Street, Londonderry, BT48 6HF",
-      "postalCode": "BT48 6HF",
-      "lat": 54.997479,
-      "lng": -7.321544,
-      "url": "https://www.just-eat.co.uk/restaurants-the-scullery-edenballymore/menu",
-      "items": [
-        {
-          "name": "Festive Loaded Fries",
-          "pricePence": 1200
-        }
-      ],
-      "foundIn": [
-        "BT48"
       ],
       "located": true
     },

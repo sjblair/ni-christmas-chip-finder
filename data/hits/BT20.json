@@ -60,26 +60,6 @@
     "located": true
   },
   {
-    "id": "441516",
-    "name": "Hotstuff",
-    "uniqueName": "hotstuff-balloo",
-    "address": "17 ashbury avenue, Bangor, BT19 6TH",
-    "postalCode": "BT19 6TH",
-    "lat": 54.648438,
-    "lng": -5.635735,
-    "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 1000
-      }
-    ],
-    "foundIn": [
-      "BT20"
-    ],
-    "located": true
-  },
-  {
     "id": "73807",
     "name": "Bebe Adrianos Mexicanos",
     "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
@@ -132,6 +112,26 @@
       {
         "name": "Christmas Chips",
         "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT20"
+    ],
+    "located": true
+  },
+  {
+    "id": "441516",
+    "name": "Hotstuff",
+    "uniqueName": "hotstuff-balloo",
+    "address": "17 ashbury avenue, Bangor, BT19 6TH",
+    "postalCode": "BT19 6TH",
+    "lat": 54.648438,
+    "lng": -5.635735,
+    "url": "https://www.just-eat.co.uk/restaurants-hotstuff-balloo/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1000
       }
     ],
     "foundIn": [
@@ -220,26 +220,6 @@
     "located": true
   },
   {
-    "id": "111584",
-    "name": "KFC Bangor County Down - South Circular Road",
-    "uniqueName": "kfc-bangorcountydown-southcircularroad",
-    "address": "South Circular Road, Balloo Link, Bangor, BT19 7HJ",
-    "postalCode": "BT19 7HJ",
-    "lat": 54.645756,
-    "lng": -5.669385,
-    "url": "https://www.just-eat.co.uk/restaurants-kfc-bangorcountydown-southcircularroad/menu",
-    "items": [
-      {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
-      }
-    ],
-    "foundIn": [
-      "BT20"
-    ],
-    "located": true
-  },
-  {
     "id": "446861",
     "name": "JJ's CHIPPY",
     "uniqueName": "jjs-chippy-ltd-ballymagee",
@@ -264,18 +244,18 @@
     "located": true
   },
   {
-    "id": "73681",
-    "name": "Super Chippy Super Pizza",
-    "uniqueName": "super-chippy-super-pizza-balloo",
-    "address": "Units 5-6 Rathgael Exchange, 104 Rathgael Road, Bangor, BT19 1RS",
-    "postalCode": "BT19 1RS",
-    "lat": 54.642731,
-    "lng": -5.693489,
-    "url": "https://www.just-eat.co.uk/restaurants-super-chippy-super-pizza-balloo/menu",
+    "id": "111584",
+    "name": "KFC Bangor County Down - South Circular Road",
+    "uniqueName": "kfc-bangorcountydown-southcircularroad",
+    "address": "South Circular Road, Balloo Link, Bangor, BT19 7HJ",
+    "postalCode": "BT19 7HJ",
+    "lat": 54.645756,
+    "lng": -5.669385,
+    "url": "https://www.just-eat.co.uk/restaurants-kfc-bangorcountydown-southcircularroad/menu",
     "items": [
       {
-        "name": "Chips Stuffing Gravy",
-        "pricePence": 750
+        "name": "Festive Loaded Fries",
+        "pricePence": 499
       }
     ],
     "foundIn": [

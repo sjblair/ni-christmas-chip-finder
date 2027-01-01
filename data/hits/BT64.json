@@ -1,37 +1,17 @@
 [
   {
-    "id": "267552",
-    "name": "JPs Chippy Portadown",
-    "uniqueName": "jps-chippy-portadown-ballymacanallen",
-    "address": "19 Carrickblacker Rd, Portadown,, Craigavon, BT63 5AU",
-    "postalCode": "BT63 5AU",
-    "lat": 54.426554,
-    "lng": -6.433772,
-    "url": "https://www.just-eat.co.uk/restaurants-jps-chippy-portadown-ballymacanallen/menu",
+    "id": "232598",
+    "name": "Corcrain Chippy",
+    "uniqueName": "corcrain-chippy-ballynaghty",
+    "address": "3 Corcrain Avenue\nPortadown, Craigavon, BT62 4AF",
+    "postalCode": "BT62 4AF",
+    "lat": 54.4258041,
+    "lng": -6.460443,
+    "url": "https://www.just-eat.co.uk/restaurants-corcrain-chippy-ballynaghty/menu",
     "items": [
       {
-        "name": "Christmas Chip",
-        "pricePence": 1200
-      }
-    ],
-    "foundIn": [
-      "BT64"
-    ],
-    "located": true
-  },
-  {
-    "id": "236027",
-    "name": "Park Avenue Takeaway",
-    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
-    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
-    "postalCode": "BT66 7BD",
-    "lat": 54.458759,
-    "lng": -6.317661,
-    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
-    "items": [
-      {
-        "name": "Christmas Loaded Fries",
-        "pricePence": 850
+        "name": "Christmas Chips",
+        "pricePence": 1400
       }
     ],
     "foundIn": [
@@ -52,26 +32,6 @@
       {
         "name": "Festive Loaded Fries",
         "pricePence": 1345
-      }
-    ],
-    "foundIn": [
-      "BT64"
-    ],
-    "located": true
-  },
-  {
-    "id": "315864",
-    "name": "The sugar shack",
-    "uniqueName": "thr-sugar-shack-silverwood",
-    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
-    "postalCode": "BT66 8EB",
-    "lat": 54.460014,
-    "lng": -6.332809,
-    "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
-    "items": [
-      {
-        "name": "Christmas Chip",
-        "pricePence": 800
       }
     ],
     "foundIn": [
@@ -104,46 +64,6 @@
     "located": true
   },
   {
-    "id": "436437",
-    "name": "The Snack Shack",
-    "uniqueName": "the-snack-shack-silverwood",
-    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
-    "postalCode": "BT66 8EB",
-    "lat": 54.460059,
-    "lng": -6.332795,
-    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-silverwood/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 850
-      }
-    ],
-    "foundIn": [
-      "BT64"
-    ],
-    "located": true
-  },
-  {
-    "id": "232598",
-    "name": "Corcrain Chippy",
-    "uniqueName": "corcrain-chippy-ballynaghty",
-    "address": "3 Corcrain Avenue\nPortadown, Craigavon, BT62 4AF",
-    "postalCode": "BT62 4AF",
-    "lat": 54.4258041,
-    "lng": -6.460443,
-    "url": "https://www.just-eat.co.uk/restaurants-corcrain-chippy-ballynaghty/menu",
-    "items": [
-      {
-        "name": "Christmas Chips",
-        "pricePence": 1400
-      }
-    ],
-    "foundIn": [
-      "BT64"
-    ],
-    "located": true
-  },
-  {
     "id": "180894",
     "name": "Asda Superstore - Portadown",
     "uniqueName": "asda-portadown-ballymacanallen",
@@ -156,6 +76,46 @@
       {
         "name": "ASDA Festive Tortilla Chip Christmas Trees 150G",
         "pricePence": 125
+      }
+    ],
+    "foundIn": [
+      "BT64"
+    ],
+    "located": true
+  },
+  {
+    "id": "315864",
+    "name": "The sugar shack",
+    "uniqueName": "thr-sugar-shack-silverwood",
+    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
+    "postalCode": "BT66 8EB",
+    "lat": 54.460014,
+    "lng": -6.332809,
+    "url": "https://www.just-eat.co.uk/restaurants-thr-sugar-shack-silverwood/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 800
+      }
+    ],
+    "foundIn": [
+      "BT64"
+    ],
+    "located": true
+  },
+  {
+    "id": "267552",
+    "name": "JPs Chippy Portadown",
+    "uniqueName": "jps-chippy-portadown-ballymacanallen",
+    "address": "19 Carrickblacker Rd, Portadown,, Craigavon, BT63 5AU",
+    "postalCode": "BT63 5AU",
+    "lat": 54.426554,
+    "lng": -6.433772,
+    "url": "https://www.just-eat.co.uk/restaurants-jps-chippy-portadown-ballymacanallen/menu",
+    "items": [
+      {
+        "name": "Christmas Chip",
+        "pricePence": 1200
       }
     ],
     "foundIn": [
@@ -184,6 +144,46 @@
     "located": true
   },
   {
+    "id": "436437",
+    "name": "The Snack Shack",
+    "uniqueName": "the-snack-shack-silverwood",
+    "address": "50 Union Street Lurgan, Craigavon, BT66 8EB",
+    "postalCode": "BT66 8EB",
+    "lat": 54.460059,
+    "lng": -6.332795,
+    "url": "https://www.just-eat.co.uk/restaurants-the-snack-shack-silverwood/menu",
+    "items": [
+      {
+        "name": "Christmas Chips",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT64"
+    ],
+    "located": true
+  },
+  {
+    "id": "236027",
+    "name": "Park Avenue Takeaway",
+    "uniqueName": "park-avenue-takeaway-silverwood-bt66",
+    "address": "103A Avenue Road, Craigavon, Lurgan, BT66 7BD",
+    "postalCode": "BT66 7BD",
+    "lat": 54.458759,
+    "lng": -6.317661,
+    "url": "https://www.just-eat.co.uk/restaurants-park-avenue-takeaway-silverwood-bt66/menu",
+    "items": [
+      {
+        "name": "Christmas Loaded Fries",
+        "pricePence": 850
+      }
+    ],
+    "foundIn": [
+      "BT64"
+    ],
+    "located": true
+  },
+  {
     "id": "183288",
     "name": "Domino's - Lurgan",
     "uniqueName": "dominoslurgan-silverwood",
@@ -204,18 +204,18 @@
     "located": true
   },
   {
-    "id": "161209",
-    "name": "KFC - Portadown",
-    "uniqueName": "kfcportadown-ballymacanallen",
-    "address": "146 Bridge Street, Portadown, BT63 5AP",
-    "postalCode": "BT63 5AP",
-    "lat": 54.427543,
-    "lng": -6.432884,
-    "url": "https://www.just-eat.co.uk/restaurants-kfcportadown-ballymacanallen/menu",
+    "id": "106962",
+    "name": "Apache Pizza (Portadown)",
+    "uniqueName": "apache-pizza-portadown-new-ballynaghty",
+    "address": "21D High Street, Portadown, BT62 1HZ",
+    "postalCode": "BT62 1HZ",
+    "lat": 54.422897,
+    "lng": -6.44299,
+    "url": "https://www.just-eat.co.uk/restaurants-apache-pizza-portadown-new-ballynaghty/menu",
     "items": [
       {
-        "name": "Festive Loaded Fries",
-        "pricePence": 499
+        "name": "Festive Loaded Gravy Fries",
+        "pricePence": 799
       }
     ],
     "foundIn": [

@@ -20,14 +20,14 @@
     "located": true
   },
   {
-    "id": "73807",
-    "name": "Bebe Adrianos Mexicanos",
-    "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
-    "address": "9-11 High Street, Bangor, BT20 5BG",
+    "id": "292472",
+    "name": "Phat B Burger",
+    "uniqueName": "phat-b-burger-ballymagee-",
+    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
     "postalCode": "BT20 5BG",
-    "lat": 54.663677,
-    "lng": -5.666242,
-    "url": "https://www.just-eat.co.uk/restaurants-bebe-adrianos-mexicanos-ballymagee/menu",
+    "lat": 54.663666,
+    "lng": -5.666689,
+    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
     "items": [
       {
         "name": "Festive Fries",
@@ -40,14 +40,14 @@
     "located": true
   },
   {
-    "id": "292472",
-    "name": "Phat B Burger",
-    "uniqueName": "phat-b-burger-ballymagee-",
-    "address": "9 High St Bangor BT20 5BG United Kingdom, Bangor (NIR), BT20 5BG",
+    "id": "73807",
+    "name": "Bebe Adrianos Mexicanos",
+    "uniqueName": "bebe-adrianos-mexicanos-ballymagee",
+    "address": "9-11 High Street, Bangor, BT20 5BG",
     "postalCode": "BT20 5BG",
-    "lat": 54.663666,
-    "lng": -5.666689,
-    "url": "https://www.just-eat.co.uk/restaurants-phat-b-burger-ballymagee-/menu",
+    "lat": 54.663677,
+    "lng": -5.666242,
+    "url": "https://www.just-eat.co.uk/restaurants-bebe-adrianos-mexicanos-ballymagee/menu",
     "items": [
       {
         "name": "Festive Fries",
